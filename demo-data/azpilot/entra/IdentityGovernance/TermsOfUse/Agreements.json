@@ -1,0 +1,10 @@
+[
+  {
+    "id": "42cb9a06-386c-46fe-84dc-6fb4bf100ef3",
+    "displayName": "AzPilot acceptable use policy",
+    "isViewingBeforeAcceptanceRequired": true,
+    "isPerDeviceAcceptanceRequired": false,
+    "userReacceptRequiredFrequency": "P180D",
+    "termsExpiration": null
+  }
+]

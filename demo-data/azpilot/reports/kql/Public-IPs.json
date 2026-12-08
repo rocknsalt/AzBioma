@@ -1,0 +1,176 @@
+[
+  {
+    "name": "pip-poc-iot-neu-01",
+    "subscriptionId": "a60770d4-0ea5-487a-bf4d-9c9d9b3a7120",
+    "Resource": "/subscriptions/a60770d4-0ea5-487a-bf4d-9c9d9b3a7120/resourceGroups/rg-poc-iot-neu-001/providers/Microsoft.Network/publicIPAddresses/pip-poc-iot-neu-01",
+    "resourceGroup": "rg-poc-iot-neu-001",
+    "location": "northeurope",
+    "Type": "Standard",
+    "AllocationMethod": "Static",
+    "tags": {
+      "Environment": "Development",
+      "Application": "IoT Pilot",
+      "CostCenter": "CC-2944",
+      "Owner": "julia.jensen@azpilot.onmicrosoft.com"
+    },
+    "Details": {
+      "id": "/subscriptions/a60770d4-0ea5-487a-bf4d-9c9d9b3a7120/resourceGroups/rg-poc-iot-neu-001/providers/microsoft.network/publicipaddresses/pip-poc-iot-neu-01",
+      "name": "pip-poc-iot-neu-01",
+      "type": "microsoft.network/publicipaddresses",
+      "tenantId": "0b856d4f-eb2b-4721-9b7c-30788168d4f6",
+      "kind": "",
+      "location": "northeurope",
+      "resourceGroup": "rg-poc-iot-neu-001",
+      "subscriptionId": "a60770d4-0ea5-487a-bf4d-9c9d9b3a7120",
+      "managedBy": "",
+      "sku": {
+        "name": "Standard",
+        "tier": "Regional"
+      },
+      "plan": null,
+      "properties": {
+        "publicIPAllocationMethod": "Static",
+        "publicIPAddressVersion": "IPv4",
+        "idleTimeoutInMinutes": 4,
+        "ipConfiguration": "",
+        "natGateway": "",
+        "publicIPPrefix": ""
+      },
+      "tags": {
+        "Environment": "Development",
+        "Application": "IoT Pilot",
+        "CostCenter": "CC-2944",
+        "Owner": "julia.jensen@azpilot.onmicrosoft.com"
+      },
+      "identity": null,
+      "zones": null,
+      "extendedLocation": null
+    }
+  },
+  {
+    "name": "pip-migration-test-01",
+    "subscriptionId": "a60770d4-0ea5-487a-bf4d-9c9d9b3a7120",
+    "Resource": "/subscriptions/a60770d4-0ea5-487a-bf4d-9c9d9b3a7120/resourceGroups/rg-temp-migration-test/providers/Microsoft.Network/publicIPAddresses/pip-migration-test-01",
+    "resourceGroup": "rg-temp-migration-test",
+    "location": "westeurope",
+    "Type": "Basic",
+    "AllocationMethod": "Dynamic",
+    "tags": null,
+    "Details": {
+      "id": "/subscriptions/a60770d4-0ea5-487a-bf4d-9c9d9b3a7120/resourceGroups/rg-temp-migration-test/providers/microsoft.network/publicipaddresses/pip-migration-test-01",
+      "name": "pip-migration-test-01",
+      "type": "microsoft.network/publicipaddresses",
+      "tenantId": "0b856d4f-eb2b-4721-9b7c-30788168d4f6",
+      "kind": "",
+      "location": "westeurope",
+      "resourceGroup": "rg-temp-migration-test",
+      "subscriptionId": "a60770d4-0ea5-487a-bf4d-9c9d9b3a7120",
+      "managedBy": "",
+      "sku": {
+        "name": "Basic",
+        "tier": "Regional"
+      },
+      "plan": null,
+      "properties": {
+        "publicIPAllocationMethod": "Dynamic",
+        "publicIPAddressVersion": "IPv4",
+        "idleTimeoutInMinutes": 4,
+        "ipConfiguration": "",
+        "natGateway": "",
+        "publicIPPrefix": ""
+      },
+      "tags": null,
+      "identity": null,
+      "zones": null,
+      "extendedLocation": null
+    }
+  },
+  {
+    "name": "pip-sandbox-test-01",
+    "subscriptionId": "d33771c9-5553-4270-b587-4c70fa888e64",
+    "Resource": "/subscriptions/d33771c9-5553-4270-b587-4c70fa888e64/resourceGroups/rg-test-1/providers/Microsoft.Network/publicIPAddresses/pip-sandbox-test-01",
+    "resourceGroup": "rg-test-1",
+    "location": "westeurope",
+    "Type": "Basic",
+    "AllocationMethod": "Dynamic",
+    "tags": null,
+    "Details": {
+      "id": "/subscriptions/d33771c9-5553-4270-b587-4c70fa888e64/resourceGroups/rg-test-1/providers/microsoft.network/publicipaddresses/pip-sandbox-test-01",
+      "name": "pip-sandbox-test-01",
+      "type": "microsoft.network/publicipaddresses",
+      "tenantId": "0b856d4f-eb2b-4721-9b7c-30788168d4f6",
+      "kind": "",
+      "location": "westeurope",
+      "resourceGroup": "rg-test-1",
+      "subscriptionId": "d33771c9-5553-4270-b587-4c70fa888e64",
+      "managedBy": "",
+      "sku": {
+        "name": "Basic",
+        "tier": "Regional"
+      },
+      "plan": null,
+      "properties": {
+        "publicIPAllocationMethod": "Dynamic",
+        "publicIPAddressVersion": "IPv4",
+        "idleTimeoutInMinutes": 4,
+        "ipConfiguration": "",
+        "natGateway": "",
+        "publicIPPrefix": ""
+      },
+      "tags": null,
+      "identity": null,
+      "zones": null,
+      "extendedLocation": null
+    }
+  },
+  {
+    "name": "pip-hackathon-gpu-01",
+    "subscriptionId": "d33771c9-5553-4270-b587-4c70fa888e64",
+    "Resource": "/subscriptions/d33771c9-5553-4270-b587-4c70fa888e64/resourceGroups/rg-hackathon-q3-weu-001/providers/Microsoft.Network/publicIPAddresses/pip-hackathon-gpu-01",
+    "resourceGroup": "rg-hackathon-q3-weu-001",
+    "location": "westeurope",
+    "Type": "Standard",
+    "AllocationMethod": "Static",
+    "tags": {
+      "Environment": "Sandbox",
+      "Application": "Hackathon",
+      "CostCenter": "CC-2788",
+      "Owner": "mei.jensen@azpilot.onmicrosoft.com",
+      "Expiration": "2026-10-21"
+    },
+    "Details": {
+      "id": "/subscriptions/d33771c9-5553-4270-b587-4c70fa888e64/resourceGroups/rg-hackathon-q3-weu-001/providers/microsoft.network/publicipaddresses/pip-hackathon-gpu-01",
+      "name": "pip-hackathon-gpu-01",
+      "type": "microsoft.network/publicipaddresses",
+      "tenantId": "0b856d4f-eb2b-4721-9b7c-30788168d4f6",
+      "kind": "",
+      "location": "westeurope",
+      "resourceGroup": "rg-hackathon-q3-weu-001",
+      "subscriptionId": "d33771c9-5553-4270-b587-4c70fa888e64",
+      "managedBy": "",
+      "sku": {
+        "name": "Standard",
+        "tier": "Regional"
+      },
+      "plan": null,
+      "properties": {
+        "publicIPAllocationMethod": "Static",
+        "publicIPAddressVersion": "IPv4",
+        "idleTimeoutInMinutes": 4,
+        "ipConfiguration": "",
+        "natGateway": "",
+        "publicIPPrefix": ""
+      },
+      "tags": {
+        "Environment": "Sandbox",
+        "Application": "Hackathon",
+        "CostCenter": "CC-2788",
+        "Owner": "mei.jensen@azpilot.onmicrosoft.com",
+        "Expiration": "2026-10-21"
+      },
+      "identity": null,
+      "zones": null,
+      "extendedLocation": null
+    }
+  }
+]

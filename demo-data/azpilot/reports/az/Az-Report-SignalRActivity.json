@@ -1,0 +1,26 @@
+[
+  {
+    "SubscriptionName": "AzPilot-Prod",
+    "SubscriptionId": "52076f5a-975e-4668-8a0a-3bc2cc822bd8",
+    "Name": "sigr-webshop-chat-prod-weu",
+    "ResourceGroup": "rg-webshop-prod-weu-001",
+    "PeakConnections": 212,
+    "ConnectionOpens": 2311,
+    "Messages": 1315116,
+    "InboundMB": 328.8,
+    "OutboundMB": 1461.2,
+    "Status": "ACTIVE"
+  },
+  {
+    "SubscriptionName": "AzPilot-NonProd",
+    "SubscriptionId": "a60770d4-0ea5-487a-bf4d-9c9d9b3a7120",
+    "Name": "sigr-poc-iot-neu",
+    "ResourceGroup": "rg-poc-iot-neu-001",
+    "PeakConnections": 0,
+    "ConnectionOpens": 0,
+    "Messages": 0,
+    "InboundMB": 0,
+    "OutboundMB": 0,
+    "Status": "INACTIVE"
+  }
+]

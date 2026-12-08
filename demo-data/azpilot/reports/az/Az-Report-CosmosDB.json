@@ -1,0 +1,50 @@
+[
+  {
+    "SubscriptionName": "AzPilot-Prod",
+    "SubscriptionId": "52076f5a-975e-4668-8a0a-3bc2cc822bd8",
+    "Name": "cosmos-webshop-prod-weu",
+    "ResourceGroup": "rg-webshop-prod-weu-001",
+    "TotalRequests": 17455536,
+    "TotalRUs": 85532126,
+    "Throttled429": 197,
+    "DocumentCount": 92224104,
+    "DataSizeGB": 83.6,
+    "Status": "ACTIVE"
+  },
+  {
+    "SubscriptionName": "AzPilot-NonProd",
+    "SubscriptionId": "a60770d4-0ea5-487a-bf4d-9c9d9b3a7120",
+    "Name": "cosmos-iot-poc-neu",
+    "ResourceGroup": "rg-poc-iot-neu-001",
+    "TotalRequests": 0,
+    "TotalRUs": 0,
+    "Throttled429": 0,
+    "DocumentCount": 311416,
+    "DataSizeGB": 0.3,
+    "Status": "INACTIVE"
+  },
+  {
+    "SubscriptionName": "AzPilot-Prod",
+    "SubscriptionId": "52076f5a-975e-4668-8a0a-3bc2cc822bd8",
+    "Name": "cosmos-crm-events-weu",
+    "ResourceGroup": "rg-crm-prod-weu-001",
+    "TotalRequests": 750,
+    "TotalRUs": 3825,
+    "Throttled429": 0,
+    "DocumentCount": 7943856,
+    "DataSizeGB": 6.09,
+    "Status": "LOW ACTIVITY"
+  },
+  {
+    "SubscriptionName": "AzPilot-Prod",
+    "SubscriptionId": "52076f5a-975e-4668-8a0a-3bc2cc822bd8",
+    "Name": "cosmos-dp-catalog-weu",
+    "ResourceGroup": "rg-data-platform-prod-weu-001",
+    "TotalRequests": 3728000,
+    "TotalRUs": 18267200,
+    "Throttled429": 71,
+    "DocumentCount": 44159501,
+    "DataSizeGB": 41.34,
+    "Status": "ACTIVE"
+  }
+]

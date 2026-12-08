@@ -1,0 +1,112 @@
+[
+  {
+    "DisplayName": "Info",
+    "PrimarySmtpAddress": "info@azpilot.onmicrosoft.com",
+    "WhenCreated": "2024-03-28T00:00:00Z",
+    "ItemCount": 689,
+    "TotalSize": "0.794 GB (852,598,882 bytes)",
+    "DelegateCount": 3,
+    "Delegates": "Dario Cieslak; Mila Tanaka; Nils Andersson",
+    "LastLogonTime": "2026-11-02T00:00:00Z"
+  },
+  {
+    "DisplayName": "Support",
+    "PrimarySmtpAddress": "support@azpilot.onmicrosoft.com",
+    "WhenCreated": "2025-07-03T00:00:00Z",
+    "ItemCount": 47120,
+    "TotalSize": "0.263 GB (282,272,056 bytes)",
+    "DelegateCount": 3,
+    "Delegates": "Camille Nowicki; Lucia Thorsen; Anya Fontaine",
+    "LastLogonTime": "2026-11-02T00:00:00Z"
+  },
+  {
+    "DisplayName": "Sales",
+    "PrimarySmtpAddress": "sales@azpilot.onmicrosoft.com",
+    "WhenCreated": "2022-12-01T00:00:00Z",
+    "ItemCount": 39455,
+    "TotalSize": "9.115 GB (9,787,032,393 bytes)",
+    "DelegateCount": 3,
+    "Delegates": "Lars Vogel; Lucia Brandt; Henrik Svensson",
+    "LastLogonTime": "2026-11-02T00:00:00Z"
+  },
+  {
+    "DisplayName": "HR Team",
+    "PrimarySmtpAddress": "hr.team@azpilot.onmicrosoft.com",
+    "WhenCreated": "2024-09-03T00:00:00Z",
+    "ItemCount": 36670,
+    "TotalSize": "14.584 GB (15,659,139,343 bytes)",
+    "DelegateCount": 5,
+    "Delegates": "Nadia Lindqvist; Arjun Hoffmann; Beatrix Dahl; Viktor Albrecht; Maja Haas",
+    "LastLogonTime": "2026-10-29T00:00:00Z"
+  },
+  {
+    "DisplayName": "Finance",
+    "PrimarySmtpAddress": "finance@azpilot.onmicrosoft.com",
+    "WhenCreated": "2025-07-27T00:00:00Z",
+    "ItemCount": 21191,
+    "TotalSize": "14.424 GB (15,488,148,710 bytes)",
+    "DelegateCount": 3,
+    "Delegates": "Nils Walker; Magnus Jankowski; Selin Sokolov",
+    "LastLogonTime": "2026-11-01T00:00:00Z"
+  },
+  {
+    "DisplayName": "Invoices",
+    "PrimarySmtpAddress": "invoices@azpilot.onmicrosoft.com",
+    "WhenCreated": "2026-03-30T00:00:00Z",
+    "ItemCount": 12815,
+    "TotalSize": "3.497 GB (3,754,714,546 bytes)",
+    "DelegateCount": 2,
+    "Delegates": "Uma Yilmaz; Greta Olsen",
+    "LastLogonTime": "2026-11-02T00:00:00Z"
+  },
+  {
+    "DisplayName": "Careers",
+    "PrimarySmtpAddress": "careers@azpilot.onmicrosoft.com",
+    "WhenCreated": "2023-03-27T00:00:00Z",
+    "ItemCount": 22593,
+    "TotalSize": "15.265 GB (16,390,273,438 bytes)",
+    "DelegateCount": 5,
+    "Delegates": "Freya Albrecht; Alicja Grabowski; Sebastian Okafor; Camille Kowalczyk; Lucia Brandt",
+    "LastLogonTime": "2026-09-02T00:00:00Z"
+  },
+  {
+    "DisplayName": "Marketing",
+    "PrimarySmtpAddress": "marketing@azpilot.onmicrosoft.com",
+    "WhenCreated": "2023-02-27T00:00:00Z",
+    "ItemCount": 22437,
+    "TotalSize": "12.586 GB (13,514,547,301 bytes)",
+    "DelegateCount": 3,
+    "Delegates": "Dario Cieslak; Rania Walker; Isla Vogel",
+    "LastLogonTime": "2026-10-15T00:00:00Z"
+  },
+  {
+    "DisplayName": "Facilities",
+    "PrimarySmtpAddress": "facilities@azpilot.onmicrosoft.com",
+    "WhenCreated": "2025-06-16T00:00:00Z",
+    "ItemCount": 9146,
+    "TotalSize": "4.500 GB (4,832,336,507 bytes)",
+    "DelegateCount": 0,
+    "Delegates": "",
+    "LastLogonTime": "2026-04-02T00:00:00Z"
+  },
+  {
+    "DisplayName": "Old Webshop Orders",
+    "PrimarySmtpAddress": "old.webshop.orders@azpilot.onmicrosoft.com",
+    "WhenCreated": "2026-04-07T00:00:00Z",
+    "ItemCount": 2252,
+    "TotalSize": "10.368 GB (11,132,787,560 bytes)",
+    "DelegateCount": 0,
+    "Delegates": "",
+    "LastLogonTime": "2025-09-26T00:00:00Z"
+  },
+  {
+    "DisplayName": "Press",
+    "PrimarySmtpAddress": "press@azpilot.onmicrosoft.com",
+    "WhenCreated": "2023-09-14T00:00:00Z",
+    "ItemCount": 0,
+    "TotalSize": "0.000 GB (0 bytes)",
+    "DelegateCount": 0,
+    "Delegates": "",
+    "LastLogonTime": null
+  }
+]

@@ -1,0 +1,25 @@
+{
+  "@odata.type": "#microsoft.graph.microsoftAuthenticatorAuthenticationMethodConfiguration",
+  "id": "MicrosoftAuthenticator",
+  "state": "enabled",
+  "includeTargets": [
+    {
+      "targetType": "group",
+      "id": "all_users",
+      "isRegistrationRequired": false
+    }
+  ],
+  "excludeTargets": [],
+  "isSoftwareOathEnabled": false,
+  "featureSettings": {
+    "displayAppInformationRequiredState": {
+      "state": "enabled"
+    },
+    "displayLocationInformationRequiredState": {
+      "state": "enabled"
+    },
+    "numberMatchingRequiredState": {
+      "state": "enabled"
+    }
+  }
+}

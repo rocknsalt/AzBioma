@@ -1,0 +1,18 @@
+{
+  "@odata.type": "#microsoft.graph.temporaryAccessPassAuthenticationMethodConfiguration",
+  "id": "TemporaryAccessPass",
+  "state": "enabled",
+  "includeTargets": [
+    {
+      "targetType": "group",
+      "id": "all_users",
+      "isRegistrationRequired": false
+    }
+  ],
+  "excludeTargets": [],
+  "defaultLifetimeInMinutes": 60,
+  "defaultLength": 8,
+  "minimumLifetimeInMinutes": 60,
+  "maximumLifetimeInMinutes": 480,
+  "isUsableOnce": true
+}

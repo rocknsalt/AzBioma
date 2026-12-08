@@ -1,0 +1,53 @@
+[
+  {
+    "name": "agw-poc-iot-neu-01",
+    "subscriptionId": "a60770d4-0ea5-487a-bf4d-9c9d9b3a7120",
+    "Resource": "/subscriptions/a60770d4-0ea5-487a-bf4d-9c9d9b3a7120/resourceGroups/rg-poc-iot-neu-001/providers/Microsoft.Network/applicationGateways/agw-poc-iot-neu-01",
+    "resourceGroup": "rg-poc-iot-neu-001",
+    "location": "northeurope",
+    "SKUTier": "WAF_v2",
+    "SKUCapacity": 2,
+    "tags": {
+      "Environment": "Development",
+      "Application": "IoT Pilot",
+      "CostCenter": "CC-2944",
+      "Owner": "julia.jensen@azpilot.onmicrosoft.com"
+    },
+    "Details": {
+      "id": "/subscriptions/a60770d4-0ea5-487a-bf4d-9c9d9b3a7120/resourceGroups/rg-poc-iot-neu-001/providers/microsoft.network/applicationgateways/agw-poc-iot-neu-01",
+      "name": "agw-poc-iot-neu-01",
+      "type": "microsoft.network/applicationgateways",
+      "tenantId": "0b856d4f-eb2b-4721-9b7c-30788168d4f6",
+      "kind": "",
+      "location": "northeurope",
+      "resourceGroup": "rg-poc-iot-neu-001",
+      "subscriptionId": "a60770d4-0ea5-487a-bf4d-9c9d9b3a7120",
+      "managedBy": "",
+      "sku": {
+        "name": "WAF_v2",
+        "tier": "WAF_v2",
+        "capacity": 2
+      },
+      "plan": null,
+      "properties": {
+        "backendAddressPools": [
+          {
+            "name": "appGatewayBackendPool",
+            "properties": {
+              "backendAddresses": []
+            }
+          }
+        ]
+      },
+      "tags": {
+        "Environment": "Development",
+        "Application": "IoT Pilot",
+        "CostCenter": "CC-2944",
+        "Owner": "julia.jensen@azpilot.onmicrosoft.com"
+      },
+      "identity": null,
+      "zones": null,
+      "extendedLocation": null
+    }
+  }
+]

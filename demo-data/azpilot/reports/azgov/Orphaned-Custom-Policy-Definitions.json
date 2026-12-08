@@ -1,0 +1,32 @@
+[
+  {
+    "Name": "azpilot-require-tag-costcenter-audit",
+    "DisplayName": "AzPilot: Audit resources without a CostCenter tag",
+    "Category": "Tags",
+    "ScopeType": "Management group",
+    "DefinedAt": "/providers/microsoft.management/managementgroups/mg-azpilot-root",
+    "SubscriptionId": "",
+    "Description": "Audits resources that do not carry the CostCenter tag.",
+    "DefinitionId": "/providers/microsoft.management/managementgroups/mg-azpilot-root/providers/Microsoft.Authorization/policyDefinitions/azpilot-require-tag-costcenter-audit"
+  },
+  {
+    "Name": "azpilot-keyvault-purge-protection",
+    "DisplayName": "AzPilot: Key Vaults must have purge protection",
+    "Category": "Key Vault",
+    "ScopeType": "Management group",
+    "DefinedAt": "/providers/microsoft.management/managementgroups/mg-azpilot-root",
+    "SubscriptionId": "",
+    "Description": "Replaced by a built-in definition.",
+    "DefinitionId": "/providers/microsoft.management/managementgroups/mg-azpilot-root/providers/Microsoft.Authorization/policyDefinitions/azpilot-keyvault-purge-protection"
+  },
+  {
+    "Name": "azpilot-audit-vm-no-backup",
+    "DisplayName": "AzPilot: Audit VMs without backup",
+    "Category": "Backup",
+    "ScopeType": "Subscription",
+    "DefinedAt": "/subscriptions/52076f5a-975e-4668-8a0a-3bc2cc822bd8",
+    "SubscriptionId": "52076f5a-975e-4668-8a0a-3bc2cc822bd8",
+    "Description": "",
+    "DefinitionId": "/subscriptions/52076f5a-975e-4668-8a0a-3bc2cc822bd8/providers/Microsoft.Authorization/policyDefinitions/azpilot-audit-vm-no-backup"
+  }
+]

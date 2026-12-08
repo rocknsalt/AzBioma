@@ -1,0 +1,74 @@
+[
+  {
+    "SubscriptionName": "AzPilot-Prod",
+    "SubscriptionId": "52076f5a-975e-4668-8a0a-3bc2cc822bd8",
+    "Name": "evgt-orders-prod-weu",
+    "ResourceGroup": "rg-integration-prod-weu-001",
+    "Published": 369917,
+    "Matched": 369917,
+    "Delivered": 369756,
+    "DeliveryFailed": 161,
+    "AvgLatencyMs": 41.6,
+    "Status": "ACTIVE"
+  },
+  {
+    "SubscriptionName": "AzPilot-Prod",
+    "SubscriptionId": "52076f5a-975e-4668-8a0a-3bc2cc822bd8",
+    "Name": "evgt-blob-events-prod-weu",
+    "ResourceGroup": "rg-data-platform-prod-weu-001",
+    "Published": 784753,
+    "Matched": 784753,
+    "Delivered": 784470,
+    "DeliveryFailed": 283,
+    "AvgLatencyMs": 97.2,
+    "Status": "ACTIVE"
+  },
+  {
+    "SubscriptionName": "AzPilot-Prod",
+    "SubscriptionId": "52076f5a-975e-4668-8a0a-3bc2cc822bd8",
+    "Name": "evgt-crm-changes-prod-weu",
+    "ResourceGroup": "rg-crm-prod-weu-001",
+    "Published": 38,
+    "Matched": 38,
+    "Delivered": 38,
+    "DeliveryFailed": 0,
+    "AvgLatencyMs": 74.2,
+    "Status": "LOW ACTIVITY"
+  },
+  {
+    "SubscriptionName": "AzPilot-NonProd",
+    "SubscriptionId": "a60770d4-0ea5-487a-bf4d-9c9d9b3a7120",
+    "Name": "evgt-iot-poc-neu",
+    "ResourceGroup": "rg-poc-iot-neu-001",
+    "Published": 0,
+    "Matched": 0,
+    "Delivered": 0,
+    "DeliveryFailed": 0,
+    "AvgLatencyMs": null,
+    "Status": "INACTIVE"
+  },
+  {
+    "SubscriptionName": "AzPilot-NonProd",
+    "SubscriptionId": "a60770d4-0ea5-487a-bf4d-9c9d9b3a7120",
+    "Name": "evgt-legacy-webhooks",
+    "ResourceGroup": "rg-integration-test-weu-001",
+    "Published": 0,
+    "Matched": 0,
+    "Delivered": 0,
+    "DeliveryFailed": 0,
+    "AvgLatencyMs": null,
+    "Status": "INACTIVE"
+  },
+  {
+    "SubscriptionName": "AzPilot-NonProd",
+    "SubscriptionId": "a60770d4-0ea5-487a-bf4d-9c9d9b3a7120",
+    "Name": "evgt-devops-notify",
+    "ResourceGroup": "rg-devops-shared-weu-001",
+    "Published": 79,
+    "Matched": 79,
+    "Delivered": 79,
+    "DeliveryFailed": 0,
+    "AvgLatencyMs": 43.6,
+    "Status": "LOW ACTIVITY"
+  }
+]

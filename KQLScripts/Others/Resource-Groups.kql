@@ -1,0 +1,12 @@
+# Description: Resource Groups without resources (including hidden types resources).
+ResourceContainers
+ | where type == "microsoft.resources/subscriptions/resourcegroups"
+ | extend rgAndSub = strcat(resourceGroup, "--", subscriptionId)
+ | join kind=leftouter (
+     Resources
+     | extend rgAndSub = strcat(resourceGroup, "--", subscriptionId)
+     | summarize count() by rgAndSub
+ ) on rgAndSub
+ | where isnull(count_)
+ | extend Details = pack_all()
+ | project name, subscriptionId, Resource=id, resourceGroup, location, tags ,Details

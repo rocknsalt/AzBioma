@@ -1,0 +1,26 @@
+[
+  {
+    "ReportRefreshDate": "2026-10-31",
+    "UserPrincipalName": "sales@azpilot.onmicrosoft.com",
+    "Storage": 9787032393,
+    "LastActivityDate": "2026-11-02",
+    "Enabled": true,
+    "Licenses": "SPE_E3"
+  },
+  {
+    "ReportRefreshDate": "2026-10-31",
+    "UserPrincipalName": "finance@azpilot.onmicrosoft.com",
+    "Storage": 15488148710,
+    "LastActivityDate": "2026-11-01",
+    "Enabled": false,
+    "Licenses": "EXCHANGESTANDARD"
+  },
+  {
+    "ReportRefreshDate": "2026-10-31",
+    "UserPrincipalName": "marketing@azpilot.onmicrosoft.com",
+    "Storage": 13514547301,
+    "LastActivityDate": "2026-10-15",
+    "Enabled": true,
+    "Licenses": "EXCHANGESTANDARD"
+  }
+]

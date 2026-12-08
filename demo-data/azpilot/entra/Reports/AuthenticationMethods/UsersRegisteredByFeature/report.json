@@ -1,0 +1,29 @@
+{
+  "userRegistrationFeatureSummary": {
+    "totalUserCount": 114,
+    "userRoles": "all",
+    "userTypes": "all",
+    "userRegistrationFeatureCounts": [
+      {
+        "feature": "ssprRegistered",
+        "userCount": 100
+      },
+      {
+        "feature": "ssprEnabled",
+        "userCount": 105
+      },
+      {
+        "feature": "ssprCapable",
+        "userCount": 98
+      },
+      {
+        "feature": "passwordlessCapable",
+        "userCount": 34
+      },
+      {
+        "feature": "mfaCapable",
+        "userCount": 107
+      }
+    ]
+  }
+}

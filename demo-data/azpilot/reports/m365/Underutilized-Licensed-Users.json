@@ -1,0 +1,90 @@
+[
+  {
+    "ReportRefreshDate": "2026-10-31",
+    "UserPrincipalName": "julia.jensen@azpilot.onmicrosoft.com",
+    "LastActivationDate": "2026-04-18",
+    "LastActivityDate": "2026-09-29",
+    "ReportPeriod": "D180",
+    "Licenses": "SPE_E5; AAD_PREMIUM_P2"
+  },
+  {
+    "ReportRefreshDate": "2026-10-31",
+    "UserPrincipalName": "gabriel.cieslak@azpilot.onmicrosoft.com",
+    "LastActivationDate": "2022-12-31",
+    "LastActivityDate": "2026-10-22",
+    "ReportPeriod": "D180",
+    "Licenses": "SPE_E5; AAD_PREMIUM_P2"
+  },
+  {
+    "ReportRefreshDate": "2026-10-31",
+    "UserPrincipalName": "mei.jensen@azpilot.onmicrosoft.com",
+    "LastActivationDate": "2023-05-15",
+    "LastActivityDate": "2026-09-27",
+    "ReportPeriod": "D180",
+    "Licenses": "SPE_E5; AAD_PREMIUM_P2"
+  },
+  {
+    "ReportRefreshDate": "2026-10-31",
+    "UserPrincipalName": "amara.vogel@azpilot.onmicrosoft.com",
+    "LastActivationDate": "2026-09-12",
+    "LastActivityDate": "2026-10-28",
+    "ReportPeriod": "D180",
+    "Licenses": "SPE_E3"
+  },
+  {
+    "ReportRefreshDate": "2026-10-31",
+    "UserPrincipalName": "maja.pereira@azpilot.onmicrosoft.com",
+    "LastActivationDate": "2023-01-25",
+    "LastActivityDate": "2026-10-07",
+    "ReportPeriod": "D180",
+    "Licenses": "SPE_E5"
+  },
+  {
+    "ReportRefreshDate": "2026-10-31",
+    "UserPrincipalName": "carlos.pereira@azpilot.onmicrosoft.com",
+    "LastActivationDate": "2023-06-18",
+    "LastActivityDate": "2026-10-28",
+    "ReportPeriod": "D180",
+    "Licenses": "SPE_E3"
+  },
+  {
+    "ReportRefreshDate": "2026-10-31",
+    "UserPrincipalName": "mila.albrecht@azpilot.onmicrosoft.com",
+    "LastActivationDate": "2026-01-17",
+    "LastActivityDate": "2026-10-31",
+    "ReportPeriod": "D180",
+    "Licenses": "SPE_E3"
+  },
+  {
+    "ReportRefreshDate": "2026-10-31",
+    "UserPrincipalName": "dmitri.petrov@azpilot.onmicrosoft.com",
+    "LastActivationDate": "2026-01-10",
+    "LastActivityDate": "2026-10-31",
+    "ReportPeriod": "D180",
+    "Licenses": "SPE_E5; AAD_PREMIUM_P2"
+  },
+  {
+    "ReportRefreshDate": "2026-10-31",
+    "UserPrincipalName": "hana.olsen@azpilot.onmicrosoft.com",
+    "LastActivationDate": "2025-08-26",
+    "LastActivityDate": "2026-10-01",
+    "ReportPeriod": "D180",
+    "Licenses": "SPE_E3"
+  },
+  {
+    "ReportRefreshDate": "2026-10-31",
+    "UserPrincipalName": "uma.zielinski@azpilot.onmicrosoft.com",
+    "LastActivationDate": "2026-02-18",
+    "LastActivityDate": "2026-10-23",
+    "ReportPeriod": "D180",
+    "Licenses": "SPE_E3; Microsoft_365_Copilot"
+  },
+  {
+    "ReportRefreshDate": "2026-10-31",
+    "UserPrincipalName": "selin.sokolov@azpilot.onmicrosoft.com",
+    "LastActivationDate": "2024-12-18",
+    "LastActivityDate": "2026-10-17",
+    "ReportPeriod": "D180",
+    "Licenses": "SPE_E3; Microsoft_365_Copilot"
+  }
+]

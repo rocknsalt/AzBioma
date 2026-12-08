@@ -1,0 +1,189 @@
+[
+  {
+    "id": "32f04c25-fdbf-424f-84b3-e328762505ab",
+    "deletedDateTime": null,
+    "description": "Can manage global settings.",
+    "displayName": "Global Administrator",
+    "roleTemplateId": "62e90394-69f5-4237-9190-012177145e10",
+    "Members": [
+      {
+        "id": "cc832163-2fae-4a6b-82f4-35c1cb7b5bf9",
+        "userPrincipalName": "julia.jensen@azpilot.onmicrosoft.com",
+        "displayName": "Julia Jensen"
+      },
+      {
+        "id": "c6a5c3ef-6cce-4e55-85a7-051224b01d3c",
+        "userPrincipalName": "camille.albrecht@azpilot.onmicrosoft.com",
+        "displayName": "Camille Albrecht"
+      },
+      {
+        "id": "cd86e8d1-3e99-4a04-8430-699660eb6c12",
+        "userPrincipalName": "laila.bianchi@azpilot.onmicrosoft.com",
+        "displayName": "Laila Bianchi"
+      }
+    ],
+    "ScopedMembers": []
+  },
+  {
+    "id": "872db2f8-53a2-4d19-aafa-47061d0d91d7",
+    "deletedDateTime": null,
+    "description": "Can manage privileged role settings.",
+    "displayName": "Privileged Role Administrator",
+    "roleTemplateId": "e8611ab8-c189-46e8-94e1-60213ab1f814",
+    "Members": [],
+    "ScopedMembers": []
+  },
+  {
+    "id": "aae1ecf3-d1e7-45c8-b5f0-503a6437f7a5",
+    "deletedDateTime": null,
+    "description": "Can manage user settings.",
+    "displayName": "User Administrator",
+    "roleTemplateId": "fe930be7-5e62-47db-91af-98c3a49a38b1",
+    "Members": [
+      {
+        "id": "b2b3677d-5f0d-456c-8e92-fd24d8ac5e3e",
+        "userPrincipalName": "gabriel.cieslak@azpilot.onmicrosoft.com",
+        "displayName": "Gabriel Cieslak"
+      },
+      {
+        "id": "cb1d4c71-1cd9-45b3-9e69-83e19391b259",
+        "userPrincipalName": "farah.svensson@azpilot.onmicrosoft.com",
+        "displayName": "Farah Svensson"
+      },
+      {
+        "id": "69832856-f4e9-4073-8db0-f8aabd29a9a8",
+        "userPrincipalName": "mei.jensen@azpilot.onmicrosoft.com",
+        "displayName": "Mei Jensen"
+      },
+      {
+        "id": "149ae964-818b-4f35-a0a5-473a937a6821",
+        "userPrincipalName": "pavel.keller@azpilot.onmicrosoft.com",
+        "displayName": "Pavel Keller"
+      }
+    ],
+    "ScopedMembers": []
+  },
+  {
+    "id": "f5a97691-068d-4b84-a345-8d7e77b66da9",
+    "deletedDateTime": null,
+    "description": "Can manage exchange settings.",
+    "displayName": "Exchange Administrator",
+    "roleTemplateId": "29232cdf-9323-42fd-ade2-1d097af3e4de",
+    "Members": [],
+    "ScopedMembers": []
+  },
+  {
+    "id": "1aa7604f-fd1b-4a40-8dab-fb713149d7ab",
+    "deletedDateTime": null,
+    "description": "Can manage sharepoint settings.",
+    "displayName": "SharePoint Administrator",
+    "roleTemplateId": "f28a1f50-f6e7-4571-818b-6a12f2af6b6c",
+    "Members": [
+      {
+        "id": "4747d219-c7ef-4d48-87dd-8fe8d5097239",
+        "userPrincipalName": "sofia.zielinski@azpilot.onmicrosoft.com",
+        "displayName": "Sofia Zielinski"
+      }
+    ],
+    "ScopedMembers": []
+  },
+  {
+    "id": "d6efcb82-7696-47c2-90e6-8b5890b10450",
+    "deletedDateTime": null,
+    "description": "Can manage security settings.",
+    "displayName": "Security Administrator",
+    "roleTemplateId": "194ae4cb-b126-40b2-bd5b-6091b380977d",
+    "Members": [
+      {
+        "id": "283bb7a8-cb9b-4369-b0a9-589727c62b8c",
+        "userPrincipalName": "mateusz.demir@azpilot.onmicrosoft.com",
+        "displayName": "Mateusz Demir"
+      }
+    ],
+    "ScopedMembers": []
+  },
+  {
+    "id": "70633f09-82e6-455c-8292-a6e082817feb",
+    "deletedDateTime": null,
+    "description": "Can manage conditional access settings.",
+    "displayName": "Conditional Access Administrator",
+    "roleTemplateId": "b1be1c3e-b65d-4f19-8427-f6fa0d97feb9",
+    "Members": [],
+    "ScopedMembers": []
+  },
+  {
+    "id": "b69abec8-9834-449d-b733-753a16662d0c",
+    "deletedDateTime": null,
+    "description": "Can manage application settings.",
+    "displayName": "Application Administrator",
+    "roleTemplateId": "9b895d92-2cd3-44c7-9d02-a6ac2d5ea5c3",
+    "Members": [],
+    "ScopedMembers": []
+  },
+  {
+    "id": "5f42fb77-01ea-452d-894c-fba5b27374f6",
+    "deletedDateTime": null,
+    "description": "Can manage helpdesk settings.",
+    "displayName": "Helpdesk Administrator",
+    "roleTemplateId": "729827e3-9c14-49f7-bb1b-9608f156bbb8",
+    "Members": [
+      {
+        "id": "c3896838-4538-442c-9463-a0dbcc1435f1",
+        "userPrincipalName": "alicja.grabowski@azpilot.onmicrosoft.com",
+        "displayName": "Alicja Grabowski"
+      }
+    ],
+    "ScopedMembers": []
+  },
+  {
+    "id": "c2458a83-b3c1-4c67-baff-95ae57993571",
+    "deletedDateTime": null,
+    "description": "Can manage billing settings.",
+    "displayName": "Billing Administrator",
+    "roleTemplateId": "b0f54661-2d74-4c50-afa3-1ec803f12efe",
+    "Members": [
+      {
+        "id": "6aac4637-15dc-47c6-a193-363960f8296d",
+        "userPrincipalName": "bruno.santos@azpilot.onmicrosoft.com",
+        "displayName": "Bruno Santos"
+      }
+    ],
+    "ScopedMembers": []
+  },
+  {
+    "id": "b5c01228-8c6b-46e9-9037-dc3391dbe5d4",
+    "deletedDateTime": null,
+    "description": "Can manage global reader settings.",
+    "displayName": "Global Reader",
+    "roleTemplateId": "f2ef992c-3afb-46b9-b7cf-a126ee74c451",
+    "Members": [],
+    "ScopedMembers": []
+  },
+  {
+    "id": "ce782989-8603-4d28-8995-7242c9f2a867",
+    "deletedDateTime": null,
+    "description": "Can manage teams settings.",
+    "displayName": "Teams Administrator",
+    "roleTemplateId": "69091246-20e8-4a56-aa4d-066075b2a7a8",
+    "Members": [],
+    "ScopedMembers": []
+  },
+  {
+    "id": "04442a98-7939-4075-ae30-8dd80469ce77",
+    "deletedDateTime": null,
+    "description": "Can manage intune settings.",
+    "displayName": "Intune Administrator",
+    "roleTemplateId": "3a2c62db-5318-420d-8d74-23affee5d9d5",
+    "Members": [],
+    "ScopedMembers": []
+  },
+  {
+    "id": "1360b24f-5ac7-4e07-bc89-394d1c2cb666",
+    "deletedDateTime": null,
+    "description": "Can manage groups settings.",
+    "displayName": "Groups Administrator",
+    "roleTemplateId": "fdd7a751-b60b-444a-984c-02652fe8fa1c",
+    "Members": [],
+    "ScopedMembers": []
+  }
+]

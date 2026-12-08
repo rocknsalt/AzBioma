@@ -1,0 +1,44 @@
+[
+  {
+    "RoleName": "Contributor",
+    "PrincipalId": "797d202e-fa0b-43e1-bb20-0c64a8663b4d",
+    "PrincipalType": "User",
+    "PrincipalName": "Stefan Demir (Brightline)",
+    "PrincipalUPN": "stefan.demir_brightline-consulting.example#EXT#@azpilot.onmicrosoft.com",
+    "PrincipalAppId": "",
+    "UserType": "Guest",
+    "ScopeType": "Resource group",
+    "Scope": "/subscriptions/52076f5a-975e-4668-8a0a-3bc2cc822bd8/resourceGroups/rg-webshop-prod-weu-001",
+    "SubscriptionId": "52076f5a-975e-4668-8a0a-3bc2cc822bd8",
+    "CreatedOn": "2024-04-07T00:00:00.0000000Z",
+    "AssignmentId": "/subscriptions/52076f5a-975e-4668-8a0a-3bc2cc822bd8/resourceGroups/rg-webshop-prod-weu-001/providers/Microsoft.Authorization/roleAssignments/2846bfeb-df1b-4581-a213-ff24eedf62dd"
+  },
+  {
+    "RoleName": "Owner",
+    "PrincipalId": "23b24738-7be4-44f7-a2f6-51abd46364a0",
+    "PrincipalType": "User",
+    "PrincipalName": "Leon Vasquez (Brightline)",
+    "PrincipalUPN": "leon.vasquez_brightline-consulting.example#EXT#@azpilot.onmicrosoft.com",
+    "PrincipalAppId": "",
+    "UserType": "Guest",
+    "ScopeType": "Resource group",
+    "Scope": "/subscriptions/d33771c9-5553-4270-b587-4c70fa888e64/resourceGroups/rg-hackathon-q3-weu-001",
+    "SubscriptionId": "d33771c9-5553-4270-b587-4c70fa888e64",
+    "CreatedOn": "2026-08-11T00:00:00.0000000Z",
+    "AssignmentId": "/subscriptions/d33771c9-5553-4270-b587-4c70fa888e64/resourceGroups/rg-hackathon-q3-weu-001/providers/Microsoft.Authorization/roleAssignments/8c5d89a0-a7cf-45b5-a7e9-3a4e08d088ae"
+  },
+  {
+    "RoleName": "Contributor",
+    "PrincipalId": "addb7f14-f996-4756-865a-51958fbf8b2b",
+    "PrincipalType": "User",
+    "PrincipalName": "Magnus Ricci (Verdant)",
+    "PrincipalUPN": "magnus.ricci_verdantaudit.example#EXT#@azpilot.onmicrosoft.com",
+    "PrincipalAppId": "",
+    "UserType": "Guest",
+    "ScopeType": "Subscription",
+    "Scope": "/subscriptions/52076f5a-975e-4668-8a0a-3bc2cc822bd8",
+    "SubscriptionId": "52076f5a-975e-4668-8a0a-3bc2cc822bd8",
+    "CreatedOn": "2025-12-18T00:00:00.0000000Z",
+    "AssignmentId": "/subscriptions/52076f5a-975e-4668-8a0a-3bc2cc822bd8/providers/Microsoft.Authorization/roleAssignments/fc40049f-b74c-4468-922b-9103b1e89222"
+  }
+]

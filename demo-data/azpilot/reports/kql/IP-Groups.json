@@ -1,0 +1,45 @@
+[
+  {
+    "name": "ipg-onprem-old-ranges",
+    "subscriptionId": "52076f5a-975e-4668-8a0a-3bc2cc822bd8",
+    "Resource": "/subscriptions/52076f5a-975e-4668-8a0a-3bc2cc822bd8/resourceGroups/rg-hub-network-prod-weu-001/providers/Microsoft.Network/ipGroups/ipg-onprem-old-ranges",
+    "resourceGroup": "rg-hub-network-prod-weu-001",
+    "location": "westeurope",
+    "tags": {
+      "Environment": "Shared",
+      "Application": "Hub Network",
+      "CostCenter": "CC-3946",
+      "Owner": "gabriel.cieslak@azpilot.onmicrosoft.com"
+    },
+    "Details": {
+      "id": "/subscriptions/52076f5a-975e-4668-8a0a-3bc2cc822bd8/resourceGroups/rg-hub-network-prod-weu-001/providers/microsoft.network/ipgroups/ipg-onprem-old-ranges",
+      "name": "ipg-onprem-old-ranges",
+      "type": "microsoft.network/ipgroups",
+      "tenantId": "0b856d4f-eb2b-4721-9b7c-30788168d4f6",
+      "kind": "",
+      "location": "westeurope",
+      "resourceGroup": "rg-hub-network-prod-weu-001",
+      "subscriptionId": "52076f5a-975e-4668-8a0a-3bc2cc822bd8",
+      "managedBy": "",
+      "sku": null,
+      "plan": null,
+      "properties": {
+        "ipAddresses": [
+          "192.168.40.0/24",
+          "192.168.41.0/24"
+        ],
+        "firewalls": [],
+        "firewallPolicies": []
+      },
+      "tags": {
+        "Environment": "Shared",
+        "Application": "Hub Network",
+        "CostCenter": "CC-3946",
+        "Owner": "gabriel.cieslak@azpilot.onmicrosoft.com"
+      },
+      "identity": null,
+      "zones": null,
+      "extendedLocation": null
+    }
+  }
+]

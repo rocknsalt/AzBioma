@@ -1,0 +1,44 @@
+[
+  {
+    "name": "avset-legacy-web",
+    "subscriptionId": "52076f5a-975e-4668-8a0a-3bc2cc822bd8",
+    "Resource": "/subscriptions/52076f5a-975e-4668-8a0a-3bc2cc822bd8/resourceGroups/rg-webshop-prod-weu-001/providers/Microsoft.Compute/availabilitySets/avset-legacy-web",
+    "resourceGroup": "rg-webshop-prod-weu-001",
+    "location": "westeurope",
+    "tags": {
+      "Environment": "Production",
+      "Application": "Webshop",
+      "CostCenter": "CC-3811",
+      "Owner": "camille.albrecht@azpilot.onmicrosoft.com"
+    },
+    "Details": {
+      "id": "/subscriptions/52076f5a-975e-4668-8a0a-3bc2cc822bd8/resourceGroups/rg-webshop-prod-weu-001/providers/microsoft.compute/availabilitysets/avset-legacy-web",
+      "name": "avset-legacy-web",
+      "type": "microsoft.compute/availabilitysets",
+      "tenantId": "0b856d4f-eb2b-4721-9b7c-30788168d4f6",
+      "kind": "",
+      "location": "westeurope",
+      "resourceGroup": "rg-webshop-prod-weu-001",
+      "subscriptionId": "52076f5a-975e-4668-8a0a-3bc2cc822bd8",
+      "managedBy": "",
+      "sku": {
+        "name": "Aligned"
+      },
+      "plan": null,
+      "properties": {
+        "platformFaultDomainCount": 2,
+        "platformUpdateDomainCount": 5,
+        "virtualMachines": []
+      },
+      "tags": {
+        "Environment": "Production",
+        "Application": "Webshop",
+        "CostCenter": "CC-3811",
+        "Owner": "camille.albrecht@azpilot.onmicrosoft.com"
+      },
+      "identity": null,
+      "zones": null,
+      "extendedLocation": null
+    }
+  }
+]

@@ -1,0 +1,31 @@
+# Description: Custom policy definitions that are not assigned anywhere and are not part of any policy set (initiative) — tenant wide
+// Resource Graph has no anti-join, so: left-outer join, then keep the rows that found no match.
+policyresources
+| where type =~ 'microsoft.authorization/policydefinitions'
+| where tostring(properties.policyType) =~ 'Custom'
+| extend defId = tolower(id)
+| join kind=leftouter (
+    policyresources
+    | where type =~ 'microsoft.authorization/policyassignments'
+    | summarize assignments = count() by defId = tolower(tostring(properties.policyDefinitionId))
+) on defId
+// Only custom sets can contain a custom definition, which keeps this side of the join small.
+| join kind=leftouter (
+    policyresources
+    | where type =~ 'microsoft.authorization/policysetdefinitions'
+    | where tostring(properties.policyType) =~ 'Custom'
+    | mv-expand member = properties.policyDefinitions
+    | summarize sets = count() by defId = tolower(tostring(member.policyDefinitionId))
+) on defId
+| where isnull(assignments) and isnull(sets)
+| extend DefinedAt = tostring(split(defId, '/providers/microsoft.authorization/')[0])
+| extend ScopeType = case(DefinedAt startswith '/providers/microsoft.management/managementgroups/', 'Management group',
+                          DefinedAt startswith '/subscriptions/', 'Subscription', 'Tenant')
+| project Name = name,
+          DisplayName = tostring(properties.displayName),
+          Category = tostring(properties.metadata.category),
+          ScopeType, DefinedAt,
+          SubscriptionId = subscriptionId,
+          Description = tostring(properties.description),
+          DefinitionId = id
+| order by ScopeType asc, DisplayName asc

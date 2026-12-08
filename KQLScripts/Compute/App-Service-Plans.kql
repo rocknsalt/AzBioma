@@ -1,0 +1,6 @@
+# Description: App Service plans without hosting Apps.
+resources
+| where type =~ "microsoft.web/serverfarms"
+| where properties.numberOfSites == 0
+| extend Details = pack_all()
+| project name, subscriptionId, Resource=id, resourceGroup, location, Sku=sku.name, Tier=sku.tier, tags ,Details

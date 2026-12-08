@@ -1,0 +1,208 @@
+[
+  {
+    "name": "asp-devops-shared-weu-01",
+    "subscriptionId": "a60770d4-0ea5-487a-bf4d-9c9d9b3a7120",
+    "Resource": "/subscriptions/a60770d4-0ea5-487a-bf4d-9c9d9b3a7120/resourceGroups/rg-devops-shared-weu-001/providers/Microsoft.Web/serverfarms/asp-devops-shared-weu-01",
+    "resourceGroup": "rg-devops-shared-weu-001",
+    "location": "westeurope",
+    "Sku": "B1",
+    "Tier": "Basic",
+    "tags": {
+      "Environment": "Shared",
+      "Application": "DevOps",
+      "CostCenter": "CC-1988",
+      "Owner": "camille.albrecht@azpilot.onmicrosoft.com"
+    },
+    "Details": {
+      "id": "/subscriptions/a60770d4-0ea5-487a-bf4d-9c9d9b3a7120/resourceGroups/rg-devops-shared-weu-001/providers/microsoft.web/serverfarms/asp-devops-shared-weu-01",
+      "name": "asp-devops-shared-weu-01",
+      "type": "microsoft.web/serverfarms",
+      "tenantId": "0b856d4f-eb2b-4721-9b7c-30788168d4f6",
+      "kind": "app",
+      "location": "westeurope",
+      "resourceGroup": "rg-devops-shared-weu-001",
+      "subscriptionId": "a60770d4-0ea5-487a-bf4d-9c9d9b3a7120",
+      "managedBy": "",
+      "sku": {
+        "name": "B1",
+        "tier": "Basic",
+        "size": "B1",
+        "family": "B",
+        "capacity": 1
+      },
+      "plan": null,
+      "properties": {
+        "numberOfSites": 0,
+        "maximumNumberOfWorkers": 10,
+        "status": "Ready",
+        "provisioningState": "Succeeded",
+        "reserved": false,
+        "zoneRedundant": false
+      },
+      "tags": {
+        "Environment": "Shared",
+        "Application": "DevOps",
+        "CostCenter": "CC-1988",
+        "Owner": "camille.albrecht@azpilot.onmicrosoft.com"
+      },
+      "identity": null,
+      "zones": null,
+      "extendedLocation": null
+    }
+  },
+  {
+    "name": "asp-legacy-intranet-weu-01",
+    "subscriptionId": "52076f5a-975e-4668-8a0a-3bc2cc822bd8",
+    "Resource": "/subscriptions/52076f5a-975e-4668-8a0a-3bc2cc822bd8/resourceGroups/rg-hr-portal-prod-weu-001/providers/Microsoft.Web/serverfarms/asp-legacy-intranet-weu-01",
+    "resourceGroup": "rg-hr-portal-prod-weu-001",
+    "location": "westeurope",
+    "Sku": "S1",
+    "Tier": "Standard",
+    "tags": {
+      "Environment": "Production",
+      "Application": "HR Portal",
+      "CostCenter": "CC-3226",
+      "Owner": "julia.jensen@azpilot.onmicrosoft.com"
+    },
+    "Details": {
+      "id": "/subscriptions/52076f5a-975e-4668-8a0a-3bc2cc822bd8/resourceGroups/rg-hr-portal-prod-weu-001/providers/microsoft.web/serverfarms/asp-legacy-intranet-weu-01",
+      "name": "asp-legacy-intranet-weu-01",
+      "type": "microsoft.web/serverfarms",
+      "tenantId": "0b856d4f-eb2b-4721-9b7c-30788168d4f6",
+      "kind": "app",
+      "location": "westeurope",
+      "resourceGroup": "rg-hr-portal-prod-weu-001",
+      "subscriptionId": "52076f5a-975e-4668-8a0a-3bc2cc822bd8",
+      "managedBy": "",
+      "sku": {
+        "name": "S1",
+        "tier": "Standard",
+        "size": "S1",
+        "family": "S",
+        "capacity": 1
+      },
+      "plan": null,
+      "properties": {
+        "numberOfSites": 0,
+        "maximumNumberOfWorkers": 10,
+        "status": "Ready",
+        "provisioningState": "Succeeded",
+        "reserved": false,
+        "zoneRedundant": false
+      },
+      "tags": {
+        "Environment": "Production",
+        "Application": "HR Portal",
+        "CostCenter": "CC-3226",
+        "Owner": "julia.jensen@azpilot.onmicrosoft.com"
+      },
+      "identity": null,
+      "zones": null,
+      "extendedLocation": null
+    }
+  },
+  {
+    "name": "asp-poc-iot-neu-01",
+    "subscriptionId": "a60770d4-0ea5-487a-bf4d-9c9d9b3a7120",
+    "Resource": "/subscriptions/a60770d4-0ea5-487a-bf4d-9c9d9b3a7120/resourceGroups/rg-poc-iot-neu-001/providers/Microsoft.Web/serverfarms/asp-poc-iot-neu-01",
+    "resourceGroup": "rg-poc-iot-neu-001",
+    "location": "northeurope",
+    "Sku": "B1",
+    "Tier": "Basic",
+    "tags": {
+      "Environment": "Development",
+      "Application": "IoT Pilot",
+      "CostCenter": "CC-2944",
+      "Owner": "julia.jensen@azpilot.onmicrosoft.com"
+    },
+    "Details": {
+      "id": "/subscriptions/a60770d4-0ea5-487a-bf4d-9c9d9b3a7120/resourceGroups/rg-poc-iot-neu-001/providers/microsoft.web/serverfarms/asp-poc-iot-neu-01",
+      "name": "asp-poc-iot-neu-01",
+      "type": "microsoft.web/serverfarms",
+      "tenantId": "0b856d4f-eb2b-4721-9b7c-30788168d4f6",
+      "kind": "app",
+      "location": "northeurope",
+      "resourceGroup": "rg-poc-iot-neu-001",
+      "subscriptionId": "a60770d4-0ea5-487a-bf4d-9c9d9b3a7120",
+      "managedBy": "",
+      "sku": {
+        "name": "B1",
+        "tier": "Basic",
+        "size": "B1",
+        "family": "B",
+        "capacity": 1
+      },
+      "plan": null,
+      "properties": {
+        "numberOfSites": 0,
+        "maximumNumberOfWorkers": 10,
+        "status": "Ready",
+        "provisioningState": "Succeeded",
+        "reserved": false,
+        "zoneRedundant": false
+      },
+      "tags": {
+        "Environment": "Development",
+        "Application": "IoT Pilot",
+        "CostCenter": "CC-2944",
+        "Owner": "julia.jensen@azpilot.onmicrosoft.com"
+      },
+      "identity": null,
+      "zones": null,
+      "extendedLocation": null
+    }
+  },
+  {
+    "name": "asp-hackathon-weu-01",
+    "subscriptionId": "d33771c9-5553-4270-b587-4c70fa888e64",
+    "Resource": "/subscriptions/d33771c9-5553-4270-b587-4c70fa888e64/resourceGroups/rg-hackathon-q3-weu-001/providers/Microsoft.Web/serverfarms/asp-hackathon-weu-01",
+    "resourceGroup": "rg-hackathon-q3-weu-001",
+    "location": "westeurope",
+    "Sku": "P1v3",
+    "Tier": "PremiumV3",
+    "tags": {
+      "Environment": "Sandbox",
+      "Application": "Hackathon",
+      "CostCenter": "CC-2788",
+      "Owner": "mei.jensen@azpilot.onmicrosoft.com",
+      "Expiration": "2026-10-21"
+    },
+    "Details": {
+      "id": "/subscriptions/d33771c9-5553-4270-b587-4c70fa888e64/resourceGroups/rg-hackathon-q3-weu-001/providers/microsoft.web/serverfarms/asp-hackathon-weu-01",
+      "name": "asp-hackathon-weu-01",
+      "type": "microsoft.web/serverfarms",
+      "tenantId": "0b856d4f-eb2b-4721-9b7c-30788168d4f6",
+      "kind": "app",
+      "location": "westeurope",
+      "resourceGroup": "rg-hackathon-q3-weu-001",
+      "subscriptionId": "d33771c9-5553-4270-b587-4c70fa888e64",
+      "managedBy": "",
+      "sku": {
+        "name": "P1v3",
+        "tier": "PremiumV3",
+        "size": "P1v3",
+        "family": "P",
+        "capacity": 1
+      },
+      "plan": null,
+      "properties": {
+        "numberOfSites": 0,
+        "maximumNumberOfWorkers": 10,
+        "status": "Ready",
+        "provisioningState": "Succeeded",
+        "reserved": false,
+        "zoneRedundant": false
+      },
+      "tags": {
+        "Environment": "Sandbox",
+        "Application": "Hackathon",
+        "CostCenter": "CC-2788",
+        "Owner": "mei.jensen@azpilot.onmicrosoft.com",
+        "Expiration": "2026-10-21"
+      },
+      "identity": null,
+      "zones": null,
+      "extendedLocation": null
+    }
+  }
+]

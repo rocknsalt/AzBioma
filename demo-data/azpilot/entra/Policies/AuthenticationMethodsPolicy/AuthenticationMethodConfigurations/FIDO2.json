@@ -1,0 +1,20 @@
+{
+  "@odata.type": "#microsoft.graph.fido2AuthenticationMethodConfiguration",
+  "id": "Fido2",
+  "state": "enabled",
+  "includeTargets": [
+    {
+      "targetType": "group",
+      "id": "all_users",
+      "isRegistrationRequired": false
+    }
+  ],
+  "excludeTargets": [],
+  "isSelfServiceRegistrationAllowed": true,
+  "isAttestationEnforced": true,
+  "keyRestrictions": {
+    "isEnforced": false,
+    "enforcementType": "block",
+    "aaGuids": []
+  }
+}

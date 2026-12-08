@@ -1,0 +1,6 @@
+# Description: Load Balancers without backend address pools and without Inbound NAT Rules.
+resources
+| where type == "microsoft.network/loadbalancers"
+| where properties.backendAddressPools == "[]" and properties.inboundNatRules == "[]"
+| extend Details = pack_all()
+| project name, subscriptionId, Resource=id, resourceGroup, location, Type=tostring(sku.name), tags, Details

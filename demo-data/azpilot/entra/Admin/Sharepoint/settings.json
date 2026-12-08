@@ -1,0 +1,14 @@
+{
+  "sharingCapability": "externalUserSharingOnly",
+  "sharingDomainRestrictionMode": "none",
+  "allowedDomainListForSyncApp": [],
+  "isSiteCreationEnabled": true,
+  "isSyncButtonHiddenOnPersonalSite": false,
+  "tenantDefaultTimezone": "(UTC+01:00) Amsterdam, Berlin, Bern, Rome, Stockholm, Vienna",
+  "deletedUserPersonalSiteRetentionPeriodInDays": 365,
+  "idleSessionSignOut": {
+    "isEnabled": true,
+    "warnAfterInSeconds": 3300,
+    "signOutAfterInSeconds": 3600
+  }
+}

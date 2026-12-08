@@ -1,0 +1,7 @@
+# Description: Find NICs where an IP configuration has a Public IP resource attached (asset exposure query)
+Resources
+| where type =~ 'microsoft.network/networkinterfaces'
+| mv-expand ipconf = properties.ipConfigurations
+| extend pipId = tostring(ipconf.properties.publicIPAddress.id)
+| where isnotempty(pipId)
+| project subscriptionId, resourceGroup, nic = name, location, pipId

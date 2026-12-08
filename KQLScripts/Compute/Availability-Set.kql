@@ -1,0 +1,7 @@
+# Description: Availability Sets that not associated to any Virtual Machine (VM) or Virtual Machine Scale Set (VMSS) and not related to Azure Site Recovery.
+Resources
+| where type =~ 'Microsoft.Compute/availabilitySets'
+| where properties.virtualMachines == "[]"
+| where not(name endswith "-asr")
+| extend Details = pack_all()
+| project name, subscriptionId, Resource=id, resourceGroup, location, tags, Details

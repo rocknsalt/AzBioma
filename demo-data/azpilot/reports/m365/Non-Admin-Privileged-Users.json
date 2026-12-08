@@ -1,0 +1,62 @@
+[
+  {
+    "DisplayName": "Laila Bianchi",
+    "UserPrincipalName": "laila.bianchi@azpilot.onmicrosoft.com",
+    "AssignedRole": "Global Administrator",
+    "RoleId": "62e90394-69f5-4237-9190-012177145e10",
+    "PrincipalId": "cd86e8d1-3e99-4a04-8430-699660eb6c12",
+    "AssignmentType": "Active (Permanent)",
+    "PIMScheduleInfo": "N/A",
+    "Status": "Non-Admin User with Privileged Role"
+  },
+  {
+    "DisplayName": "Alicja Grabowski",
+    "UserPrincipalName": "alicja.grabowski@azpilot.onmicrosoft.com",
+    "AssignedRole": "Helpdesk Administrator",
+    "RoleId": "729827e3-9c14-49f7-bb1b-9608f156bbb8",
+    "PrincipalId": "c3896838-4538-442c-9463-a0dbcc1435f1",
+    "AssignmentType": "Active (Permanent)",
+    "PIMScheduleInfo": "N/A",
+    "Status": "Non-Admin User with Privileged Role"
+  },
+  {
+    "DisplayName": "Bruno Santos",
+    "UserPrincipalName": "bruno.santos@azpilot.onmicrosoft.com",
+    "AssignedRole": "Billing Administrator",
+    "RoleId": "b0f54661-2d74-4c50-afa3-1ec803f12efe",
+    "PrincipalId": "6aac4637-15dc-47c6-a193-363960f8296d",
+    "AssignmentType": "Active (Permanent)",
+    "PIMScheduleInfo": "N/A",
+    "Status": "Non-Admin User with Privileged Role"
+  },
+  {
+    "DisplayName": "Rania Lopez",
+    "UserPrincipalName": "rania.lopez@azpilot.onmicrosoft.com",
+    "AssignedRole": "Security Administrator",
+    "RoleId": "194ae4cb-b126-40b2-bd5b-6091b380977d",
+    "PrincipalId": "a8ba7686-1ddf-4f14-91c1-13d0af04240f",
+    "AssignmentType": "PIM Eligible",
+    "PIMScheduleInfo": "Expires: 2027-05-04T00:00:00Z",
+    "Status": "Non-Admin User with Privileged Role"
+  },
+  {
+    "DisplayName": "Sofia Zielinski",
+    "UserPrincipalName": "sofia.zielinski@azpilot.onmicrosoft.com",
+    "AssignedRole": "SharePoint Administrator",
+    "RoleId": "f28a1f50-f6e7-4571-818b-6a12f2af6b6c",
+    "PrincipalId": "4747d219-c7ef-4d48-87dd-8fe8d5097239",
+    "AssignmentType": "Active (Permanent)",
+    "PIMScheduleInfo": "N/A",
+    "Status": "Non-Admin User with Privileged Role"
+  },
+  {
+    "DisplayName": "Rania Walker",
+    "UserPrincipalName": "rania.walker@azpilot.onmicrosoft.com",
+    "AssignedRole": "Teams Administrator",
+    "RoleId": "69091246-20e8-4a56-aa4d-066075b2a7a8",
+    "PrincipalId": "16b36949-936a-4e99-b3e3-50c9e45531c4",
+    "AssignmentType": "PIM Eligible",
+    "PIMScheduleInfo": "Expires: 2027-07-23T00:00:00Z",
+    "Status": "Non-Admin User with Privileged Role"
+  }
+]

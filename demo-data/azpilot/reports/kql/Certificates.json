@@ -1,0 +1,125 @@
+[
+  {
+    "name": "cert-webshop-legacy-2024",
+    "subscriptionId": "52076f5a-975e-4668-8a0a-3bc2cc822bd8",
+    "Resource": "/subscriptions/52076f5a-975e-4668-8a0a-3bc2cc822bd8/resourceGroups/rg-webshop-prod-weu-001/providers/Microsoft.Web/certificates/cert-webshop-legacy-2024",
+    "resourceGroup": "rg-webshop-prod-weu-001",
+    "location": "westeurope",
+    "Details": {
+      "id": "/subscriptions/52076f5a-975e-4668-8a0a-3bc2cc822bd8/resourceGroups/rg-webshop-prod-weu-001/providers/microsoft.web/certificates/cert-webshop-legacy-2024",
+      "name": "cert-webshop-legacy-2024",
+      "type": "microsoft.web/certificates",
+      "tenantId": "0b856d4f-eb2b-4721-9b7c-30788168d4f6",
+      "kind": "",
+      "location": "westeurope",
+      "resourceGroup": "rg-webshop-prod-weu-001",
+      "subscriptionId": "52076f5a-975e-4668-8a0a-3bc2cc822bd8",
+      "managedBy": "",
+      "sku": null,
+      "plan": null,
+      "properties": {
+        "subjectName": "shop-old.azpilot-demo.example",
+        "hostNames": [
+          "shop-old.azpilot-demo.example"
+        ],
+        "issuer": "Sectigo RSA Domain Validation Secure Server CA",
+        "thumbprint": "A869B7D05716FF159B1FFD103A508F659B73B864",
+        "issueDate": "2025-04-02T00:00:00.000Z",
+        "expirationDate": "2026-04-02T00:00:00.000Z",
+        "valid": false,
+        "provisioningState": "Succeeded"
+      },
+      "tags": {
+        "Environment": "Production",
+        "Application": "Webshop",
+        "CostCenter": "CC-3811",
+        "Owner": "camille.albrecht@azpilot.onmicrosoft.com"
+      },
+      "identity": null,
+      "zones": null,
+      "extendedLocation": null
+    }
+  },
+  {
+    "name": "cert-intranet-2025",
+    "subscriptionId": "52076f5a-975e-4668-8a0a-3bc2cc822bd8",
+    "Resource": "/subscriptions/52076f5a-975e-4668-8a0a-3bc2cc822bd8/resourceGroups/rg-hr-portal-prod-weu-001/providers/Microsoft.Web/certificates/cert-intranet-2025",
+    "resourceGroup": "rg-hr-portal-prod-weu-001",
+    "location": "westeurope",
+    "Details": {
+      "id": "/subscriptions/52076f5a-975e-4668-8a0a-3bc2cc822bd8/resourceGroups/rg-hr-portal-prod-weu-001/providers/microsoft.web/certificates/cert-intranet-2025",
+      "name": "cert-intranet-2025",
+      "type": "microsoft.web/certificates",
+      "tenantId": "0b856d4f-eb2b-4721-9b7c-30788168d4f6",
+      "kind": "",
+      "location": "westeurope",
+      "resourceGroup": "rg-hr-portal-prod-weu-001",
+      "subscriptionId": "52076f5a-975e-4668-8a0a-3bc2cc822bd8",
+      "managedBy": "",
+      "sku": null,
+      "plan": null,
+      "properties": {
+        "subjectName": "intranet.azpilot-demo.example",
+        "hostNames": [
+          "intranet.azpilot-demo.example"
+        ],
+        "issuer": "DigiCert Global G2 TLS RSA SHA256 2020 CA1",
+        "thumbprint": "32C9C70D91F37FBDD91AF8FE82A8A282E48FCE08",
+        "issueDate": "2025-09-22T00:00:00.000Z",
+        "expirationDate": "2026-09-22T00:00:00.000Z",
+        "valid": false,
+        "provisioningState": "Succeeded"
+      },
+      "tags": {
+        "Environment": "Production",
+        "Application": "HR Portal",
+        "CostCenter": "CC-3226",
+        "Owner": "julia.jensen@azpilot.onmicrosoft.com"
+      },
+      "identity": null,
+      "zones": null,
+      "extendedLocation": null
+    }
+  },
+  {
+    "name": "cert-crm-sandbox",
+    "subscriptionId": "a60770d4-0ea5-487a-bf4d-9c9d9b3a7120",
+    "Resource": "/subscriptions/a60770d4-0ea5-487a-bf4d-9c9d9b3a7120/resourceGroups/rg-crm-dev-weu-001/providers/Microsoft.Web/certificates/cert-crm-sandbox",
+    "resourceGroup": "rg-crm-dev-weu-001",
+    "location": "westeurope",
+    "Details": {
+      "id": "/subscriptions/a60770d4-0ea5-487a-bf4d-9c9d9b3a7120/resourceGroups/rg-crm-dev-weu-001/providers/microsoft.web/certificates/cert-crm-sandbox",
+      "name": "cert-crm-sandbox",
+      "type": "microsoft.web/certificates",
+      "tenantId": "0b856d4f-eb2b-4721-9b7c-30788168d4f6",
+      "kind": "",
+      "location": "westeurope",
+      "resourceGroup": "rg-crm-dev-weu-001",
+      "subscriptionId": "a60770d4-0ea5-487a-bf4d-9c9d9b3a7120",
+      "managedBy": "",
+      "sku": null,
+      "plan": null,
+      "properties": {
+        "subjectName": "crm-dev.azpilot-demo.example",
+        "hostNames": [
+          "crm-dev.azpilot-demo.example"
+        ],
+        "issuer": "Let's Encrypt R10",
+        "thumbprint": "339E31AA9BEF90AD2610F59634344D3F8541E711",
+        "issueDate": "2025-10-24T00:00:00.000Z",
+        "expirationDate": "2026-10-24T00:00:00.000Z",
+        "valid": false,
+        "provisioningState": "Succeeded"
+      },
+      "tags": {
+        "Environment": "Development",
+        "Application": "CRM",
+        "CostCenter": "CC-4174",
+        "Owner": "julia.jensen@azpilot.onmicrosoft.com"
+      },
+      "identity": null,
+      "zones": null,
+      "extendedLocation": null
+    }
+  }
+]

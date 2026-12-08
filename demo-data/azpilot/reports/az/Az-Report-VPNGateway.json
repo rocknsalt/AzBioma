@@ -1,0 +1,32 @@
+[
+  {
+    "SubscriptionName": "AzPilot-Prod",
+    "SubscriptionId": "52076f5a-975e-4668-8a0a-3bc2cc822bd8",
+    "Name": "vpng-hub-prod-weu-01",
+    "ResourceGroup": "rg-hub-network-prod-weu-001",
+    "Location": "westeurope",
+    "Sku": "VpnGw1",
+    "VpnType": "RouteBased",
+    "Connections": 3,
+    "ConnectedNow": 2,
+    "IngressGB30d": 219.8,
+    "EgressGB30d": 627.3,
+    "AvgBandwidthKBps": 472.7,
+    "Status": "ACTIVE"
+  },
+  {
+    "SubscriptionName": "AzPilot-Prod",
+    "SubscriptionId": "52076f5a-975e-4668-8a0a-3bc2cc822bd8",
+    "Name": "vpng-legacy-site-neu-01",
+    "ResourceGroup": "rg-hub-network-prod-neu-001",
+    "Location": "northeurope",
+    "Sku": "VpnGw1",
+    "VpnType": "RouteBased",
+    "Connections": 0,
+    "ConnectedNow": 0,
+    "IngressGB30d": 0,
+    "EgressGB30d": 0,
+    "AvgBandwidthKBps": 0,
+    "Status": "IDLE"
+  }
+]

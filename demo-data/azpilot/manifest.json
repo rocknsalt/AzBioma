@@ -1,0 +1,1671 @@
+[
+  {
+    "type": "kql",
+    "name": "Managed-Disks.kql",
+    "category": "Storage",
+    "file": "reports/kql/Managed-Disks.json",
+    "rows": 8,
+    "inactive": 0,
+    "columns": [
+      "name",
+      "subscriptionId",
+      "Resource",
+      "resourceGroup",
+      "location",
+      "diskType",
+      "diskSizeGB",
+      "timeCreated",
+      "tags",
+      "Details"
+    ]
+  },
+  {
+    "type": "kql",
+    "name": "Availability-Set.kql",
+    "category": "Compute",
+    "file": "reports/kql/Availability-Set.json",
+    "rows": 1,
+    "inactive": 0,
+    "columns": [
+      "name",
+      "subscriptionId",
+      "Resource",
+      "resourceGroup",
+      "location",
+      "tags",
+      "Details"
+    ]
+  },
+  {
+    "type": "kql",
+    "name": "App-Service-Plans.kql",
+    "category": "Compute",
+    "file": "reports/kql/App-Service-Plans.json",
+    "rows": 4,
+    "inactive": 0,
+    "columns": [
+      "name",
+      "subscriptionId",
+      "Resource",
+      "resourceGroup",
+      "location",
+      "Sku",
+      "Tier",
+      "tags",
+      "Details"
+    ]
+  },
+  {
+    "type": "kql",
+    "name": "API-Connections.kql",
+    "category": "Others",
+    "file": "reports/kql/API-Connections.json",
+    "rows": 5,
+    "inactive": 0,
+    "columns": [
+      "name",
+      "displayName",
+      "apiType",
+      "status",
+      "subscriptionId",
+      "Resource",
+      "resourceGroup",
+      "location",
+      "tags",
+      "Details"
+    ]
+  },
+  {
+    "type": "kql",
+    "name": "Certificates.kql",
+    "category": "Others",
+    "file": "reports/kql/Certificates.json",
+    "rows": 3,
+    "inactive": 0,
+    "columns": [
+      "name",
+      "subscriptionId",
+      "Resource",
+      "resourceGroup",
+      "location",
+      "Details"
+    ]
+  },
+  {
+    "type": "kql",
+    "name": "Public-Network-Access-Enabled.kql",
+    "category": "Governance",
+    "file": "reports/kql/Public-Network-Access-Enabled.json",
+    "rows": 17,
+    "inactive": 0,
+    "columns": [
+      "subscriptionId",
+      "resourceGroup",
+      "name",
+      "type",
+      "location",
+      "pna",
+      "sku"
+    ]
+  },
+  {
+    "type": "kql",
+    "name": "SQL-elastic-pool.kql",
+    "category": "Database",
+    "file": "reports/kql/SQL-elastic-pool.json",
+    "rows": 2,
+    "inactive": 0,
+    "columns": [
+      "name",
+      "Resource",
+      "resourceGroup",
+      "location",
+      "subscriptionId",
+      "tags",
+      "Details"
+    ]
+  },
+  {
+    "type": "kql",
+    "name": "Network-Security-Groups.kql",
+    "category": "Networking",
+    "file": "reports/kql/Network-Security-Groups.json",
+    "rows": 3,
+    "inactive": 0,
+    "columns": [
+      "name",
+      "subscriptionId",
+      "Resource",
+      "resourceGroup",
+      "location",
+      "tags",
+      "Details"
+    ]
+  },
+  {
+    "type": "kql",
+    "name": "Exposed-Internet-Ports.kql",
+    "category": "Governance",
+    "file": "reports/kql/Exposed-Internet-Ports.json",
+    "rows": 3,
+    "inactive": 0,
+    "columns": [
+      "subscriptionId",
+      "resourceGroup",
+      "nsg",
+      "ruleName",
+      "priority",
+      "sourceSingle",
+      "sourceMany",
+      "portSingle",
+      "portMany"
+    ]
+  },
+  {
+    "type": "kql",
+    "name": "Network-Interfaces.kql",
+    "category": "Networking",
+    "file": "reports/kql/Network-Interfaces.json",
+    "rows": 4,
+    "inactive": 0,
+    "columns": [
+      "name",
+      "subscriptionId",
+      "Resource",
+      "resourceGroup",
+      "location",
+      "kind",
+      "tags",
+      "Details"
+    ]
+  },
+  {
+    "type": "kql",
+    "name": "Public-IPs.kql",
+    "category": "Networking",
+    "file": "reports/kql/Public-IPs.json",
+    "rows": 4,
+    "inactive": 0,
+    "columns": [
+      "name",
+      "subscriptionId",
+      "Resource",
+      "resourceGroup",
+      "location",
+      "Type",
+      "AllocationMethod",
+      "tags",
+      "Details"
+    ]
+  },
+  {
+    "type": "kql",
+    "name": "Public-IP-Info.kql",
+    "category": "Governance",
+    "file": "reports/kql/Public-IP-Info.json",
+    "rows": 2,
+    "inactive": 0,
+    "columns": [
+      "subscriptionId",
+      "resourceGroup",
+      "nic",
+      "location",
+      "pipId"
+    ]
+  },
+  {
+    "type": "kql",
+    "name": "Virtual-Network-Gateways.kql",
+    "category": "Networking",
+    "file": "reports/kql/Virtual-Network-Gateways.json",
+    "rows": 1,
+    "inactive": 0,
+    "columns": [
+      "name",
+      "subscriptionId",
+      "Resource",
+      "resourceGroup",
+      "location",
+      "GatewayType",
+      "SKU",
+      "Tier",
+      "tags",
+      "Details"
+    ]
+  },
+  {
+    "type": "kql",
+    "name": "Application-Gateways.kql",
+    "category": "Networking",
+    "file": "reports/kql/Application-Gateways.json",
+    "rows": 1,
+    "inactive": 0,
+    "columns": [
+      "name",
+      "subscriptionId",
+      "Resource",
+      "resourceGroup",
+      "location",
+      "SKUTier",
+      "SKUCapacity",
+      "tags",
+      "Details"
+    ]
+  },
+  {
+    "type": "kql",
+    "name": "DDoS-Protections.kql",
+    "category": "Networking",
+    "file": "reports/kql/DDoS-Protections.json",
+    "rows": 1,
+    "inactive": 0,
+    "columns": [
+      "name",
+      "subscriptionId",
+      "Resource",
+      "resourceGroup",
+      "location",
+      "tags",
+      "Details"
+    ]
+  },
+  {
+    "type": "kql",
+    "name": "Front-Door-WAF-Policy.kql",
+    "category": "Networking",
+    "file": "reports/kql/Front-Door-WAF-Policy.json",
+    "rows": 1,
+    "inactive": 0,
+    "columns": [
+      "name",
+      "Resource",
+      "resourceGroup",
+      "location",
+      "subscriptionId",
+      "Sku",
+      "tags",
+      "Details"
+    ]
+  },
+  {
+    "type": "kql",
+    "name": "IP-Groups.kql",
+    "category": "Networking",
+    "file": "reports/kql/IP-Groups.json",
+    "rows": 1,
+    "inactive": 0,
+    "columns": [
+      "name",
+      "subscriptionId",
+      "Resource",
+      "resourceGroup",
+      "location",
+      "tags",
+      "Details"
+    ]
+  },
+  {
+    "type": "kql",
+    "name": "Load-Balancers.kql",
+    "category": "Networking",
+    "file": "reports/kql/Load-Balancers.json",
+    "rows": 1,
+    "inactive": 0,
+    "columns": [
+      "name",
+      "subscriptionId",
+      "Resource",
+      "resourceGroup",
+      "location",
+      "Type",
+      "tags",
+      "Details"
+    ]
+  },
+  {
+    "type": "kql",
+    "name": "NAT-Gateways.kql",
+    "category": "Networking",
+    "file": "reports/kql/NAT-Gateways.json",
+    "rows": 1,
+    "inactive": 0,
+    "columns": [
+      "name",
+      "subscriptionId",
+      "Resource",
+      "resourceGroup",
+      "location",
+      "Sku",
+      "Tier",
+      "tags",
+      "Details"
+    ]
+  },
+  {
+    "type": "kql",
+    "name": "Private-DNS-zones.kql",
+    "category": "Networking",
+    "file": "reports/kql/Private-DNS-zones.json",
+    "rows": 2,
+    "inactive": 0,
+    "columns": [
+      "name",
+      "subscriptionId",
+      "Resource",
+      "resourceGroup",
+      "location",
+      "NumberOfRecordSets",
+      "tags",
+      "Details"
+    ]
+  },
+  {
+    "type": "kql",
+    "name": "Route-Tables.kql",
+    "category": "Networking",
+    "file": "reports/kql/Route-Tables.json",
+    "rows": 2,
+    "inactive": 0,
+    "columns": [
+      "name",
+      "subscriptionId",
+      "Resource",
+      "resourceGroup",
+      "location",
+      "tags",
+      "Details"
+    ]
+  },
+  {
+    "type": "kql",
+    "name": "Traffic-Manager-Profiles.kql",
+    "category": "Networking",
+    "file": "reports/kql/Traffic-Manager-Profiles.json",
+    "rows": 1,
+    "inactive": 0,
+    "columns": [
+      "name",
+      "subscriptionId",
+      "Resource",
+      "resourceGroup",
+      "location",
+      "tags",
+      "Details"
+    ]
+  },
+  {
+    "type": "kql",
+    "name": "Virtual-Networks.kql",
+    "category": "Networking",
+    "file": "reports/kql/Virtual-Networks.json",
+    "rows": 1,
+    "inactive": 0,
+    "columns": [
+      "name",
+      "subscriptionId",
+      "Resource",
+      "resourceGroup",
+      "location",
+      "tags",
+      "Details"
+    ]
+  },
+  {
+    "type": "kql",
+    "name": "Private-Endpoints.kql",
+    "category": "Networking",
+    "file": "reports/kql/Private-Endpoints.json",
+    "rows": 2,
+    "inactive": 0,
+    "columns": [
+      "name",
+      "subscriptionId",
+      "Resource",
+      "resourceGroup",
+      "location",
+      "serviceName",
+      "serviceTypeEnum",
+      "groupIds",
+      "vnetId",
+      "vnetName",
+      "subnetId",
+      "subnetName",
+      "tags",
+      "Details"
+    ]
+  },
+  {
+    "type": "kql",
+    "name": "Subnets.kql",
+    "category": "Networking",
+    "file": "reports/kql/Subnets.json",
+    "rows": 3,
+    "inactive": 0,
+    "columns": [
+      "name",
+      "subscriptionId",
+      "SubnetName",
+      "vNetId",
+      "SubnetId",
+      "resourceGroup",
+      "location",
+      "vNetName",
+      "Details"
+    ]
+  },
+  {
+    "type": "kql",
+    "name": "RGs-no-TAGs-no-Ownership.kql",
+    "category": "Governance",
+    "file": "reports/kql/RGs-no-TAGs-no-Ownership.json",
+    "rows": 3,
+    "inactive": 0,
+    "columns": [
+      "subscriptionId",
+      "resourceGroup",
+      "location",
+      "tags"
+    ]
+  },
+  {
+    "type": "kql",
+    "name": "Resource-Groups.kql",
+    "category": "Others",
+    "file": "reports/kql/Resource-Groups.json",
+    "rows": 2,
+    "inactive": 0,
+    "columns": [
+      "name",
+      "subscriptionId",
+      "Resource",
+      "resourceGroup",
+      "location",
+      "tags",
+      "Details"
+    ]
+  },
+  {
+    "type": "az",
+    "name": "Az-Report-VM.ps1",
+    "category": "az",
+    "file": "reports/az/Az-Report-VM.json",
+    "rows": 30,
+    "inactive": 15,
+    "columns": [
+      "SubscriptionName",
+      "SubscriptionId",
+      "Name",
+      "ResourceGroup",
+      "Location",
+      "VmSize",
+      "PowerState",
+      "OsType",
+      "AvgCpuPct",
+      "BusinessHrsCpu",
+      "OffHoursCpu",
+      "Status"
+    ]
+  },
+  {
+    "type": "az",
+    "name": "Az-Report-Snapshots.ps1",
+    "category": "az",
+    "file": "reports/az/Az-Report-Snapshots.json",
+    "rows": 14,
+    "inactive": 10,
+    "columns": [
+      "SubscriptionName",
+      "SubscriptionId",
+      "Name",
+      "ResourceGroup",
+      "Location",
+      "SizeGB",
+      "SkuName",
+      "Incremental",
+      "CreatedUtc",
+      "AgeDays",
+      "SourceExists",
+      "Status"
+    ]
+  },
+  {
+    "type": "az",
+    "name": "Az-Report-AVD.ps1",
+    "category": "az",
+    "file": "reports/az/Az-Report-AVD.json",
+    "rows": 21,
+    "inactive": 0,
+    "columns": [
+      "SubscriptionName",
+      "SubscriptionId",
+      "HostPool",
+      "ResourceGroup",
+      "Type",
+      "LoadBalancing",
+      "MaxSessionLimit",
+      "ValidationEnv",
+      "StartVMOnConnect",
+      "PreferredAppType"
+    ]
+  },
+  {
+    "type": "az",
+    "name": "Az-Report-AppServicePlan.ps1",
+    "category": "az",
+    "file": "reports/az/Az-Report-AppServicePlan.json",
+    "rows": 13,
+    "inactive": 4,
+    "columns": [
+      "SubscriptionName",
+      "SubscriptionId",
+      "Name",
+      "ResourceGroup",
+      "Location",
+      "Sku",
+      "SkuName",
+      "Workers",
+      "HostedApps",
+      "AvgCpuPct",
+      "AvgMemPct",
+      "AvgDiskQueue",
+      "AvgHttpQueue",
+      "Status"
+    ]
+  },
+  {
+    "type": "az",
+    "name": "Az-Report-WebAppServ.ps1",
+    "category": "az",
+    "file": "reports/az/Az-Report-WebAppServ.json",
+    "rows": 15,
+    "inactive": 2,
+    "columns": [
+      "SubscriptionName",
+      "SubscriptionId",
+      "Name",
+      "State",
+      "ResourceGroup",
+      "Kind",
+      "Requests",
+      "CpuTimeSec",
+      "Http5xx",
+      "LastModified",
+      "Status"
+    ]
+  },
+  {
+    "type": "az",
+    "name": "Az-Report-Functions.ps1",
+    "category": "az",
+    "file": "reports/az/Az-Report-Functions.json",
+    "rows": 8,
+    "inactive": 0,
+    "columns": [
+      "SubscriptionName",
+      "SubscriptionId",
+      "Name",
+      "State",
+      "ResourceGroup",
+      "Kind",
+      "Executions",
+      "ExecUnitsMBms",
+      "HttpRequests",
+      "Http5xx",
+      "LastModified",
+      "Status"
+    ]
+  },
+  {
+    "type": "az",
+    "name": "Az-Report-LogicApps.ps1",
+    "category": "az",
+    "file": "reports/az/Az-Report-LogicApps.json",
+    "rows": 8,
+    "inactive": 2,
+    "columns": [
+      "SubscriptionName",
+      "SubscriptionId",
+      "Name",
+      "State",
+      "ResourceGroup",
+      "RunsSucceeded",
+      "RunsFailed",
+      "TotalRuns",
+      "TriggersFired",
+      "ActionsFailed",
+      "LastModified",
+      "Status"
+    ]
+  },
+  {
+    "type": "az",
+    "name": "Az-Report-WebJob.ps1",
+    "category": "az",
+    "file": "reports/az/Az-Report-WebJob.json",
+    "rows": 7,
+    "inactive": 3,
+    "columns": [
+      "SubscriptionName",
+      "SubscriptionId",
+      "AppService",
+      "ResourceGroup",
+      "WebJobName",
+      "JobStatus",
+      "JobType",
+      "RunCommand",
+      "UsingSDK",
+      "DetailedStatus",
+      "LogUrl",
+      "Status"
+    ]
+  },
+  {
+    "type": "az",
+    "name": "Az-Report-StorageAccs.ps1",
+    "category": "az",
+    "file": "reports/az/Az-Report-StorageAccs.json",
+    "rows": 24,
+    "inactive": 6,
+    "columns": [
+      "SubscriptionName",
+      "SubscriptionId",
+      "Name",
+      "ResourceGroup",
+      "Transactions",
+      "IngressGB",
+      "EgressGB",
+      "UsedCapacityGB",
+      "Status"
+    ]
+  },
+  {
+    "type": "az",
+    "name": "Az-Report-StorageRedundancy.ps1",
+    "category": "az",
+    "file": "reports/az/Az-Report-StorageRedundancy.json",
+    "rows": 24,
+    "inactive": 8,
+    "columns": [
+      "SubscriptionName",
+      "SubscriptionId",
+      "Name",
+      "ResourceGroup",
+      "Location",
+      "SkuName",
+      "Redundancy",
+      "Kind",
+      "AccessTier",
+      "EnvironmentTag",
+      "LooksDevTest",
+      "UsedCapacityGB",
+      "Status"
+    ]
+  },
+  {
+    "type": "az",
+    "name": "Az-Report-KeyVault.ps1",
+    "category": "az",
+    "file": "reports/az/Az-Report-KeyVault.json",
+    "rows": 10,
+    "inactive": 2,
+    "columns": [
+      "SubscriptionName",
+      "SubscriptionId",
+      "Name",
+      "ResourceGroup",
+      "ApiHits",
+      "AvailabilityPct",
+      "CapacityPct",
+      "Status"
+    ]
+  },
+  {
+    "type": "az",
+    "name": "Az-Report-SQLDatabase.ps1",
+    "category": "az",
+    "file": "reports/az/Az-Report-SQLDatabase.json",
+    "rows": 12,
+    "inactive": 6,
+    "columns": [
+      "SubscriptionName",
+      "SubscriptionId",
+      "Server",
+      "Database",
+      "ResourceGroup",
+      "Location",
+      "Edition",
+      "ServiceObjective",
+      "MaxSizeGB",
+      "AvgDtuOrCpuPct",
+      "Connections30d",
+      "StoragePct",
+      "Status"
+    ]
+  },
+  {
+    "type": "az",
+    "name": "Az-Report-MySQL.ps1",
+    "category": "az",
+    "file": "reports/az/Az-Report-MySQL.json",
+    "rows": 3,
+    "inactive": 1,
+    "columns": [
+      "SubscriptionName",
+      "SubscriptionId",
+      "Name",
+      "ResourceGroup",
+      "TotalConns",
+      "AbortedConns",
+      "Queries",
+      "AvgCpuPct",
+      "AvgMemPct",
+      "StoragePct",
+      "IngressMB",
+      "EgressMB",
+      "Status"
+    ]
+  },
+  {
+    "type": "az",
+    "name": "Az-Report-CosmosDB.ps1",
+    "category": "az",
+    "file": "reports/az/Az-Report-CosmosDB.json",
+    "rows": 4,
+    "inactive": 1,
+    "columns": [
+      "SubscriptionName",
+      "SubscriptionId",
+      "Name",
+      "ResourceGroup",
+      "TotalRequests",
+      "TotalRUs",
+      "Throttled429",
+      "DocumentCount",
+      "DataSizeGB",
+      "Status"
+    ]
+  },
+  {
+    "type": "az",
+    "name": "Az-Report-NSG.ps1",
+    "category": "az",
+    "file": "reports/az/Az-Report-NSG.json",
+    "rows": 18,
+    "inactive": 3,
+    "columns": [
+      "SubscriptionName",
+      "SubscriptionId",
+      "Name",
+      "ResourceGroup",
+      "Subnets",
+      "SubnetCount",
+      "NICCount",
+      "InboundRules",
+      "OutboundRules",
+      "CustomRules",
+      "FlowLogs",
+      "FlowLogStorage",
+      "Status"
+    ]
+  },
+  {
+    "type": "az",
+    "name": "Az-Report-NICnPublicIP.ps1",
+    "category": "az",
+    "file": "reports/az/Az-Report-NICnPublicIP.json",
+    "rows": 46,
+    "inactive": 15,
+    "columns": [
+      "SubscriptionName",
+      "SubscriptionId",
+      "NicName",
+      "ResourceGroup",
+      "AttachedTo",
+      "PrivateIPs",
+      "HasPublicIP",
+      "TrafficInGB",
+      "TrafficOutGB",
+      "Status"
+    ]
+  },
+  {
+    "type": "az",
+    "name": "Az-Report-VPNGateway.ps1",
+    "category": "az",
+    "file": "reports/az/Az-Report-VPNGateway.json",
+    "rows": 2,
+    "inactive": 1,
+    "columns": [
+      "SubscriptionName",
+      "SubscriptionId",
+      "Name",
+      "ResourceGroup",
+      "Location",
+      "Sku",
+      "VpnType",
+      "Connections",
+      "ConnectedNow",
+      "IngressGB30d",
+      "EgressGB30d",
+      "AvgBandwidthKBps",
+      "Status"
+    ]
+  },
+  {
+    "type": "az",
+    "name": "Az-Report-LogAnalytics.ps1",
+    "category": "az",
+    "file": "reports/az/Az-Report-LogAnalytics.json",
+    "rows": 5,
+    "inactive": 1,
+    "columns": [
+      "SubscriptionName",
+      "SubscriptionId",
+      "Name",
+      "ResourceGroup",
+      "Sku",
+      "IngestedGB",
+      "ActiveTables",
+      "ConnectedHosts",
+      "LastDataAt",
+      "Status"
+    ]
+  },
+  {
+    "type": "az",
+    "name": "Az-Report-AutomationAccount.ps1",
+    "category": "az",
+    "file": "reports/az/Az-Report-AutomationAccount.json",
+    "rows": 14,
+    "inactive": 4,
+    "columns": [
+      "SubscriptionName",
+      "SubscriptionId",
+      "Account",
+      "ResourceGroup",
+      "TotalJobs",
+      "Runbooks",
+      "ActiveSchedules",
+      "Status"
+    ]
+  },
+  {
+    "type": "az",
+    "name": "Az-Report-BackupVaultsNItems.ps1",
+    "category": "az",
+    "file": "reports/az/Az-Report-BackupVaultsNItems.json",
+    "rows": 17,
+    "inactive": 1,
+    "columns": [
+      "SubscriptionName",
+      "SubscriptionId",
+      "Vault",
+      "ResourceGroup",
+      "TotalJobs",
+      "Completed",
+      "Failed",
+      "InProgress",
+      "LastJobTime",
+      "Status"
+    ]
+  },
+  {
+    "type": "az",
+    "name": "Az-Report-EventGrid.ps1",
+    "category": "az",
+    "file": "reports/az/Az-Report-EventGrid.json",
+    "rows": 6,
+    "inactive": 2,
+    "columns": [
+      "SubscriptionName",
+      "SubscriptionId",
+      "Name",
+      "ResourceGroup",
+      "Published",
+      "Matched",
+      "Delivered",
+      "DeliveryFailed",
+      "AvgLatencyMs",
+      "Status"
+    ]
+  },
+  {
+    "type": "az",
+    "name": "Az-Report-ServiceBus.ps1",
+    "category": "az",
+    "file": "reports/az/Az-Report-ServiceBus.json",
+    "rows": 3,
+    "inactive": 1,
+    "columns": [
+      "SubscriptionName",
+      "SubscriptionId",
+      "Name",
+      "ResourceGroup",
+      "IncomingMsgs",
+      "OutgoingMsgs",
+      "AvgConnections",
+      "SuccessfulReqs",
+      "ThrottledReqs",
+      "Status"
+    ]
+  },
+  {
+    "type": "az",
+    "name": "Az-Report-SignalRActivity.ps1",
+    "category": "az",
+    "file": "reports/az/Az-Report-SignalRActivity.json",
+    "rows": 2,
+    "inactive": 1,
+    "columns": [
+      "SubscriptionName",
+      "SubscriptionId",
+      "Name",
+      "ResourceGroup",
+      "PeakConnections",
+      "ConnectionOpens",
+      "Messages",
+      "InboundMB",
+      "OutboundMB",
+      "Status"
+    ]
+  },
+  {
+    "type": "m365",
+    "name": "MailboxReport.ps1",
+    "category": "exchange",
+    "file": "reports/m365/MailboxReport.json",
+    "rows": 128,
+    "inactive": 0,
+    "columns": [
+      "DisplayName",
+      "PrimarySmtpAddress",
+      "RecipientType",
+      "ItemCount",
+      "TotalSize",
+      "LastLogonTime",
+      "WhenCreated"
+    ]
+  },
+  {
+    "type": "m365",
+    "name": "SharedMailboxes.ps1",
+    "category": "exchange",
+    "file": "reports/m365/SharedMailboxes.json",
+    "rows": 11,
+    "inactive": 0,
+    "columns": [
+      "DisplayName",
+      "PrimarySmtpAddress",
+      "WhenCreated",
+      "ItemCount",
+      "TotalSize",
+      "DelegateCount",
+      "Delegates",
+      "LastLogonTime"
+    ]
+  },
+  {
+    "type": "m365",
+    "name": "Disabled-Licensed-Users.ps1",
+    "category": "finops",
+    "file": "reports/m365/Disabled-Licensed-Users.json",
+    "rows": 4,
+    "inactive": 0,
+    "columns": [
+      "DisplayName",
+      "UserPrincipalName",
+      "Department",
+      "LastSignIn",
+      "DaysSinceLastSignIn",
+      "LicenseCount",
+      "Licenses",
+      "Status"
+    ]
+  },
+  {
+    "type": "m365",
+    "name": "Duplicate-License-Assignments.ps1",
+    "category": "finops",
+    "file": "reports/m365/Duplicate-License-Assignments.json",
+    "rows": 5,
+    "inactive": 4,
+    "columns": [
+      "DisplayName",
+      "UserPrincipalName",
+      "AccountEnabled",
+      "RedundantSku",
+      "RedundantSkuName",
+      "CoveredBySku",
+      "CoveredBySkuName",
+      "SharedPlanCount",
+      "OverlapPercent",
+      "PriceKnown",
+      "MonthlyWasteEUR",
+      "AnnualWasteEUR",
+      "Note",
+      "Status"
+    ]
+  },
+  {
+    "type": "m365",
+    "name": "Guest-Licensed-Users.ps1",
+    "category": "finops",
+    "file": "reports/m365/Guest-Licensed-Users.json",
+    "rows": 3,
+    "inactive": 3,
+    "columns": [
+      "DisplayName",
+      "UserPrincipalName",
+      "Mail",
+      "AccountEnabled",
+      "InvitationState",
+      "LicenseCount",
+      "Licenses",
+      "SkuPartNumbers",
+      "LastSignIn",
+      "DaysSinceSignIn",
+      "CreatedDateTime",
+      "PriceKnown",
+      "MonthlyCostEUR",
+      "AnnualCostEUR",
+      "Status"
+    ]
+  },
+  {
+    "type": "m365",
+    "name": "Inactive-Copilot-Users.ps1",
+    "category": "finops",
+    "file": "reports/m365/Inactive-Copilot-Users.json",
+    "rows": 4,
+    "inactive": 0,
+    "columns": [
+      "ReportRefreshDate",
+      "UserPrincipalName",
+      "LastActivityDate",
+      "DaysSinceLastActivity"
+    ]
+  },
+  {
+    "type": "m365",
+    "name": "Inactive-Licensed-Users.ps1",
+    "category": "finops",
+    "file": "reports/m365/Inactive-Licensed-Users.json",
+    "rows": 17,
+    "inactive": 0,
+    "columns": [
+      "DisplayName",
+      "UserPrincipalName",
+      "Department",
+      "LastSignIn",
+      "DaysSinceSignIn",
+      "LicenseCount",
+      "Licenses",
+      "Status"
+    ]
+  },
+  {
+    "type": "m365",
+    "name": "Inactive-Teams-Users.ps1",
+    "category": "finops",
+    "file": "reports/m365/Inactive-Teams-Users.json",
+    "rows": 24,
+    "inactive": 24,
+    "columns": [
+      "UserPrincipalName",
+      "LastActivityDate",
+      "DaysSinceLastActivity",
+      "TeamChatMessages",
+      "PrivateChatMessages",
+      "Calls",
+      "Meetings",
+      "TotalInteractions",
+      "ReportPeriod",
+      "ReportRefreshDate",
+      "Status"
+    ]
+  },
+  {
+    "type": "m365",
+    "name": "Licensed-Shared-Mailboxes.ps1",
+    "category": "finops",
+    "file": "reports/m365/Licensed-Shared-Mailboxes.json",
+    "rows": 3,
+    "inactive": 0,
+    "columns": [
+      "ReportRefreshDate",
+      "UserPrincipalName",
+      "Storage",
+      "LastActivityDate",
+      "Enabled",
+      "Licenses"
+    ]
+  },
+  {
+    "type": "m365",
+    "name": "Licenses-Report.ps1",
+    "category": "finops",
+    "file": "reports/m365/Licenses-Report.json",
+    "rows": 11,
+    "inactive": 0,
+    "columns": [
+      "LicenseName",
+      "SkuPartNumber",
+      "PriceKnown",
+      "UnitPriceEUR",
+      "LicensesPurchased",
+      "LicensesUsed",
+      "LicensesUnused",
+      "UtilizationPercent",
+      "MonthlyTotalEUR",
+      "MonthlyUsedCostEUR",
+      "MonthlyWastedCostEUR",
+      "AnnualTotalEUR",
+      "AnnualUsedCostEUR",
+      "AnnualWastedCostEUR",
+      "CapabilityStatus"
+    ]
+  },
+  {
+    "type": "m365",
+    "name": "Underutilized-Licensed-Users.ps1",
+    "category": "finops",
+    "file": "reports/m365/Underutilized-Licensed-Users.json",
+    "rows": 11,
+    "inactive": 0,
+    "columns": [
+      "ReportRefreshDate",
+      "UserPrincipalName",
+      "LastActivationDate",
+      "LastActivityDate",
+      "ReportPeriod",
+      "Licenses"
+    ]
+  },
+  {
+    "type": "m365",
+    "name": "Empty-Distribution-Groups.ps1",
+    "category": "governance",
+    "file": "reports/m365/Empty-Distribution-Groups.json",
+    "rows": 6,
+    "inactive": 0,
+    "columns": [
+      "DisplayName",
+      "PrimarySmtpAddress",
+      "GroupType",
+      "RecipientTypeDetails",
+      "MemberCount",
+      "OwnerCount",
+      "Owners",
+      "NoMembers",
+      "NoOwners",
+      "MemberFetchError",
+      "HiddenFromGAL",
+      "WhenCreated",
+      "WhenChanged"
+    ]
+  },
+  {
+    "type": "m365",
+    "name": "Enterprise-Apps-Audit.ps1",
+    "category": "governance",
+    "file": "reports/m365/Enterprise-Apps-Audit.json",
+    "rows": 30,
+    "inactive": 0,
+    "columns": [
+      "Enterprise App Name",
+      "ObjID",
+      "AppId",
+      "SSOUrl",
+      "LastSignIn",
+      "Assignment Required",
+      "Member Count",
+      "AppOwners",
+      "CreatedOn"
+    ]
+  },
+  {
+    "type": "m365",
+    "name": "Enterprise-Apps-Inactive.ps1",
+    "category": "governance",
+    "file": "reports/m365/Enterprise-Apps-Inactive.json",
+    "rows": 9,
+    "inactive": 0,
+    "columns": [
+      "EnterpriseAppName",
+      "ObjID",
+      "AppId",
+      "SSOUrl",
+      "LastSignIn",
+      "SCIMStatus",
+      "AssignmentRequired",
+      "MemberCount",
+      "AppOwners",
+      "CreatedOn"
+    ]
+  },
+  {
+    "type": "m365",
+    "name": "Groups-Without-Owner.ps1",
+    "category": "governance",
+    "file": "reports/m365/Groups-Without-Owner.json",
+    "rows": 5,
+    "inactive": 0,
+    "columns": [
+      "DisplayName",
+      "GroupId",
+      "Mail",
+      "GroupTypes",
+      "CreatedDateTime",
+      "OwnerCount",
+      "Risk"
+    ]
+  },
+  {
+    "type": "m365",
+    "name": "Guest-User-Audit.ps1",
+    "category": "governance",
+    "file": "reports/m365/Guest-User-Audit.json",
+    "rows": 22,
+    "inactive": 0,
+    "columns": [
+      "DisplayName",
+      "Email",
+      "UserPrincipalName",
+      "CreatedDateTime",
+      "LastSignIn",
+      "ExternalUserState",
+      "DaysSinceCreation",
+      "IsStale",
+      "Recommendation"
+    ]
+  },
+  {
+    "type": "m365",
+    "name": "Inactive-Shared-Mailboxes.ps1",
+    "category": "governance",
+    "file": "reports/m365/Inactive-Shared-Mailboxes.json",
+    "rows": 3,
+    "inactive": 0,
+    "columns": [
+      "DisplayName",
+      "UserPrincipalName",
+      "CreatedDate",
+      "LastActivityDate",
+      "ItemCount",
+      "StorageUsedMB",
+      "LastMailReceived",
+      "LastMailSent",
+      "MailboxType"
+    ]
+  },
+  {
+    "type": "m365",
+    "name": "Inactive-Users.ps1",
+    "category": "governance",
+    "file": "reports/m365/Inactive-Users.json",
+    "rows": 19,
+    "inactive": 0,
+    "columns": [
+      "DisplayName",
+      "UserPrincipalName",
+      "Department",
+      "LastInteractive",
+      "LastNonInteractive",
+      "LastAnyActivity",
+      "DaysSinceActivity",
+      "Status"
+    ]
+  },
+  {
+    "type": "m365",
+    "name": "Non-Admin-Privileged-Users.ps1",
+    "category": "governance",
+    "file": "reports/m365/Non-Admin-Privileged-Users.json",
+    "rows": 6,
+    "inactive": 0,
+    "columns": [
+      "DisplayName",
+      "UserPrincipalName",
+      "AssignedRole",
+      "RoleId",
+      "PrincipalId",
+      "AssignmentType",
+      "PIMScheduleInfo",
+      "Status"
+    ]
+  },
+  {
+    "type": "m365",
+    "name": "Shared-Mailboxes-Without-Delegates.ps1",
+    "category": "governance",
+    "file": "reports/m365/Shared-Mailboxes-Without-Delegates.json",
+    "rows": 3,
+    "inactive": 0,
+    "columns": [
+      "DisplayName",
+      "PrimarySmtpAddress",
+      "WhenCreated",
+      "FullAccessPermissions",
+      "SendAsPermissions",
+      "SendOnBehalfPermissions",
+      "ForwardingAddress",
+      "InboxRuleCount",
+      "Status"
+    ]
+  },
+  {
+    "type": "m365",
+    "name": "Unlicensed-Users.ps1",
+    "category": "governance",
+    "file": "reports/m365/Unlicensed-Users.json",
+    "rows": 5,
+    "inactive": 0,
+    "columns": [
+      "DisplayName",
+      "UserPrincipalName",
+      "Department",
+      "JobTitle",
+      "CreatedDateTime",
+      "AccountEnabled",
+      "LicenseCount"
+    ]
+  },
+  {
+    "type": "m365",
+    "name": "App-Registration-Audit.ps1",
+    "category": "security",
+    "file": "reports/m365/App-Registration-Audit.json",
+    "rows": 29,
+    "inactive": 0,
+    "columns": [
+      "DisplayName",
+      "AppId",
+      "CreatedDateTime",
+      "CredentialType",
+      "CredentialName",
+      "ExpiryDate",
+      "DaysUntilExpiry",
+      "SignInAudience",
+      "Owners",
+      "Status"
+    ]
+  },
+  {
+    "type": "m365",
+    "name": "App-Registration-Permissions.ps1",
+    "category": "security",
+    "file": "reports/m365/App-Registration-Permissions.json",
+    "rows": 22,
+    "inactive": 0,
+    "columns": [
+      "DisplayName",
+      "AppId",
+      "CreatedOn",
+      "ApplicationPermissions",
+      "DelegatePermissions",
+      "CertificateCount",
+      "SecretCount",
+      "ApplicationIdUri",
+      "LastSignIn"
+    ]
+  },
+  {
+    "type": "m365",
+    "name": "Enabled-Shared-Mailboxes.ps1",
+    "category": "security",
+    "file": "reports/m365/Enabled-Shared-Mailboxes.json",
+    "rows": 3,
+    "inactive": 0,
+    "columns": [
+      "ReportRefreshDate",
+      "UserPrincipalName",
+      "Storage",
+      "LastActivityDate",
+      "Enabled"
+    ]
+  },
+  {
+    "type": "m365",
+    "name": "Exchange-Service-Principals.ps1",
+    "category": "security",
+    "file": "reports/m365/Exchange-Service-Principals.json",
+    "rows": 4,
+    "inactive": 0,
+    "columns": [
+      "ApplicationDisplayName",
+      "AppId",
+      "ServicePrincipalObjectId",
+      "AssignmentName",
+      "RoleAssignee",
+      "Role",
+      "MatchedRecipients",
+      "Enabled",
+      "RecipientWriteScope",
+      "ConfigWriteScope",
+      "CustomRecipientWriteScope",
+      "CustomConfigWriteScope",
+      "ScopeRecipientFilter",
+      "ScopeExclusive"
+    ]
+  },
+  {
+    "type": "m365",
+    "name": "Risky-Sign-Ins.ps1",
+    "category": "security",
+    "file": "reports/m365/Risky-Sign-Ins.json",
+    "rows": 3,
+    "inactive": 0,
+    "columns": [
+      "UserDisplayName",
+      "UserPrincipalName",
+      "RiskLevel",
+      "RiskState",
+      "IPAddress",
+      "Location",
+      "CreatedDateTime",
+      "Status"
+    ]
+  },
+  {
+    "type": "azgov",
+    "name": "Orphaned-Custom-Policy-Definitions.kql",
+    "category": "Policy",
+    "file": "reports/azgov/Orphaned-Custom-Policy-Definitions.json",
+    "rows": 3,
+    "inactive": 0,
+    "columns": [
+      "Name",
+      "DisplayName",
+      "Category",
+      "ScopeType",
+      "DefinedAt",
+      "SubscriptionId",
+      "Description",
+      "DefinitionId"
+    ]
+  },
+  {
+    "type": "azgov",
+    "name": "Orphaned-Custom-Policy-Set-Definitions.kql",
+    "category": "Policy",
+    "file": "reports/azgov/Orphaned-Custom-Policy-Set-Definitions.json",
+    "rows": 2,
+    "inactive": 0,
+    "columns": [
+      "Name",
+      "DisplayName",
+      "Category",
+      "PolicyCount",
+      "ScopeType",
+      "DefinedAt",
+      "SubscriptionId",
+      "Description",
+      "SetDefinitionId"
+    ]
+  },
+  {
+    "type": "azgov",
+    "name": "Orphaned-Policy-Assignments.kql",
+    "category": "Policy",
+    "file": "reports/azgov/Orphaned-Policy-Assignments.json",
+    "rows": 3,
+    "inactive": 0,
+    "columns": [
+      "AssignmentName",
+      "DisplayName",
+      "ScopeType",
+      "Scope",
+      "SubscriptionId",
+      "EnforcementMode",
+      "MissingDefinitionId",
+      "AssignmentId"
+    ]
+  },
+  {
+    "type": "azgov",
+    "name": "Guest-Users-With-High-Permissions.kql",
+    "category": "RBAC",
+    "file": "reports/azgov/Guest-Users-With-High-Permissions.json",
+    "rows": 3,
+    "inactive": 0,
+    "columns": [
+      "RoleName",
+      "PrincipalId",
+      "PrincipalType",
+      "PrincipalName",
+      "PrincipalUPN",
+      "PrincipalAppId",
+      "UserType",
+      "ScopeType",
+      "Scope",
+      "SubscriptionId",
+      "CreatedOn",
+      "AssignmentId"
+    ]
+  },
+  {
+    "type": "azgov",
+    "name": "Orphaned-Custom-Role-Definitions.kql",
+    "category": "RBAC",
+    "file": "reports/azgov/Orphaned-Custom-Role-Definitions.json",
+    "rows": 2,
+    "inactive": 0,
+    "columns": [
+      "RoleName",
+      "RoleGuid",
+      "AssignableScopes",
+      "SubscriptionId",
+      "Description",
+      "RoleDefinitionId"
+    ]
+  },
+  {
+    "type": "azgov",
+    "name": "Orphaned-Role-Assignments.kql",
+    "category": "RBAC",
+    "file": "reports/azgov/Orphaned-Role-Assignments.json",
+    "rows": 5,
+    "inactive": 0,
+    "columns": [
+      "RoleName",
+      "PrincipalId",
+      "PrincipalType",
+      "PrincipalExists",
+      "ScopeType",
+      "Scope",
+      "SubscriptionId",
+      "CreatedOn",
+      "AssignmentId"
+    ]
+  },
+  {
+    "type": "azgov",
+    "name": "Owner-Assignments-To-Non-Groups.kql",
+    "category": "RBAC",
+    "file": "reports/azgov/Owner-Assignments-To-Non-Groups.json",
+    "rows": 9,
+    "inactive": 0,
+    "columns": [
+      "RoleName",
+      "PrincipalId",
+      "PrincipalType",
+      "PrincipalName",
+      "PrincipalUPN",
+      "PrincipalAppId",
+      "UserType",
+      "ScopeType",
+      "Scope",
+      "SubscriptionId",
+      "CreatedOn",
+      "AssignmentId"
+    ]
+  },
+  {
+    "type": "azgov",
+    "name": "Owner-Assignments-To-Service-Principals.kql",
+    "category": "RBAC",
+    "file": "reports/azgov/Owner-Assignments-To-Service-Principals.json",
+    "rows": 4,
+    "inactive": 0,
+    "columns": [
+      "RoleName",
+      "PrincipalId",
+      "PrincipalType",
+      "PrincipalName",
+      "PrincipalUPN",
+      "PrincipalAppId",
+      "UserType",
+      "ScopeType",
+      "Scope",
+      "SubscriptionId",
+      "CreatedOn",
+      "AssignmentId"
+    ]
+  },
+  {
+    "type": "azgov",
+    "name": "UserAccessAdministrator-Assignments-To-Non-Groups.kql",
+    "category": "RBAC",
+    "file": "reports/azgov/UserAccessAdministrator-Assignments-To-Non-Groups.json",
+    "rows": 2,
+    "inactive": 0,
+    "columns": [
+      "RoleName",
+      "PrincipalId",
+      "PrincipalType",
+      "PrincipalName",
+      "PrincipalUPN",
+      "PrincipalAppId",
+      "UserType",
+      "ScopeType",
+      "Scope",
+      "SubscriptionId",
+      "CreatedOn",
+      "AssignmentId"
+    ]
+  },
+  {
+    "type": "governance",
+    "name": "Governance-ResourceGroups",
+    "category": "governance",
+    "file": "reports/governance/Governance-ResourceGroups.json",
+    "rows": 33,
+    "inactive": 0,
+    "columns": [
+      "SubscriptionName",
+      "SubscriptionId",
+      "ResourceGroupName",
+      "Location",
+      "ProvisioningState",
+      "Tags",
+      "PotentialOwners",
+      "OwnerRoleUsers",
+      "ContributorRoleUsers",
+      "UserAccessAdministratorRoleUsers",
+      "CustomWriteRoleUsers",
+      "CustomWriteRoleNames",
+      "MonthlyCost",
+      "ActivityLogDaysAnalysed"
+    ]
+  }
+]

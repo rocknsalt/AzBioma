@@ -1,0 +1,28 @@
+# Description: Guest (external) users holding Owner, Contributor, User Access Administrator or Role Based Access Control Administrator — tenant wide
+# Post: guest-users
+// "High permissions" = the four roles below. Edit the list to widen or narrow the check.
+authorizationresources
+| where type =~ 'microsoft.authorization/roleassignments'
+| where tostring(properties.principalType) =~ 'User'
+| extend roleGuid = tolower(tostring(split(tostring(properties.roleDefinitionId), '/')[-1]))
+| where roleGuid in ('8e3af657-a8ff-443c-a75c-2fe8c4bcb635',   // Owner
+                     'b24988ac-6180-42a0-ab88-20f7382dd24c',   // Contributor
+                     '18d7d88d-d35e-4fb5-a5c3-7773c20a72d9',   // User Access Administrator
+                     'f58310d9-a9f6-439a-9e8d-f62e7b41a168')   // Role Based Access Control Administrator
+| extend RoleName = case(roleGuid == '8e3af657-a8ff-443c-a75c-2fe8c4bcb635', 'Owner',
+                         roleGuid == 'b24988ac-6180-42a0-ab88-20f7382dd24c', 'Contributor',
+                         roleGuid == '18d7d88d-d35e-4fb5-a5c3-7773c20a72d9', 'User Access Administrator',
+                         'Role Based Access Control Administrator')
+| extend Scope = tostring(properties.scope)
+| extend ScopeType = case(Scope == '/', 'Tenant root',
+                          tolower(Scope) startswith '/providers/microsoft.management/managementgroups/', 'Management group',
+                          tolower(Scope) matches regex '^/subscriptions/[^/]+$', 'Subscription',
+                          tolower(Scope) matches regex '^/subscriptions/[^/]+/resourcegroups/[^/]+$', 'Resource group',
+                          'Resource')
+| project RoleName,
+          PrincipalId = tostring(properties.principalId),
+          PrincipalType = tostring(properties.principalType),
+          ScopeType, Scope,
+          SubscriptionId = subscriptionId,
+          CreatedOn = tostring(properties.createdOn),
+          AssignmentId = id

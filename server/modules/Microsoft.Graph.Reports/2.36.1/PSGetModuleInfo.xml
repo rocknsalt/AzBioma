@@ -1,0 +1,495 @@
+<Objs Version="1.1.0.1" xmlns="http://schemas.microsoft.com/powershell/2004/04">
+  <Obj RefId="0">
+    <TN RefId="0">
+      <T>Microsoft.PowerShell.Commands.PSRepositoryItemInfo</T>
+      <T>System.Management.Automation.PSCustomObject</T>
+      <T>System.Object</T>
+    </TN>
+    <MS>
+      <S N="Name">Microsoft.Graph.Reports</S>
+      <S N="Version">2.36.1</S>
+      <S N="Type">Module</S>
+      <S N="Description">Microsoft Graph PowerShell Cmdlets</S>
+      <S N="Author">Microsoft Corporation</S>
+      <S N="CompanyName">msgraph-sdk-powershell</S>
+      <S N="Copyright">Microsoft Corporation. All rights reserved.</S>
+      <DT N="PublishedDate">2026-03-18T17:49:12+02:00</DT>
+      <Nil N="InstalledDate" />
+      <Nil N="UpdatedDate" />
+      <URI N="LicenseUri">https://aka.ms/devservicesagreement</URI>
+      <URI N="ProjectUri">https://github.com/microsoftgraph/msgraph-sdk-powershell</URI>
+      <URI N="IconUri">https://raw.githubusercontent.com/microsoftgraph/msgraph-sdk-powershell/dev/docs/images/graph_color256.png</URI>
+      <Obj N="Tags" RefId="1">
+        <TN RefId="1">
+          <T>System.Object[]</T>
+          <T>System.Array</T>
+          <T>System.Object</T>
+        </TN>
+        <LST>
+          <S>Microsoft</S>
+          <S>Office365</S>
+          <S>Graph</S>
+          <S>PowerShell</S>
+          <S>PSModule</S>
+          <S>PSEdition_Core</S>
+          <S>PSEdition_Desktop</S>
+        </LST>
+      </Obj>
+      <Obj N="Includes" RefId="2">
+        <TN RefId="2">
+          <T>System.Collections.Hashtable</T>
+          <T>System.Object</T>
+        </TN>
+        <DCT>
+          <En>
+            <S N="Key">Workflow</S>
+            <Obj N="Value" RefId="3">
+              <TNRef RefId="1" />
+              <LST />
+            </Obj>
+          </En>
+          <En>
+            <S N="Key">Cmdlet</S>
+            <Ref N="Value" RefId="3" />
+          </En>
+          <En>
+            <S N="Key">Command</S>
+            <Obj N="Value" RefId="4">
+              <TNRef RefId="1" />
+              <LST>
+                <S>Confirm-MgAuditLogSignInCompromised</S>
+                <S>Confirm-MgAuditLogSignInSafe</S>
+                <S>Export-MgReportPartnerBillingReconciliationBilled</S>
+                <S>Export-MgReportPartnerBillingReconciliationUnbilled</S>
+                <S>Export-MgReportPartnerBillingUsageBilled</S>
+                <S>Export-MgReportPartnerBillingUsageUnbilled</S>
+                <S>Get-MgAdminReportSetting</S>
+                <S>Get-MgAuditLogDirectoryAudit</S>
+                <S>Get-MgAuditLogDirectoryAuditCount</S>
+                <S>Get-MgAuditLogProvisioning</S>
+                <S>Get-MgAuditLogProvisioningCount</S>
+                <S>Get-MgAuditLogSignIn</S>
+                <S>Get-MgAuditLogSignInCount</S>
+                <S>Get-MgDeviceManagementReport</S>
+                <S>Get-MgDeviceManagementReportCachedReport</S>
+                <S>Get-MgDeviceManagementReportCompliancePolicyNonComplianceReport</S>
+                <S>Get-MgDeviceManagementReportCompliancePolicyNonComplianceSummaryReport</S>
+                <S>Get-MgDeviceManagementReportComplianceSettingNonComplianceReport</S>
+                <S>Get-MgDeviceManagementReportConfigurationPolicyNonComplianceReport</S>
+                <S>Get-MgDeviceManagementReportConfigurationPolicyNonComplianceSummaryReport</S>
+                <S>Get-MgDeviceManagementReportConfigurationSettingNonComplianceReport</S>
+                <S>Get-MgDeviceManagementReportDeviceAppInstallationStatusReport</S>
+                <S>Get-MgDeviceManagementReportDeviceManagementIntentPerSettingContributingProfile</S>
+                <S>Get-MgDeviceManagementReportDeviceManagementIntentSettingReport</S>
+                <S>Get-MgDeviceManagementReportDeviceNonComplianceReport</S>
+                <S>Get-MgDeviceManagementReportDeviceWithoutCompliancePolicyReport</S>
+                <S>Get-MgDeviceManagementReportExportJob</S>
+                <S>Get-MgDeviceManagementReportExportJobCount</S>
+                <S>Get-MgDeviceManagementReportFilter</S>
+                <S>Get-MgDeviceManagementReportHistoricalReport</S>
+                <S>Get-MgDeviceManagementReportNoncompliantDeviceAndSettingReport</S>
+                <S>Get-MgDeviceManagementReportPolicyNonComplianceMetadata</S>
+                <S>Get-MgDeviceManagementReportPolicyNonComplianceReport</S>
+                <S>Get-MgDeviceManagementReportPolicyNonComplianceSummaryReport</S>
+                <S>Get-MgDeviceManagementReportSettingNonComplianceReport</S>
+                <S>Get-MgReportAuthenticationMethod</S>
+                <S>Get-MgReportAuthenticationMethodUserRegistrationDetail</S>
+                <S>Get-MgReportAuthenticationMethodUserRegistrationDetailCount</S>
+                <S>Get-MgReportDailyPrintUsageByPrinter</S>
+                <S>Get-MgReportDailyPrintUsageByPrinterCount</S>
+                <S>Get-MgReportDailyPrintUsageByUser</S>
+                <S>Get-MgReportDailyPrintUsageByUserCount</S>
+                <S>Get-MgReportDeviceConfigurationDeviceActivity</S>
+                <S>Get-MgReportDeviceConfigurationUserActivity</S>
+                <S>Get-MgReportEmailActivityCount</S>
+                <S>Get-MgReportEmailActivityUserCount</S>
+                <S>Get-MgReportEmailActivityUserDetail</S>
+                <S>Get-MgReportEmailAppUsageAppUserCount</S>
+                <S>Get-MgReportEmailAppUsageUserCount</S>
+                <S>Get-MgReportEmailAppUsageUserDetail</S>
+                <S>Get-MgReportEmailAppUsageVersionUserCount</S>
+                <S>Get-MgReportGroupArchivedPrintJob</S>
+                <S>Get-MgReportM365AppPlatformUserCount</S>
+                <S>Get-MgReportM365AppUserCount</S>
+                <S>Get-MgReportM365AppUserDetail</S>
+                <S>Get-MgReportMailboxUsageDetail</S>
+                <S>Get-MgReportMailboxUsageMailboxCount</S>
+                <S>Get-MgReportMailboxUsageQuotaStatusMailboxCount</S>
+                <S>Get-MgReportMailboxUsageStorage</S>
+                <S>Get-MgReportManagedDeviceEnrollmentFailureDetail</S>
+                <S>Get-MgReportManagedDeviceEnrollmentTopFailure</S>
+                <S>Get-MgReportMonthlyPrintUsageByPrinter</S>
+                <S>Get-MgReportMonthlyPrintUsageByPrinterCount</S>
+                <S>Get-MgReportMonthlyPrintUsageByUser</S>
+                <S>Get-MgReportMonthlyPrintUsageByUserCount</S>
+                <S>Get-MgReportOffice365ActivationCount</S>
+                <S>Get-MgReportOffice365ActivationUserCount</S>
+                <S>Get-MgReportOffice365ActivationUserDetail</S>
+                <S>Get-MgReportOffice365ActiveUserCount</S>
+                <S>Get-MgReportOffice365ActiveUserDetail</S>
+                <S>Get-MgReportOffice365GroupActivityCount</S>
+                <S>Get-MgReportOffice365GroupActivityDetail</S>
+                <S>Get-MgReportOffice365GroupActivityFileCount</S>
+                <S>Get-MgReportOffice365GroupActivityGroupCount</S>
+                <S>Get-MgReportOffice365GroupActivityStorage</S>
+                <S>Get-MgReportOffice365ServiceUserCount</S>
+                <S>Get-MgReportOneDriveActivityFileCount</S>
+                <S>Get-MgReportOneDriveActivityUserCount</S>
+                <S>Get-MgReportOneDriveActivityUserDetail</S>
+                <S>Get-MgReportOneDriveUsageAccountCount</S>
+                <S>Get-MgReportOneDriveUsageAccountDetail</S>
+                <S>Get-MgReportOneDriveUsageFileCount</S>
+                <S>Get-MgReportOneDriveUsageStorage</S>
+                <S>Get-MgReportPartner</S>
+                <S>Get-MgReportPartnerBilling</S>
+                <S>Get-MgReportPartnerBillingManifest</S>
+                <S>Get-MgReportPartnerBillingManifestCount</S>
+                <S>Get-MgReportPartnerBillingOperation</S>
+                <S>Get-MgReportPartnerBillingOperationCount</S>
+                <S>Get-MgReportPartnerBillingReconciliation</S>
+                <S>Get-MgReportPartnerBillingReconciliationBilled</S>
+                <S>Get-MgReportPartnerBillingReconciliationUnbilled</S>
+                <S>Get-MgReportPartnerBillingUsage</S>
+                <S>Get-MgReportPartnerBillingUsageBilled</S>
+                <S>Get-MgReportPartnerBillingUsageUnbilled</S>
+                <S>Get-MgReportPrinterArchivedPrintJob</S>
+                <S>Get-MgReportRelyingPartyDetailedSummary</S>
+                <S>Get-MgReportSecurity</S>
+                <S>Get-MgReportSecurityAttackSimulationRepeatOffender</S>
+                <S>Get-MgReportSecurityAttackSimulationTrainingUserCoverage</S>
+                <S>Get-MgReportSecurityAttackSimulationUserCoverage</S>
+                <S>Get-MgReportSharePointActivityFileCount</S>
+                <S>Get-MgReportSharePointActivityPage</S>
+                <S>Get-MgReportSharePointActivityUserCount</S>
+                <S>Get-MgReportSharePointActivityUserDetail</S>
+                <S>Get-MgReportSharePointSiteUsageDetail</S>
+                <S>Get-MgReportSharePointSiteUsageFileCount</S>
+                <S>Get-MgReportSharePointSiteUsagePage</S>
+                <S>Get-MgReportSharePointSiteUsageSiteCount</S>
+                <S>Get-MgReportSharePointSiteUsageStorage</S>
+                <S>Get-MgReportSkypeForBusinessActivityCount</S>
+                <S>Get-MgReportSkypeForBusinessActivityUserCount</S>
+                <S>Get-MgReportSkypeForBusinessActivityUserDetail</S>
+                <S>Get-MgReportSkypeForBusinessDeviceUsageDistributionUserCount</S>
+                <S>Get-MgReportSkypeForBusinessDeviceUsageUserCount</S>
+                <S>Get-MgReportSkypeForBusinessDeviceUsageUserDetail</S>
+                <S>Get-MgReportSkypeForBusinessOrganizerActivityCount</S>
+                <S>Get-MgReportSkypeForBusinessOrganizerActivityMinuteCount</S>
+                <S>Get-MgReportSkypeForBusinessOrganizerActivityUserCount</S>
+                <S>Get-MgReportSkypeForBusinessParticipantActivityCount</S>
+                <S>Get-MgReportSkypeForBusinessParticipantActivityMinuteCount</S>
+                <S>Get-MgReportSkypeForBusinessParticipantActivityUserCount</S>
+                <S>Get-MgReportSkypeForBusinessPeerToPeerActivityCount</S>
+                <S>Get-MgReportSkypeForBusinessPeerToPeerActivityMinuteCount</S>
+                <S>Get-MgReportSkypeForBusinessPeerToPeerActivityUserCount</S>
+                <S>Get-MgReportTeamActivityCount</S>
+                <S>Get-MgReportTeamActivityDetail</S>
+                <S>Get-MgReportTeamActivityDistributionCount</S>
+                <S>Get-MgReportTeamCount</S>
+                <S>Get-MgReportTeamDeviceUsageDistributionUserCount</S>
+                <S>Get-MgReportTeamDeviceUsageUserCount</S>
+                <S>Get-MgReportTeamDeviceUsageUserDetail</S>
+                <S>Get-MgReportTeamUserActivityCount</S>
+                <S>Get-MgReportTeamUserActivityUserCount</S>
+                <S>Get-MgReportTeamUserActivityUserDetail</S>
+                <S>Get-MgReportUserArchivedPrintJob</S>
+                <S>Get-MgReportYammerActivityCount</S>
+                <S>Get-MgReportYammerActivityUserCount</S>
+                <S>Get-MgReportYammerActivityUserDetail</S>
+                <S>Get-MgReportYammerDeviceUsageDistributionUserCount</S>
+                <S>Get-MgReportYammerDeviceUsageUserCount</S>
+                <S>Get-MgReportYammerDeviceUsageUserDetail</S>
+                <S>Get-MgReportYammerGroupActivityCount</S>
+                <S>Get-MgReportYammerGroupActivityDetail</S>
+                <S>Get-MgReportYammerGroupActivityGroupCount</S>
+                <S>Invoke-MgDismissAuditLogSignIn</S>
+                <S>Invoke-MgGraphReportAuthenticationMethod</S>
+                <S>New-MgReportAuthenticationMethodUserRegistrationDetail</S>
+                <S>New-MgReportPartnerBillingManifest</S>
+                <S>New-MgReportPartnerBillingOperation</S>
+                <S>Remove-MgAdminReportSetting</S>
+                <S>Remove-MgDeviceManagementReport</S>
+                <S>Remove-MgReportAuthenticationMethodUserRegistrationDetail</S>
+                <S>Remove-MgReportPartnerBilling</S>
+                <S>Remove-MgReportPartnerBillingManifest</S>
+                <S>Remove-MgReportPartnerBillingOperation</S>
+                <S>Remove-MgReportPartnerBillingReconciliation</S>
+                <S>Remove-MgReportPartnerBillingReconciliationBilled</S>
+                <S>Remove-MgReportPartnerBillingReconciliationUnbilled</S>
+                <S>Remove-MgReportPartnerBillingUsage</S>
+                <S>Remove-MgReportPartnerBillingUsageBilled</S>
+                <S>Remove-MgReportPartnerBillingUsageUnbilled</S>
+                <S>Update-MgAdminReportSetting</S>
+                <S>Update-MgDeviceManagementReport</S>
+                <S>Update-MgReportAuthenticationMethodUserRegistrationDetail</S>
+                <S>Update-MgReportPartnerBilling</S>
+                <S>Update-MgReportPartnerBillingManifest</S>
+                <S>Update-MgReportPartnerBillingOperation</S>
+                <S>Update-MgReportPartnerBillingReconciliation</S>
+                <S>Update-MgReportPartnerBillingReconciliationBilled</S>
+                <S>Update-MgReportPartnerBillingReconciliationUnbilled</S>
+                <S>Update-MgReportPartnerBillingUsage</S>
+                <S>Update-MgReportPartnerBillingUsageBilled</S>
+                <S>Update-MgReportPartnerBillingUsageUnbilled</S>
+              </LST>
+            </Obj>
+          </En>
+          <En>
+            <S N="Key">RoleCapability</S>
+            <Ref N="Value" RefId="3" />
+          </En>
+          <En>
+            <S N="Key">DscResource</S>
+            <Ref N="Value" RefId="3" />
+          </En>
+          <En>
+            <S N="Key">Function</S>
+            <Obj N="Value" RefId="5">
+              <TNRef RefId="1" />
+              <LST>
+                <S>Confirm-MgAuditLogSignInCompromised</S>
+                <S>Confirm-MgAuditLogSignInSafe</S>
+                <S>Export-MgReportPartnerBillingReconciliationBilled</S>
+                <S>Export-MgReportPartnerBillingReconciliationUnbilled</S>
+                <S>Export-MgReportPartnerBillingUsageBilled</S>
+                <S>Export-MgReportPartnerBillingUsageUnbilled</S>
+                <S>Get-MgAdminReportSetting</S>
+                <S>Get-MgAuditLogDirectoryAudit</S>
+                <S>Get-MgAuditLogDirectoryAuditCount</S>
+                <S>Get-MgAuditLogProvisioning</S>
+                <S>Get-MgAuditLogProvisioningCount</S>
+                <S>Get-MgAuditLogSignIn</S>
+                <S>Get-MgAuditLogSignInCount</S>
+                <S>Get-MgDeviceManagementReport</S>
+                <S>Get-MgDeviceManagementReportCachedReport</S>
+                <S>Get-MgDeviceManagementReportCompliancePolicyNonComplianceReport</S>
+                <S>Get-MgDeviceManagementReportCompliancePolicyNonComplianceSummaryReport</S>
+                <S>Get-MgDeviceManagementReportComplianceSettingNonComplianceReport</S>
+                <S>Get-MgDeviceManagementReportConfigurationPolicyNonComplianceReport</S>
+                <S>Get-MgDeviceManagementReportConfigurationPolicyNonComplianceSummaryReport</S>
+                <S>Get-MgDeviceManagementReportConfigurationSettingNonComplianceReport</S>
+                <S>Get-MgDeviceManagementReportDeviceAppInstallationStatusReport</S>
+                <S>Get-MgDeviceManagementReportDeviceManagementIntentPerSettingContributingProfile</S>
+                <S>Get-MgDeviceManagementReportDeviceManagementIntentSettingReport</S>
+                <S>Get-MgDeviceManagementReportDeviceNonComplianceReport</S>
+                <S>Get-MgDeviceManagementReportDeviceWithoutCompliancePolicyReport</S>
+                <S>Get-MgDeviceManagementReportExportJob</S>
+                <S>Get-MgDeviceManagementReportExportJobCount</S>
+                <S>Get-MgDeviceManagementReportFilter</S>
+                <S>Get-MgDeviceManagementReportHistoricalReport</S>
+                <S>Get-MgDeviceManagementReportNoncompliantDeviceAndSettingReport</S>
+                <S>Get-MgDeviceManagementReportPolicyNonComplianceMetadata</S>
+                <S>Get-MgDeviceManagementReportPolicyNonComplianceReport</S>
+                <S>Get-MgDeviceManagementReportPolicyNonComplianceSummaryReport</S>
+                <S>Get-MgDeviceManagementReportSettingNonComplianceReport</S>
+                <S>Get-MgReportAuthenticationMethod</S>
+                <S>Get-MgReportAuthenticationMethodUserRegistrationDetail</S>
+                <S>Get-MgReportAuthenticationMethodUserRegistrationDetailCount</S>
+                <S>Get-MgReportDailyPrintUsageByPrinter</S>
+                <S>Get-MgReportDailyPrintUsageByPrinterCount</S>
+                <S>Get-MgReportDailyPrintUsageByUser</S>
+                <S>Get-MgReportDailyPrintUsageByUserCount</S>
+                <S>Get-MgReportDeviceConfigurationDeviceActivity</S>
+                <S>Get-MgReportDeviceConfigurationUserActivity</S>
+                <S>Get-MgReportEmailActivityCount</S>
+                <S>Get-MgReportEmailActivityUserCount</S>
+                <S>Get-MgReportEmailActivityUserDetail</S>
+                <S>Get-MgReportEmailAppUsageAppUserCount</S>
+                <S>Get-MgReportEmailAppUsageUserCount</S>
+                <S>Get-MgReportEmailAppUsageUserDetail</S>
+                <S>Get-MgReportEmailAppUsageVersionUserCount</S>
+                <S>Get-MgReportGroupArchivedPrintJob</S>
+                <S>Get-MgReportM365AppPlatformUserCount</S>
+                <S>Get-MgReportM365AppUserCount</S>
+                <S>Get-MgReportM365AppUserDetail</S>
+                <S>Get-MgReportMailboxUsageDetail</S>
+                <S>Get-MgReportMailboxUsageMailboxCount</S>
+                <S>Get-MgReportMailboxUsageQuotaStatusMailboxCount</S>
+                <S>Get-MgReportMailboxUsageStorage</S>
+                <S>Get-MgReportManagedDeviceEnrollmentFailureDetail</S>
+                <S>Get-MgReportManagedDeviceEnrollmentTopFailure</S>
+                <S>Get-MgReportMonthlyPrintUsageByPrinter</S>
+                <S>Get-MgReportMonthlyPrintUsageByPrinterCount</S>
+                <S>Get-MgReportMonthlyPrintUsageByUser</S>
+                <S>Get-MgReportMonthlyPrintUsageByUserCount</S>
+                <S>Get-MgReportOffice365ActivationCount</S>
+                <S>Get-MgReportOffice365ActivationUserCount</S>
+                <S>Get-MgReportOffice365ActivationUserDetail</S>
+                <S>Get-MgReportOffice365ActiveUserCount</S>
+                <S>Get-MgReportOffice365ActiveUserDetail</S>
+                <S>Get-MgReportOffice365GroupActivityCount</S>
+                <S>Get-MgReportOffice365GroupActivityDetail</S>
+                <S>Get-MgReportOffice365GroupActivityFileCount</S>
+                <S>Get-MgReportOffice365GroupActivityGroupCount</S>
+                <S>Get-MgReportOffice365GroupActivityStorage</S>
+                <S>Get-MgReportOffice365ServiceUserCount</S>
+                <S>Get-MgReportOneDriveActivityFileCount</S>
+                <S>Get-MgReportOneDriveActivityUserCount</S>
+                <S>Get-MgReportOneDriveActivityUserDetail</S>
+                <S>Get-MgReportOneDriveUsageAccountCount</S>
+                <S>Get-MgReportOneDriveUsageAccountDetail</S>
+                <S>Get-MgReportOneDriveUsageFileCount</S>
+                <S>Get-MgReportOneDriveUsageStorage</S>
+                <S>Get-MgReportPartner</S>
+                <S>Get-MgReportPartnerBilling</S>
+                <S>Get-MgReportPartnerBillingManifest</S>
+                <S>Get-MgReportPartnerBillingManifestCount</S>
+                <S>Get-MgReportPartnerBillingOperation</S>
+                <S>Get-MgReportPartnerBillingOperationCount</S>
+                <S>Get-MgReportPartnerBillingReconciliation</S>
+                <S>Get-MgReportPartnerBillingReconciliationBilled</S>
+                <S>Get-MgReportPartnerBillingReconciliationUnbilled</S>
+                <S>Get-MgReportPartnerBillingUsage</S>
+                <S>Get-MgReportPartnerBillingUsageBilled</S>
+                <S>Get-MgReportPartnerBillingUsageUnbilled</S>
+                <S>Get-MgReportPrinterArchivedPrintJob</S>
+                <S>Get-MgReportRelyingPartyDetailedSummary</S>
+                <S>Get-MgReportSecurity</S>
+                <S>Get-MgReportSecurityAttackSimulationRepeatOffender</S>
+                <S>Get-MgReportSecurityAttackSimulationTrainingUserCoverage</S>
+                <S>Get-MgReportSecurityAttackSimulationUserCoverage</S>
+                <S>Get-MgReportSharePointActivityFileCount</S>
+                <S>Get-MgReportSharePointActivityPage</S>
+                <S>Get-MgReportSharePointActivityUserCount</S>
+                <S>Get-MgReportSharePointActivityUserDetail</S>
+                <S>Get-MgReportSharePointSiteUsageDetail</S>
+                <S>Get-MgReportSharePointSiteUsageFileCount</S>
+                <S>Get-MgReportSharePointSiteUsagePage</S>
+                <S>Get-MgReportSharePointSiteUsageSiteCount</S>
+                <S>Get-MgReportSharePointSiteUsageStorage</S>
+                <S>Get-MgReportSkypeForBusinessActivityCount</S>
+                <S>Get-MgReportSkypeForBusinessActivityUserCount</S>
+                <S>Get-MgReportSkypeForBusinessActivityUserDetail</S>
+                <S>Get-MgReportSkypeForBusinessDeviceUsageDistributionUserCount</S>
+                <S>Get-MgReportSkypeForBusinessDeviceUsageUserCount</S>
+                <S>Get-MgReportSkypeForBusinessDeviceUsageUserDetail</S>
+                <S>Get-MgReportSkypeForBusinessOrganizerActivityCount</S>
+                <S>Get-MgReportSkypeForBusinessOrganizerActivityMinuteCount</S>
+                <S>Get-MgReportSkypeForBusinessOrganizerActivityUserCount</S>
+                <S>Get-MgReportSkypeForBusinessParticipantActivityCount</S>
+                <S>Get-MgReportSkypeForBusinessParticipantActivityMinuteCount</S>
+                <S>Get-MgReportSkypeForBusinessParticipantActivityUserCount</S>
+                <S>Get-MgReportSkypeForBusinessPeerToPeerActivityCount</S>
+                <S>Get-MgReportSkypeForBusinessPeerToPeerActivityMinuteCount</S>
+                <S>Get-MgReportSkypeForBusinessPeerToPeerActivityUserCount</S>
+                <S>Get-MgReportTeamActivityCount</S>
+                <S>Get-MgReportTeamActivityDetail</S>
+                <S>Get-MgReportTeamActivityDistributionCount</S>
+                <S>Get-MgReportTeamCount</S>
+                <S>Get-MgReportTeamDeviceUsageDistributionUserCount</S>
+                <S>Get-MgReportTeamDeviceUsageUserCount</S>
+                <S>Get-MgReportTeamDeviceUsageUserDetail</S>
+                <S>Get-MgReportTeamUserActivityCount</S>
+                <S>Get-MgReportTeamUserActivityUserCount</S>
+                <S>Get-MgReportTeamUserActivityUserDetail</S>
+                <S>Get-MgReportUserArchivedPrintJob</S>
+                <S>Get-MgReportYammerActivityCount</S>
+                <S>Get-MgReportYammerActivityUserCount</S>
+                <S>Get-MgReportYammerActivityUserDetail</S>
+                <S>Get-MgReportYammerDeviceUsageDistributionUserCount</S>
+                <S>Get-MgReportYammerDeviceUsageUserCount</S>
+                <S>Get-MgReportYammerDeviceUsageUserDetail</S>
+                <S>Get-MgReportYammerGroupActivityCount</S>
+                <S>Get-MgReportYammerGroupActivityDetail</S>
+                <S>Get-MgReportYammerGroupActivityGroupCount</S>
+                <S>Invoke-MgDismissAuditLogSignIn</S>
+                <S>Invoke-MgGraphReportAuthenticationMethod</S>
+                <S>New-MgReportAuthenticationMethodUserRegistrationDetail</S>
+                <S>New-MgReportPartnerBillingManifest</S>
+                <S>New-MgReportPartnerBillingOperation</S>
+                <S>Remove-MgAdminReportSetting</S>
+                <S>Remove-MgDeviceManagementReport</S>
+                <S>Remove-MgReportAuthenticationMethodUserRegistrationDetail</S>
+                <S>Remove-MgReportPartnerBilling</S>
+                <S>Remove-MgReportPartnerBillingManifest</S>
+                <S>Remove-MgReportPartnerBillingOperation</S>
+                <S>Remove-MgReportPartnerBillingReconciliation</S>
+                <S>Remove-MgReportPartnerBillingReconciliationBilled</S>
+                <S>Remove-MgReportPartnerBillingReconciliationUnbilled</S>
+                <S>Remove-MgReportPartnerBillingUsage</S>
+                <S>Remove-MgReportPartnerBillingUsageBilled</S>
+                <S>Remove-MgReportPartnerBillingUsageUnbilled</S>
+                <S>Update-MgAdminReportSetting</S>
+                <S>Update-MgDeviceManagementReport</S>
+                <S>Update-MgReportAuthenticationMethodUserRegistrationDetail</S>
+                <S>Update-MgReportPartnerBilling</S>
+                <S>Update-MgReportPartnerBillingManifest</S>
+                <S>Update-MgReportPartnerBillingOperation</S>
+                <S>Update-MgReportPartnerBillingReconciliation</S>
+                <S>Update-MgReportPartnerBillingReconciliationBilled</S>
+                <S>Update-MgReportPartnerBillingReconciliationUnbilled</S>
+                <S>Update-MgReportPartnerBillingUsage</S>
+                <S>Update-MgReportPartnerBillingUsageBilled</S>
+                <S>Update-MgReportPartnerBillingUsageUnbilled</S>
+              </LST>
+            </Obj>
+          </En>
+        </DCT>
+      </Obj>
+      <Nil N="PowerShellGetFormatVersion" />
+      <S N="ReleaseNotes">See https://aka.ms/GraphPowerShell-Release.</S>
+      <Obj N="Dependencies" RefId="6">
+        <TNRef RefId="1" />
+        <LST>
+          <Obj RefId="7">
+            <TN RefId="3">
+              <T>System.Collections.Specialized.OrderedDictionary</T>
+              <T>System.Object</T>
+            </TN>
+            <DCT>
+              <En>
+                <S N="Key">Name</S>
+                <S N="Value">Microsoft.Graph.Authentication</S>
+              </En>
+              <En>
+                <S N="Key">RequiredVersion</S>
+                <S N="Value">2.36.1</S>
+              </En>
+              <En>
+                <S N="Key">CanonicalId</S>
+                <S N="Value">nuget:Microsoft.Graph.Authentication/[2.36.1]</S>
+              </En>
+            </DCT>
+          </Obj>
+        </LST>
+      </Obj>
+      <S N="RepositorySourceLocation">https://www.powershellgallery.com/api/v2</S>
+      <S N="Repository">PSGallery</S>
+      <S N="PackageManagementProvider">NuGet</S>
+      <Obj N="AdditionalMetadata" RefId="8">
+        <TN RefId="4">
+          <T>System.Management.Automation.PSCustomObject</T>
+          <T>System.Object</T>
+        </TN>
+        <MS>
+          <S N="copyright">Microsoft Corporation. All rights reserved.</S>
+          <S N="description">Microsoft Graph PowerShell Cmdlets</S>
+          <S N="requireLicenseAcceptance">True</S>
+          <S N="releaseNotes">See https://aka.ms/GraphPowerShell-Release.</S>
+          <S N="isLatestVersion">False</S>
+          <S N="isAbsoluteLatestVersion">False</S>
+          <S N="versionDownloadCount">1245410</S>
+          <S N="downloadCount">26034398</S>
+          <S N="packageSize">1515728</S>
+          <S N="published">18.03.2026 17:49:12 +02:00</S>
+          <S N="created">18.03.2026 17:49:12 +02:00</S>
+          <S N="lastUpdated">16.06.2026 01:40:00 +03:00</S>
+          <S N="tags">Microsoft Office365 Graph PowerShell PSModule PSIncludes_Cmdlet PSEdition_Core PSEdition_Desktop</S>
+          <S N="developmentDependency">False</S>
+          <S N="updated">2026-06-16T01:40:00Z</S>
+          <S N="NormalizedVersion">2.36.1</S>
+          <S N="Authors">Microsoft Corporation</S>
+          <S N="IsPrerelease">false</S>
+          <S N="ItemType">Module</S>
+          <S N="FileList">Microsoft.Graph.Reports.nuspec|Microsoft.Graph.Reports.format.ps1xml|Microsoft.Graph.Reports.psd1|Microsoft.Graph.Reports.psm1|bin\Microsoft.Graph.Reports.private.dll|bin\Microsoft.Graph.Reports.private.deps.json|internal\Microsoft.Graph.Reports.internal.psm1|custom\Microsoft.Graph.Reports.custom.psm1|exports\ProxyCmdletDefinitions.ps1|utils\Unprotect-SecureString.ps1|.signature.p7s</S>
+          <S N="Functions">Confirm-MgAuditLogSignInCompromised Confirm-MgAuditLogSignInSafe Export-MgReportPartnerBillingReconciliationBilled Export-MgReportPartnerBillingReconciliationUnbilled Export-MgReportPartnerBillingUsageBilled Export-MgReportPartnerBillingUsageUnbilled Get-MgAdminReportSetting Get-MgAuditLogDirectoryAudit Get-MgAuditLogDirectoryAuditCount Get-MgAuditLogProvisioning Get-MgAuditLogProvisioningCount Get-MgAuditLogSignIn Get-MgAuditLogSignInCount Get-MgDeviceManagementReport Get-MgDeviceManagementReportCachedReport Get-MgDeviceManagementReportCompliancePolicyNonComplianceReport Get-MgDeviceManagementReportCompliancePolicyNonComplianceSummaryReport Get-MgDeviceManagementReportComplianceSettingNonComplianceReport Get-MgDeviceManagementReportConfigurationPolicyNonComplianceReport Get-MgDeviceManagementReportConfigurationPolicyNonComplianceSummaryReport Get-MgDeviceManagementReportConfigurationSettingNonComplianceReport Get-MgDeviceManagementReportDeviceAppInstallationStatusReport Get-MgDeviceManagementReportDeviceManagementIntentPerSettingContributingProfile Get-MgDeviceManagementReportDeviceManagementIntentSettingReport Get-MgDeviceManagementReportDeviceNonComplianceReport Get-MgDeviceManagementReportDeviceWithoutCompliancePolicyReport Get-MgDeviceManagementReportExportJob Get-MgDeviceManagementReportExportJobCount Get-MgDeviceManagementReportFilter Get-MgDeviceManagementReportHistoricalReport Get-MgDeviceManagementReportNoncompliantDeviceAndSettingReport Get-MgDeviceManagementReportPolicyNonComplianceMetadata Get-MgDeviceManagementReportPolicyNonComplianceReport Get-MgDeviceManagementReportPolicyNonComplianceSummaryReport Get-MgDeviceManagementReportSettingNonComplianceReport Get-MgReportAuthenticationMethod Get-MgReportAuthenticationMethodUserRegistrationDetail Get-MgReportAuthenticationMethodUserRegistrationDetailCount Get-MgReportDailyPrintUsageByPrinter Get-MgReportDailyPrintUsageByPrinterCount Get-MgReportDailyPrintUsageByUser Get-MgReportDailyPrintUsageByUserCount Get-MgReportDeviceConfigurationDeviceActivity Get-MgReportDeviceConfigurationUserActivity Get-MgReportEmailActivityCount Get-MgReportEmailActivityUserCount Get-MgReportEmailActivityUserDetail Get-MgReportEmailAppUsageAppUserCount Get-MgReportEmailAppUsageUserCount Get-MgReportEmailAppUsageUserDetail Get-MgReportEmailAppUsageVersionUserCount Get-MgReportGroupArchivedPrintJob Get-MgReportM365AppPlatformUserCount Get-MgReportM365AppUserCount Get-MgReportM365AppUserDetail Get-MgReportMailboxUsageDetail Get-MgReportMailboxUsageMailboxCount Get-MgReportMailboxUsageQuotaStatusMailboxCount Get-MgReportMailboxUsageStorage Get-MgReportManagedDeviceEnrollmentFailureDetail Get-MgReportManagedDeviceEnrollmentTopFailure Get-MgReportMonthlyPrintUsageByPrinter Get-MgReportMonthlyPrintUsageByPrinterCount Get-MgReportMonthlyPrintUsageByUser Get-MgReportMonthlyPrintUsageByUserCount Get-MgReportOffice365ActivationCount Get-MgReportOffice365ActivationUserCount Get-MgReportOffice365ActivationUserDetail Get-MgReportOffice365ActiveUserCount Get-MgReportOffice365ActiveUserDetail Get-MgReportOffice365GroupActivityCount Get-MgReportOffice365GroupActivityDetail Get-MgReportOffice365GroupActivityFileCount Get-MgReportOffice365GroupActivityGroupCount Get-MgReportOffice365GroupActivityStorage Get-MgReportOffice365ServiceUserCount Get-MgReportOneDriveActivityFileCount Get-MgReportOneDriveActivityUserCount Get-MgReportOneDriveActivityUserDetail Get-MgReportOneDriveUsageAccountCount Get-MgReportOneDriveUsageAccountDetail Get-MgReportOneDriveUsageFileCount Get-MgReportOneDriveUsageStorage Get-MgReportPartner Get-MgReportPartnerBilling Get-MgReportPartnerBillingManifest Get-MgReportPartnerBillingManifestCount Get-MgReportPartnerBillingOperation Get-MgReportPartnerBillingOperationCount Get-MgReportPartnerBillingReconciliation Get-MgReportPartnerBillingReconciliationBilled Get-MgReportPartnerBillingReconciliationUnbilled Get-MgReportPartnerBillingUsage Get-MgReportPartnerBillingUsageBilled Get-MgReportPartnerBillingUsageUnbilled Get-MgReportPrinterArchivedPrintJob Get-MgReportRelyingPartyDetailedSummary Get-MgReportSecurity Get-MgReportSecurityAttackSimulationRepeatOffender Get-MgReportSecurityAttackSimulationTrainingUserCoverage Get-MgReportSecurityAttackSimulationUserCoverage Get-MgReportSharePointActivityFileCount Get-MgReportSharePointActivityPage Get-MgReportSharePointActivityUserCount Get-MgReportSharePointActivityUserDetail Get-MgReportSharePointSiteUsageDetail Get-MgReportSharePointSiteUsageFileCount Get-MgReportSharePointSiteUsagePage Get-MgReportSharePointSiteUsageSiteCount Get-MgReportSharePointSiteUsageStorage Get-MgReportSkypeForBusinessActivityCount Get-MgReportSkypeForBusinessActivityUserCount Get-MgReportSkypeForBusinessActivityUserDetail Get-MgReportSkypeForBusinessDeviceUsageDistributionUserCount Get-MgReportSkypeForBusinessDeviceUsageUserCount Get-MgReportSkypeForBusinessDeviceUsageUserDetail Get-MgReportSkypeForBusinessOrganizerActivityCount Get-MgReportSkypeForBusinessOrganizerActivityMinuteCount Get-MgReportSkypeForBusinessOrganizerActivityUserCount Get-MgReportSkypeForBusinessParticipantActivityCount Get-MgReportSkypeForBusinessParticipantActivityMinuteCount Get-MgReportSkypeForBusinessParticipantActivityUserCount Get-MgReportSkypeForBusinessPeerToPeerActivityCount Get-MgReportSkypeForBusinessPeerToPeerActivityMinuteCount Get-MgReportSkypeForBusinessPeerToPeerActivityUserCount Get-MgReportTeamActivityCount Get-MgReportTeamActivityDetail Get-MgReportTeamActivityDistributionCount Get-MgReportTeamCount Get-MgReportTeamDeviceUsageDistributionUserCount Get-MgReportTeamDeviceUsageUserCount Get-MgReportTeamDeviceUsageUserDetail Get-MgReportTeamUserActivityCount Get-MgReportTeamUserActivityUserCount Get-MgReportTeamUserActivityUserDetail Get-MgReportUserArchivedPrintJob Get-MgReportYammerActivityCount Get-MgReportYammerActivityUserCount Get-MgReportYammerActivityUserDetail Get-MgReportYammerDeviceUsageDistributionUserCount Get-MgReportYammerDeviceUsageUserCount Get-MgReportYammerDeviceUsageUserDetail Get-MgReportYammerGroupActivityCount Get-MgReportYammerGroupActivityDetail Get-MgReportYammerGroupActivityGroupCount Invoke-MgDismissAuditLogSignIn Invoke-MgGraphReportAuthenticationMethod New-MgReportAuthenticationMethodUserRegistrationDetail New-MgReportPartnerBillingManifest New-MgReportPartnerBillingOperation Remove-MgAdminReportSetting Remove-MgDeviceManagementReport Remove-MgReportAuthenticationMethodUserRegistrationDetail Remove-MgReportPartnerBilling Remove-MgReportPartnerBillingManifest Remove-MgReportPartnerBillingOperation Remove-MgReportPartnerBillingReconciliation Remove-MgReportPartnerBillingReconciliationBilled Remove-MgReportPartnerBillingReconciliationUnbilled Remove-MgReportPartnerBillingUsage Remove-MgReportPartnerBillingUsageBilled Remove-MgReportPartnerBillingUsageUnbilled Update-MgAdminReportSetting Update-MgDeviceManagementReport Update-MgReportAuthenticationMethodUserRegistrationDetail Update-MgReportPartnerBilling Update-MgReportPartnerBillingManifest Update-MgReportPartnerBillingOperation Update-MgReportPartnerBillingReconciliation Update-MgReportPartnerBillingReconciliationBilled Update-MgReportPartnerBillingReconciliationUnbilled Update-MgReportPartnerBillingUsage Update-MgReportPartnerBillingUsageBilled Update-MgReportPartnerBillingUsageUnbilled</S>
+          <S N="GUID">0bfc88b7-a8ad-471a-8c86-5f0aa3c84217</S>
+          <S N="PowerShellVersion">5.1</S>
+          <S N="DotNetFrameworkVersion">4.7.2</S>
+          <S N="CompanyName">Microsoft Corporation</S>
+        </MS>
+      </Obj>
+      <S N="InstalledLocation">C:\AzBioma\server\modules\Microsoft.Graph.Reports\2.36.1</S>
+    </MS>
+  </Obj>
+</Objs>

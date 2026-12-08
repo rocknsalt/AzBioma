@@ -1,0 +1,20 @@
+[
+  {
+    "subscriptionId": "52076f5a-975e-4668-8a0a-3bc2cc822bd8",
+    "resourceGroup": "DefaultResourceGroup-WEU",
+    "location": "westeurope",
+    "tags": {}
+  },
+  {
+    "subscriptionId": "52076f5a-975e-4668-8a0a-3bc2cc822bd8",
+    "resourceGroup": "NetworkWatcherRG",
+    "location": "westeurope",
+    "tags": {}
+  },
+  {
+    "subscriptionId": "d33771c9-5553-4270-b587-4c70fa888e64",
+    "resourceGroup": "rg-test-1",
+    "location": "westeurope",
+    "tags": {}
+  }
+]

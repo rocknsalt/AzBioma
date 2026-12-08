@@ -1,0 +1,70 @@
+[
+  {
+    "name": "DefaultResourceGroup-WEU",
+    "subscriptionId": "52076f5a-975e-4668-8a0a-3bc2cc822bd8",
+    "Resource": "/subscriptions/52076f5a-975e-4668-8a0a-3bc2cc822bd8/resourceGroups/DefaultResourceGroup-WEU",
+    "resourceGroup": "defaultresourcegroup-weu",
+    "location": "westeurope",
+    "tags": null,
+    "Details": {
+      "id": "/subscriptions/52076f5a-975e-4668-8a0a-3bc2cc822bd8/resourceGroups/DefaultResourceGroup-WEU",
+      "name": "DefaultResourceGroup-WEU",
+      "type": "microsoft.resources/subscriptions/resourcegroups",
+      "tenantId": "0b856d4f-eb2b-4721-9b7c-30788168d4f6",
+      "kind": "",
+      "location": "westeurope",
+      "resourceGroup": "defaultresourcegroup-weu",
+      "subscriptionId": "52076f5a-975e-4668-8a0a-3bc2cc822bd8",
+      "managedBy": "",
+      "sku": null,
+      "plan": null,
+      "properties": {
+        "provisioningState": "Succeeded"
+      },
+      "tags": null,
+      "identity": null,
+      "zones": null,
+      "extendedLocation": null
+    }
+  },
+  {
+    "name": "rg-sandbox-kai-003",
+    "subscriptionId": "d33771c9-5553-4270-b587-4c70fa888e64",
+    "Resource": "/subscriptions/d33771c9-5553-4270-b587-4c70fa888e64/resourceGroups/rg-sandbox-kai-003",
+    "resourceGroup": "rg-sandbox-kai-003",
+    "location": "westeurope",
+    "tags": {
+      "Environment": "Sandbox",
+      "Application": "Sandbox",
+      "CostCenter": "CC-0000",
+      "Owner": "kai.brandt@azpilot.onmicrosoft.com",
+      "Expiration": "2026-10-24"
+    },
+    "Details": {
+      "id": "/subscriptions/d33771c9-5553-4270-b587-4c70fa888e64/resourceGroups/rg-sandbox-kai-003",
+      "name": "rg-sandbox-kai-003",
+      "type": "microsoft.resources/subscriptions/resourcegroups",
+      "tenantId": "0b856d4f-eb2b-4721-9b7c-30788168d4f6",
+      "kind": "",
+      "location": "westeurope",
+      "resourceGroup": "rg-sandbox-kai-003",
+      "subscriptionId": "d33771c9-5553-4270-b587-4c70fa888e64",
+      "managedBy": "",
+      "sku": null,
+      "plan": null,
+      "properties": {
+        "provisioningState": "Succeeded"
+      },
+      "tags": {
+        "Environment": "Sandbox",
+        "Application": "Sandbox",
+        "CostCenter": "CC-0000",
+        "Owner": "kai.brandt@azpilot.onmicrosoft.com",
+        "Expiration": "2026-10-24"
+      },
+      "identity": null,
+      "zones": null,
+      "extendedLocation": null
+    }
+  }
+]

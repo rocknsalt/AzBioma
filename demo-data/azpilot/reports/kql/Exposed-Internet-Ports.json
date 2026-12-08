@@ -1,0 +1,35 @@
+[
+  {
+    "subscriptionId": "52076f5a-975e-4668-8a0a-3bc2cc822bd8",
+    "resourceGroup": "rg-hub-network-prod-weu-001",
+    "nsg": "nsg-hub-snet-jump-weu",
+    "ruleName": "Allow-RDP-Any",
+    "priority": 310,
+    "sourceSingle": "*",
+    "sourceMany": [],
+    "portSingle": "3389",
+    "portMany": []
+  },
+  {
+    "subscriptionId": "a60770d4-0ea5-487a-bf4d-9c9d9b3a7120",
+    "resourceGroup": "rg-erp-dev-weu-001",
+    "nsg": "nsg-erp-dev-vm-weu",
+    "ruleName": "SSH-from-internet",
+    "priority": 1000,
+    "sourceSingle": "Internet",
+    "sourceMany": [],
+    "portSingle": "22",
+    "portMany": []
+  },
+  {
+    "subscriptionId": "a60770d4-0ea5-487a-bf4d-9c9d9b3a7120",
+    "resourceGroup": "rg-temp-migration-test",
+    "nsg": "nsg-migration-test",
+    "ruleName": "Allow-All-Inbound",
+    "priority": 100,
+    "sourceSingle": "*",
+    "sourceMany": [],
+    "portSingle": "*",
+    "portMany": []
+  }
+]

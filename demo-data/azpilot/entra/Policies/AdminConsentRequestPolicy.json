@@ -1,0 +1,15 @@
+{
+  "id": "ae5e3a16-673c-4f08-ac6e-d0680f4a202b",
+  "isEnabled": true,
+  "notifyReviewers": true,
+  "remindersEnabled": true,
+  "requestDurationInDays": 30,
+  "version": 2,
+  "reviewers": [
+    {
+      "query": "/users/cc832163-2fae-4a6b-82f4-35c1cb7b5bf9",
+      "queryType": "MicrosoftGraph",
+      "queryRoot": null
+    }
+  ]
+}

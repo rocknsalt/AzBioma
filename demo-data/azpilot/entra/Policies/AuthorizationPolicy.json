@@ -1,0 +1,24 @@
+[
+  {
+    "id": "authorizationPolicy",
+    "displayName": "Authorization Policy",
+    "description": "Used to manage authorization related settings across the company.",
+    "allowInvitesFrom": "adminsAndGuestInviters",
+    "allowedToSignUpEmailBasedSubscriptions": true,
+    "allowedToUseSSPR": true,
+    "allowEmailVerifiedUsersToJoinOrganization": false,
+    "allowUserConsentForRiskyApps": null,
+    "blockMsolPowerShell": true,
+    "guestUserRoleId": "10dae51f-b6af-4016-8d66-8c2a99b929b3",
+    "defaultUserRolePermissions": {
+      "allowedToCreateApps": false,
+      "allowedToCreateSecurityGroups": true,
+      "allowedToCreateTenants": false,
+      "allowedToReadBitlockerKeysForOwnedDevice": true,
+      "allowedToReadOtherUsers": true,
+      "permissionGrantPoliciesAssigned": [
+        "ManagePermissionGrantsForSelf.microsoft-user-default-low"
+      ]
+    }
+  }
+]

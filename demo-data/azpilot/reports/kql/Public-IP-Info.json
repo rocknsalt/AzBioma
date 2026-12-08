@@ -1,0 +1,16 @@
+[
+  {
+    "subscriptionId": "52076f5a-975e-4668-8a0a-3bc2cc822bd8",
+    "resourceGroup": "rg-hub-network-prod-weu-001",
+    "nic": "nic-vm-hub-jump-01-01",
+    "location": "westeurope",
+    "pipId": "/subscriptions/52076f5a-975e-4668-8a0a-3bc2cc822bd8/resourceGroups/rg-hub-network-prod-weu-001/providers/Microsoft.Network/publicIPAddresses/pip-hub-jump-weu-01"
+  },
+  {
+    "subscriptionId": "a60770d4-0ea5-487a-bf4d-9c9d9b3a7120",
+    "resourceGroup": "rg-erp-dev-weu-001",
+    "nic": "nic-vm-erp-dev-01-01",
+    "location": "westeurope",
+    "pipId": "/subscriptions/a60770d4-0ea5-487a-bf4d-9c9d9b3a7120/resourceGroups/rg-erp-dev-weu-001/providers/Microsoft.Network/publicIPAddresses/pip-erp-dev-vm-weu-01"
+  }
+]

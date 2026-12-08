@@ -1,0 +1,6 @@
+{
+  "id": "c0985377-b6c7-44a0-bbf3-61fa5d1d9e71",
+  "displayName": "Security Defaults",
+  "description": "Security defaults is a set of basic identity security mechanisms recommended by Microsoft.",
+  "isEnabled": false
+}

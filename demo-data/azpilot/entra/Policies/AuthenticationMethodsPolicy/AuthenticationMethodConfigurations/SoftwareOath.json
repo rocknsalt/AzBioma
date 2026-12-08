@@ -1,0 +1,13 @@
+{
+  "@odata.type": "#microsoft.graph.softwareOathAuthenticationMethodConfiguration",
+  "id": "SoftwareOath",
+  "state": "enabled",
+  "includeTargets": [
+    {
+      "targetType": "group",
+      "id": "all_users",
+      "isRegistrationRequired": false
+    }
+  ],
+  "excludeTargets": []
+}

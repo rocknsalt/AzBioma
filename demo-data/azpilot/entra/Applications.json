@@ -1,0 +1,1273 @@
+[
+  {
+    "id": "d9ec3214-e586-4312-95e3-8cec0265e915",
+    "deletedDateTime": null,
+    "appId": "6c2af2fc-52b0-4197-a878-726c41dd78e5",
+    "applicationTemplateId": null,
+    "createdDateTime": "2026-02-11T00:00:00Z",
+    "description": null,
+    "displayName": "azpilot-erp-api",
+    "groupMembershipClaims": null,
+    "identifierUris": [
+      "api://bac00fb9-6c2e-4a08-bdd2-b0dcf3bda557"
+    ],
+    "isFallbackPublicClient": false,
+    "signInAudience": "AzureADMyOrg",
+    "publisherDomain": "azpilot.onmicrosoft.com",
+    "requiredResourceAccess": [
+      {
+        "resourceAppId": "00000003-0000-0000-c000-000000000000",
+        "resourceAccess": [
+          {
+            "id": "c145c4fd-0497-46be-83bb-b98ff82641a4",
+            "type": "Role"
+          },
+          {
+            "id": "aa824929-d6d9-4b41-8391-fe72b73b5d52",
+            "type": "Role"
+          }
+        ]
+      }
+    ],
+    "web": {
+      "homePageUrl": null,
+      "redirectUris": [],
+      "implicitGrantSettings": {
+        "enableAccessTokenIssuance": false,
+        "enableIdTokenIssuance": false
+      }
+    },
+    "passwordCredentials": [
+      {
+        "customKeyIdentifier": null,
+        "displayName": "prod-secret-2025",
+        "endDateTime": "2028-03-26T00:00:00Z",
+        "hint": "75a",
+        "keyId": "d433aae9-95b8-4ef0-8f84-759b09bffcde",
+        "secretText": null,
+        "startDateTime": "2027-03-27T00:00:00Z"
+      }
+    ],
+    "keyCredentials": [
+      {
+        "customKeyIdentifier": "280C44843F2E08D247F6909A46B6FBC0FA7C1B44",
+        "displayName": "azpilot-erp-api-cert",
+        "endDateTime": "2027-07-16T00:00:00Z",
+        "key": null,
+        "keyId": "d5bb6631-9265-4956-a4eb-67203aa112e9",
+        "startDateTime": "2027-01-17T00:00:00Z",
+        "type": "AsymmetricX509Cert",
+        "usage": "Verify"
+      }
+    ],
+    "ExtensionProperties": [],
+    "Owners": [
+      {
+        "id": "b2b3677d-5f0d-456c-8e92-fd24d8ac5e3e",
+        "userPrincipalName": "gabriel.cieslak@azpilot.onmicrosoft.com",
+        "displayName": "Gabriel Cieslak"
+      }
+    ],
+    "TokenIssuancePolicies": [],
+    "TokenLifetimePolicies": [],
+    "AppManagementPolicies": []
+  },
+  {
+    "id": "f4008f1d-2946-47dc-82de-19cf4e7cffd6",
+    "deletedDateTime": null,
+    "appId": "15e3d933-64c1-4c48-a7cf-ae65861f94a2",
+    "applicationTemplateId": null,
+    "createdDateTime": "2026-03-03T00:00:00Z",
+    "description": null,
+    "displayName": "azpilot-erp-portal",
+    "groupMembershipClaims": null,
+    "identifierUris": [
+      "api://ece279f1-c252-49e2-ab5c-428bd53522e4"
+    ],
+    "isFallbackPublicClient": false,
+    "signInAudience": "AzureADMyOrg",
+    "publisherDomain": "azpilot.onmicrosoft.com",
+    "requiredResourceAccess": [],
+    "web": {
+      "homePageUrl": null,
+      "redirectUris": [],
+      "implicitGrantSettings": {
+        "enableAccessTokenIssuance": false,
+        "enableIdTokenIssuance": false
+      }
+    },
+    "passwordCredentials": [
+      {
+        "customKeyIdentifier": null,
+        "displayName": "Pipeline secret",
+        "endDateTime": "2027-12-31T00:00:00Z",
+        "hint": "073",
+        "keyId": "e68a4c81-9f15-4468-8f69-a554ce999967",
+        "secretText": null,
+        "startDateTime": "2026-12-31T00:00:00Z"
+      }
+    ],
+    "keyCredentials": [],
+    "ExtensionProperties": [],
+    "Owners": [
+      {
+        "id": "b2b3677d-5f0d-456c-8e92-fd24d8ac5e3e",
+        "userPrincipalName": "gabriel.cieslak@azpilot.onmicrosoft.com",
+        "displayName": "Gabriel Cieslak"
+      }
+    ],
+    "TokenIssuancePolicies": [],
+    "TokenLifetimePolicies": [],
+    "AppManagementPolicies": []
+  },
+  {
+    "id": "299e1bce-9910-4ba7-98d1-dd96e148b438",
+    "deletedDateTime": null,
+    "appId": "5038ed8a-96b1-409c-8e19-010ffcdb780d",
+    "applicationTemplateId": null,
+    "createdDateTime": "2024-04-29T00:00:00Z",
+    "description": null,
+    "displayName": "azpilot-webshop-frontend",
+    "groupMembershipClaims": null,
+    "identifierUris": [],
+    "isFallbackPublicClient": false,
+    "signInAudience": "AzureADMyOrg",
+    "publisherDomain": "azpilot.onmicrosoft.com",
+    "requiredResourceAccess": [],
+    "web": {
+      "homePageUrl": null,
+      "redirectUris": [
+        "https://azpilot-webshop-frontend.azpilot-demo.example/signin-oidc"
+      ],
+      "implicitGrantSettings": {
+        "enableAccessTokenIssuance": false,
+        "enableIdTokenIssuance": false
+      }
+    },
+    "passwordCredentials": [
+      {
+        "customKeyIdentifier": null,
+        "displayName": "prod-secret-2025",
+        "endDateTime": "2026-12-25T00:00:00Z",
+        "hint": "295",
+        "keyId": "43008ff0-4b49-4c52-b335-cc5f20963a57",
+        "secretText": null,
+        "startDateTime": "2026-06-28T00:00:00Z"
+      },
+      {
+        "customKeyIdentifier": null,
+        "displayName": "automation",
+        "endDateTime": "2026-10-25T00:00:00Z",
+        "hint": "7fc",
+        "keyId": "8f8a8010-9cf1-46c3-b56e-bd17be8e0a85",
+        "secretText": null,
+        "startDateTime": "2024-10-25T00:00:00Z"
+      }
+    ],
+    "keyCredentials": [],
+    "ExtensionProperties": [],
+    "Owners": [
+      {
+        "id": "149ae964-818b-4f35-a0a5-473a937a6821",
+        "userPrincipalName": "pavel.keller@azpilot.onmicrosoft.com",
+        "displayName": "Pavel Keller"
+      },
+      {
+        "id": "cc832163-2fae-4a6b-82f4-35c1cb7b5bf9",
+        "userPrincipalName": "julia.jensen@azpilot.onmicrosoft.com",
+        "displayName": "Julia Jensen"
+      }
+    ],
+    "TokenIssuancePolicies": [],
+    "TokenLifetimePolicies": [],
+    "AppManagementPolicies": []
+  },
+  {
+    "id": "4d514783-5ce3-4797-8bbd-05bd0f20601d",
+    "deletedDateTime": null,
+    "appId": "cd5b8efe-866c-4568-bd0b-8b41fd4003c2",
+    "applicationTemplateId": null,
+    "createdDateTime": "2024-07-05T00:00:00Z",
+    "description": null,
+    "displayName": "azpilot-webshop-checkout-api",
+    "groupMembershipClaims": null,
+    "identifierUris": [],
+    "isFallbackPublicClient": false,
+    "signInAudience": "AzureADMyOrg",
+    "publisherDomain": "azpilot.onmicrosoft.com",
+    "requiredResourceAccess": [
+      {
+        "resourceAppId": "00000003-0000-0000-c000-000000000000",
+        "resourceAccess": [
+          {
+            "id": "aa824929-d6d9-4b41-8391-fe72b73b5d52",
+            "type": "Role"
+          }
+        ]
+      }
+    ],
+    "web": {
+      "homePageUrl": null,
+      "redirectUris": [
+        "https://azpilot-webshop-checkout-api.azpilot-demo.example/signin-oidc"
+      ],
+      "implicitGrantSettings": {
+        "enableAccessTokenIssuance": false,
+        "enableIdTokenIssuance": false
+      }
+    },
+    "passwordCredentials": [
+      {
+        "customKeyIdentifier": null,
+        "displayName": "Pipeline secret",
+        "endDateTime": "2027-06-04T00:00:00Z",
+        "hint": "b7d",
+        "keyId": "d41b2d12-e4d9-4135-a60f-8c15a877b4c8",
+        "secretText": null,
+        "startDateTime": "2025-06-04T00:00:00Z"
+      }
+    ],
+    "keyCredentials": [
+      {
+        "customKeyIdentifier": "188EF0570FEA331E944940C6C1F67AA20506EB29",
+        "displayName": "azpilot-webshop-checkout-api-cert",
+        "endDateTime": "2027-08-04T00:00:00Z",
+        "key": null,
+        "keyId": "adfc5db5-95ad-40a1-a145-1300bab0d850",
+        "startDateTime": "2027-02-05T00:00:00Z",
+        "type": "AsymmetricX509Cert",
+        "usage": "Verify"
+      }
+    ],
+    "ExtensionProperties": [],
+    "Owners": [
+      {
+        "id": "69832856-f4e9-4073-8db0-f8aabd29a9a8",
+        "userPrincipalName": "mei.jensen@azpilot.onmicrosoft.com",
+        "displayName": "Mei Jensen"
+      }
+    ],
+    "TokenIssuancePolicies": [],
+    "TokenLifetimePolicies": [],
+    "AppManagementPolicies": []
+  },
+  {
+    "id": "842be532-d44a-490a-8b55-1d2c2f45e2fd",
+    "deletedDateTime": null,
+    "appId": "7dd06e2a-2625-4af6-8d4d-95f6c3c7f337",
+    "applicationTemplateId": null,
+    "createdDateTime": "2025-06-30T00:00:00Z",
+    "description": null,
+    "displayName": "azpilot-crm-connector",
+    "groupMembershipClaims": null,
+    "identifierUris": [
+      "api://4a5b01c9-4c35-4e6a-8b29-35bd0eb32480"
+    ],
+    "isFallbackPublicClient": false,
+    "signInAudience": "AzureADMyOrg",
+    "publisherDomain": "azpilot.onmicrosoft.com",
+    "requiredResourceAccess": [
+      {
+        "resourceAppId": "00000003-0000-0000-c000-000000000000",
+        "resourceAccess": [
+          {
+            "id": "8660c4be-c84b-464f-a180-2da5c72e729f",
+            "type": "Role"
+          },
+          {
+            "id": "857a8a25-25a1-4c19-a206-195c84ffd3cc",
+            "type": "Role"
+          },
+          {
+            "id": "257613ea-bfde-4305-9016-c8d423e88566",
+            "type": "Role"
+          }
+        ]
+      }
+    ],
+    "web": {
+      "homePageUrl": null,
+      "redirectUris": [],
+      "implicitGrantSettings": {
+        "enableAccessTokenIssuance": false,
+        "enableIdTokenIssuance": false
+      }
+    },
+    "passwordCredentials": [
+      {
+        "customKeyIdentifier": null,
+        "displayName": "client-secret",
+        "endDateTime": "2027-11-17T00:00:00Z",
+        "hint": "540",
+        "keyId": "0098ab9d-ec74-431f-9c5b-90c7d03f6726",
+        "secretText": null,
+        "startDateTime": "2026-06-26T00:00:00Z"
+      }
+    ],
+    "keyCredentials": [],
+    "ExtensionProperties": [],
+    "Owners": [
+      {
+        "id": "69832856-f4e9-4073-8db0-f8aabd29a9a8",
+        "userPrincipalName": "mei.jensen@azpilot.onmicrosoft.com",
+        "displayName": "Mei Jensen"
+      }
+    ],
+    "TokenIssuancePolicies": [],
+    "TokenLifetimePolicies": [],
+    "AppManagementPolicies": []
+  },
+  {
+    "id": "b8b52aad-1cc2-4322-b492-72a96f2f4c18",
+    "deletedDateTime": null,
+    "appId": "56c74989-ec5b-4374-8782-f7f2097b056e",
+    "applicationTemplateId": null,
+    "createdDateTime": "2025-02-20T00:00:00Z",
+    "description": null,
+    "displayName": "azpilot-data-ingest",
+    "groupMembershipClaims": null,
+    "identifierUris": [
+      "api://8e43fa4a-9a13-47ef-89d6-21ad7f686d8c"
+    ],
+    "isFallbackPublicClient": false,
+    "signInAudience": "AzureADMyOrg",
+    "publisherDomain": "azpilot.onmicrosoft.com",
+    "requiredResourceAccess": [
+      {
+        "resourceAppId": "00000003-0000-0000-c000-000000000000",
+        "resourceAccess": [
+          {
+            "id": "8660c4be-c84b-464f-a180-2da5c72e729f",
+            "type": "Role"
+          },
+          {
+            "id": "103a8bec-0050-4c84-b84c-249212488b06",
+            "type": "Role"
+          }
+        ]
+      }
+    ],
+    "web": {
+      "homePageUrl": null,
+      "redirectUris": [],
+      "implicitGrantSettings": {
+        "enableAccessTokenIssuance": false,
+        "enableIdTokenIssuance": false
+      }
+    },
+    "passwordCredentials": [
+      {
+        "customKeyIdentifier": null,
+        "displayName": "automation",
+        "endDateTime": "2026-08-24T00:00:00Z",
+        "hint": "3c4",
+        "keyId": "8578d535-8394-4811-a84f-99792e6e0b3f",
+        "secretText": null,
+        "startDateTime": "2024-08-24T00:00:00Z"
+      }
+    ],
+    "keyCredentials": [
+      {
+        "customKeyIdentifier": "582FBE88BF24B8DE8C7534920DF09176B1318193",
+        "displayName": "azpilot-data-ingest-cert",
+        "endDateTime": "2028-06-10T00:00:00Z",
+        "key": null,
+        "keyId": "3882a1a5-aa9f-4f44-a04d-1160f5b5613b",
+        "startDateTime": "2026-06-11T00:00:00Z",
+        "type": "AsymmetricX509Cert",
+        "usage": "Verify"
+      }
+    ],
+    "ExtensionProperties": [],
+    "Owners": [],
+    "TokenIssuancePolicies": [],
+    "TokenLifetimePolicies": [],
+    "AppManagementPolicies": []
+  },
+  {
+    "id": "2b4bbe64-6d2f-4012-9172-6896e23cdfd1",
+    "deletedDateTime": null,
+    "appId": "f79bb4dc-145d-4a7c-b5ad-5a6bd7a215b1",
+    "applicationTemplateId": null,
+    "createdDateTime": "2026-04-10T00:00:00Z",
+    "description": null,
+    "displayName": "azpilot-hr-portal-sso",
+    "groupMembershipClaims": null,
+    "identifierUris": [],
+    "isFallbackPublicClient": false,
+    "signInAudience": "AzureADMyOrg",
+    "publisherDomain": "azpilot.onmicrosoft.com",
+    "requiredResourceAccess": [],
+    "web": {
+      "homePageUrl": null,
+      "redirectUris": [
+        "https://azpilot-hr-portal-sso.azpilot-demo.example/signin-oidc"
+      ],
+      "implicitGrantSettings": {
+        "enableAccessTokenIssuance": false,
+        "enableIdTokenIssuance": false
+      }
+    },
+    "passwordCredentials": [
+      {
+        "customKeyIdentifier": null,
+        "displayName": "Pipeline secret",
+        "endDateTime": "2028-07-06T00:00:00Z",
+        "hint": "154",
+        "keyId": "9fd228c3-656c-416f-bfc1-03c6fea73135",
+        "secretText": null,
+        "startDateTime": "2026-07-07T00:00:00Z"
+      }
+    ],
+    "keyCredentials": [],
+    "ExtensionProperties": [],
+    "Owners": [
+      {
+        "id": "cc832163-2fae-4a6b-82f4-35c1cb7b5bf9",
+        "userPrincipalName": "julia.jensen@azpilot.onmicrosoft.com",
+        "displayName": "Julia Jensen"
+      }
+    ],
+    "TokenIssuancePolicies": [],
+    "TokenLifetimePolicies": [],
+    "AppManagementPolicies": []
+  },
+  {
+    "id": "ca6370cc-2091-473a-ae26-f19aba20ded1",
+    "deletedDateTime": null,
+    "appId": "8d081efb-4289-4553-816e-5fc6330b0c3d",
+    "applicationTemplateId": null,
+    "createdDateTime": "2023-09-27T00:00:00Z",
+    "description": null,
+    "displayName": "azpilot-devops-pipeline",
+    "groupMembershipClaims": null,
+    "identifierUris": [
+      "api://cd0ca1f5-cfa2-4e8b-a01b-9719b76f0235"
+    ],
+    "isFallbackPublicClient": false,
+    "signInAudience": "AzureADMyOrg",
+    "publisherDomain": "azpilot.onmicrosoft.com",
+    "requiredResourceAccess": [
+      {
+        "resourceAppId": "00000003-0000-0000-c000-000000000000",
+        "resourceAccess": [
+          {
+            "id": "257613ea-bfde-4305-9016-c8d423e88566",
+            "type": "Role"
+          }
+        ]
+      }
+    ],
+    "web": {
+      "homePageUrl": null,
+      "redirectUris": [],
+      "implicitGrantSettings": {
+        "enableAccessTokenIssuance": false,
+        "enableIdTokenIssuance": false
+      }
+    },
+    "passwordCredentials": [
+      {
+        "customKeyIdentifier": null,
+        "displayName": "Pipeline secret",
+        "endDateTime": "2028-08-04T00:00:00Z",
+        "hint": "b24",
+        "keyId": "3adcfd9a-b056-49f3-ac01-03a5cc86eb5c",
+        "secretText": null,
+        "startDateTime": "2026-08-05T00:00:00Z"
+      },
+      {
+        "customKeyIdentifier": null,
+        "displayName": "prod-secret-2025",
+        "endDateTime": "2026-10-09T00:00:00Z",
+        "hint": "4bb",
+        "keyId": "b3281e3f-75cb-4fce-a8bd-702a18ef9d8b",
+        "secretText": null,
+        "startDateTime": "2025-10-09T00:00:00Z"
+      }
+    ],
+    "keyCredentials": [],
+    "ExtensionProperties": [],
+    "Owners": [
+      {
+        "id": "c6a5c3ef-6cce-4e55-85a7-051224b01d3c",
+        "userPrincipalName": "camille.albrecht@azpilot.onmicrosoft.com",
+        "displayName": "Camille Albrecht"
+      },
+      {
+        "id": "cc832163-2fae-4a6b-82f4-35c1cb7b5bf9",
+        "userPrincipalName": "julia.jensen@azpilot.onmicrosoft.com",
+        "displayName": "Julia Jensen"
+      }
+    ],
+    "TokenIssuancePolicies": [],
+    "TokenLifetimePolicies": [],
+    "AppManagementPolicies": []
+  },
+  {
+    "id": "54606c56-b7f5-489f-a1d6-2325d7534a88",
+    "deletedDateTime": null,
+    "appId": "b789cc77-8933-4dc5-8fd1-13f55d80abf4",
+    "applicationTemplateId": null,
+    "createdDateTime": "2025-07-26T00:00:00Z",
+    "description": null,
+    "displayName": "azpilot-terraform-sp",
+    "groupMembershipClaims": null,
+    "identifierUris": [],
+    "isFallbackPublicClient": false,
+    "signInAudience": "AzureADMyOrg",
+    "publisherDomain": "azpilot.onmicrosoft.com",
+    "requiredResourceAccess": [
+      {
+        "resourceAppId": "00000003-0000-0000-c000-000000000000",
+        "resourceAccess": [
+          {
+            "id": "c145c4fd-0497-46be-83bb-b98ff82641a4",
+            "type": "Role"
+          },
+          {
+            "id": "857a8a25-25a1-4c19-a206-195c84ffd3cc",
+            "type": "Role"
+          }
+        ]
+      }
+    ],
+    "web": {
+      "homePageUrl": null,
+      "redirectUris": [
+        "https://azpilot-terraform-sp.azpilot-demo.example/signin-oidc"
+      ],
+      "implicitGrantSettings": {
+        "enableAccessTokenIssuance": false,
+        "enableIdTokenIssuance": false
+      }
+    },
+    "passwordCredentials": [
+      {
+        "customKeyIdentifier": null,
+        "displayName": "prod-secret-2025",
+        "endDateTime": "2027-06-16T00:00:00Z",
+        "hint": "b97",
+        "keyId": "515020ec-717b-4509-a9b4-0de64f1ef1e4",
+        "secretText": null,
+        "startDateTime": "2026-06-16T00:00:00Z"
+      }
+    ],
+    "keyCredentials": [
+      {
+        "customKeyIdentifier": "F9D7C353425D858927800D618C1017E767FCB0D1",
+        "displayName": "azpilot-terraform-sp-cert",
+        "endDateTime": "2027-07-10T00:00:00Z",
+        "key": null,
+        "keyId": "bc102bd2-98e1-4b5e-9366-2186e0eb561d",
+        "startDateTime": "2026-07-10T00:00:00Z",
+        "type": "AsymmetricX509Cert",
+        "usage": "Verify"
+      }
+    ],
+    "ExtensionProperties": [],
+    "Owners": [],
+    "TokenIssuancePolicies": [],
+    "TokenLifetimePolicies": [],
+    "AppManagementPolicies": []
+  },
+  {
+    "id": "c558e0e6-6a74-4c1c-ba5e-b60dc3ac319b",
+    "deletedDateTime": null,
+    "appId": "6d567431-2427-4915-bf1f-553a4eeb2b15",
+    "applicationTemplateId": null,
+    "createdDateTime": "2023-08-06T00:00:00Z",
+    "description": null,
+    "displayName": "azpilot-backup-agent",
+    "groupMembershipClaims": null,
+    "identifierUris": [],
+    "isFallbackPublicClient": false,
+    "signInAudience": "AzureADMyOrg",
+    "publisherDomain": "azpilot.onmicrosoft.com",
+    "requiredResourceAccess": [
+      {
+        "resourceAppId": "00000003-0000-0000-c000-000000000000",
+        "resourceAccess": [
+          {
+            "id": "7924383d-9721-462e-9e47-af65384a554c",
+            "type": "Role"
+          }
+        ]
+      }
+    ],
+    "web": {
+      "homePageUrl": null,
+      "redirectUris": [
+        "https://azpilot-backup-agent.azpilot-demo.example/signin-oidc"
+      ],
+      "implicitGrantSettings": {
+        "enableAccessTokenIssuance": false,
+        "enableIdTokenIssuance": false
+      }
+    },
+    "passwordCredentials": [
+      {
+        "customKeyIdentifier": null,
+        "displayName": "client-secret",
+        "endDateTime": "2026-07-29T00:00:00Z",
+        "hint": "0d9",
+        "keyId": "0e0d92f8-4751-4be2-ad58-57e63c8dc587",
+        "secretText": null,
+        "startDateTime": "2024-07-29T00:00:00Z"
+      }
+    ],
+    "keyCredentials": [],
+    "ExtensionProperties": [],
+    "Owners": [
+      {
+        "id": "69832856-f4e9-4073-8db0-f8aabd29a9a8",
+        "userPrincipalName": "mei.jensen@azpilot.onmicrosoft.com",
+        "displayName": "Mei Jensen"
+      },
+      {
+        "id": "b2b3677d-5f0d-456c-8e92-fd24d8ac5e3e",
+        "userPrincipalName": "gabriel.cieslak@azpilot.onmicrosoft.com",
+        "displayName": "Gabriel Cieslak"
+      }
+    ],
+    "TokenIssuancePolicies": [],
+    "TokenLifetimePolicies": [],
+    "AppManagementPolicies": []
+  },
+  {
+    "id": "be0d4f48-26a1-48f2-887b-81fb24010db3",
+    "deletedDateTime": null,
+    "appId": "e73a851a-a8f2-4e25-8f95-3ee46200bb4d",
+    "applicationTemplateId": null,
+    "createdDateTime": "2025-12-06T00:00:00Z",
+    "description": null,
+    "displayName": "azpilot-monitoring-exporter",
+    "groupMembershipClaims": null,
+    "identifierUris": [
+      "api://8374fbf2-608f-48b8-9681-e5967c226b66"
+    ],
+    "isFallbackPublicClient": false,
+    "signInAudience": "AzureADMyOrg",
+    "publisherDomain": "azpilot.onmicrosoft.com",
+    "requiredResourceAccess": [
+      {
+        "resourceAppId": "00000003-0000-0000-c000-000000000000",
+        "resourceAccess": [
+          {
+            "id": "c145c4fd-0497-46be-83bb-b98ff82641a4",
+            "type": "Role"
+          },
+          {
+            "id": "8660c4be-c84b-464f-a180-2da5c72e729f",
+            "type": "Role"
+          }
+        ]
+      }
+    ],
+    "web": {
+      "homePageUrl": null,
+      "redirectUris": [],
+      "implicitGrantSettings": {
+        "enableAccessTokenIssuance": false,
+        "enableIdTokenIssuance": false
+      }
+    },
+    "passwordCredentials": [
+      {
+        "customKeyIdentifier": null,
+        "displayName": "client-secret",
+        "endDateTime": "2026-07-02T00:00:00Z",
+        "hint": "b06",
+        "keyId": "309b18b1-0423-46b2-a2b7-ef0fb234b146",
+        "secretText": null,
+        "startDateTime": "2026-01-03T00:00:00Z"
+      }
+    ],
+    "keyCredentials": [],
+    "ExtensionProperties": [],
+    "Owners": [],
+    "TokenIssuancePolicies": [],
+    "TokenLifetimePolicies": [],
+    "AppManagementPolicies": []
+  },
+  {
+    "id": "11df314c-42dc-418a-92c7-924856cd53e8",
+    "deletedDateTime": null,
+    "appId": "8c77b916-2e15-40c7-afb8-826d83d346b1",
+    "applicationTemplateId": null,
+    "createdDateTime": "2025-01-02T00:00:00Z",
+    "description": null,
+    "displayName": "azpilot-intranet",
+    "groupMembershipClaims": null,
+    "identifierUris": [],
+    "isFallbackPublicClient": false,
+    "signInAudience": "AzureADMyOrg",
+    "publisherDomain": "azpilot.onmicrosoft.com",
+    "requiredResourceAccess": [],
+    "web": {
+      "homePageUrl": null,
+      "redirectUris": [
+        "https://azpilot-intranet.azpilot-demo.example/signin-oidc"
+      ],
+      "implicitGrantSettings": {
+        "enableAccessTokenIssuance": false,
+        "enableIdTokenIssuance": false
+      }
+    },
+    "passwordCredentials": [
+      {
+        "customKeyIdentifier": null,
+        "displayName": "automation",
+        "endDateTime": "2026-08-23T00:00:00Z",
+        "hint": "f91",
+        "keyId": "bab41326-fd87-49e0-8741-c72ebea1c8e2",
+        "secretText": null,
+        "startDateTime": "2025-08-23T00:00:00Z"
+      }
+    ],
+    "keyCredentials": [],
+    "ExtensionProperties": [],
+    "Owners": [
+      {
+        "id": "cc832163-2fae-4a6b-82f4-35c1cb7b5bf9",
+        "userPrincipalName": "julia.jensen@azpilot.onmicrosoft.com",
+        "displayName": "Julia Jensen"
+      },
+      {
+        "id": "149ae964-818b-4f35-a0a5-473a937a6821",
+        "userPrincipalName": "pavel.keller@azpilot.onmicrosoft.com",
+        "displayName": "Pavel Keller"
+      }
+    ],
+    "TokenIssuancePolicies": [],
+    "TokenLifetimePolicies": [],
+    "AppManagementPolicies": []
+  },
+  {
+    "id": "3acddc06-0ef6-4c1e-afed-654e755b7d1b",
+    "deletedDateTime": null,
+    "appId": "c0836f5c-7f71-4369-94c5-7a8f6cb65d65",
+    "applicationTemplateId": null,
+    "createdDateTime": "2025-10-12T00:00:00Z",
+    "description": null,
+    "displayName": "azpilot-powerbi-gateway",
+    "groupMembershipClaims": null,
+    "identifierUris": [
+      "api://e93dba68-ff34-4d37-bb6e-f48caedca9d7"
+    ],
+    "isFallbackPublicClient": false,
+    "signInAudience": "AzureADMyOrg",
+    "publisherDomain": "azpilot.onmicrosoft.com",
+    "requiredResourceAccess": [
+      {
+        "resourceAppId": "00000003-0000-0000-c000-000000000000",
+        "resourceAccess": [
+          {
+            "id": "257613ea-bfde-4305-9016-c8d423e88566",
+            "type": "Role"
+          }
+        ]
+      }
+    ],
+    "web": {
+      "homePageUrl": null,
+      "redirectUris": [],
+      "implicitGrantSettings": {
+        "enableAccessTokenIssuance": false,
+        "enableIdTokenIssuance": false
+      }
+    },
+    "passwordCredentials": [
+      {
+        "customKeyIdentifier": null,
+        "displayName": "client-secret",
+        "endDateTime": "2027-09-03T00:00:00Z",
+        "hint": "72e",
+        "keyId": "de5bdf96-59af-4c31-890c-09ed654aec56",
+        "secretText": null,
+        "startDateTime": "2027-03-07T00:00:00Z"
+      }
+    ],
+    "keyCredentials": [],
+    "ExtensionProperties": [],
+    "Owners": [],
+    "TokenIssuancePolicies": [],
+    "TokenLifetimePolicies": [],
+    "AppManagementPolicies": []
+  },
+  {
+    "id": "b238fde3-199d-4508-b893-66adf1deec04",
+    "deletedDateTime": null,
+    "appId": "09011e74-2be9-482e-9fae-8dc7521c6793",
+    "applicationTemplateId": null,
+    "createdDateTime": "2025-06-11T00:00:00Z",
+    "description": null,
+    "displayName": "azpilot-iot-poc",
+    "groupMembershipClaims": null,
+    "identifierUris": [
+      "api://f64d9ca1-2b1d-4297-97c8-39234e4a7d97"
+    ],
+    "isFallbackPublicClient": false,
+    "signInAudience": "AzureADMyOrg",
+    "publisherDomain": "azpilot.onmicrosoft.com",
+    "requiredResourceAccess": [],
+    "web": {
+      "homePageUrl": null,
+      "redirectUris": [],
+      "implicitGrantSettings": {
+        "enableAccessTokenIssuance": false,
+        "enableIdTokenIssuance": false
+      }
+    },
+    "passwordCredentials": [
+      {
+        "customKeyIdentifier": null,
+        "displayName": "Secret 1",
+        "endDateTime": "2026-12-25T00:00:00Z",
+        "hint": "ca7",
+        "keyId": "81b75571-21e4-40ef-aff6-83fbbef2105e",
+        "secretText": null,
+        "startDateTime": "2025-12-25T00:00:00Z"
+      }
+    ],
+    "keyCredentials": [],
+    "ExtensionProperties": [],
+    "Owners": [
+      {
+        "id": "149ae964-818b-4f35-a0a5-473a937a6821",
+        "userPrincipalName": "pavel.keller@azpilot.onmicrosoft.com",
+        "displayName": "Pavel Keller"
+      },
+      {
+        "id": "c6a5c3ef-6cce-4e55-85a7-051224b01d3c",
+        "userPrincipalName": "camille.albrecht@azpilot.onmicrosoft.com",
+        "displayName": "Camille Albrecht"
+      }
+    ],
+    "TokenIssuancePolicies": [],
+    "TokenLifetimePolicies": [],
+    "AppManagementPolicies": []
+  },
+  {
+    "id": "c5470690-db8f-4d49-95ca-dfd10a5fc714",
+    "deletedDateTime": null,
+    "appId": "e89ab174-6fdc-44cd-8320-d4976c0dd997",
+    "applicationTemplateId": null,
+    "createdDateTime": "2024-05-25T00:00:00Z",
+    "description": null,
+    "displayName": "azpilot-mobile-app",
+    "groupMembershipClaims": null,
+    "identifierUris": [
+      "api://15276458-443e-4027-a271-48d930db06f7"
+    ],
+    "isFallbackPublicClient": false,
+    "signInAudience": "AzureADMultipleOrgs",
+    "publisherDomain": "azpilot.onmicrosoft.com",
+    "requiredResourceAccess": [],
+    "web": {
+      "homePageUrl": null,
+      "redirectUris": [],
+      "implicitGrantSettings": {
+        "enableAccessTokenIssuance": false,
+        "enableIdTokenIssuance": false
+      }
+    },
+    "passwordCredentials": [],
+    "keyCredentials": [],
+    "ExtensionProperties": [],
+    "Owners": [
+      {
+        "id": "149ae964-818b-4f35-a0a5-473a937a6821",
+        "userPrincipalName": "pavel.keller@azpilot.onmicrosoft.com",
+        "displayName": "Pavel Keller"
+      }
+    ],
+    "TokenIssuancePolicies": [],
+    "TokenLifetimePolicies": [],
+    "AppManagementPolicies": []
+  },
+  {
+    "id": "e4b5bb65-523c-468b-a6fa-69a03c4daff4",
+    "deletedDateTime": null,
+    "appId": "3ab7c265-ccc2-481c-8c0f-9fbfc1ab5348",
+    "applicationTemplateId": null,
+    "createdDateTime": "2025-09-30T00:00:00Z",
+    "description": null,
+    "displayName": "azpilot-partner-portal",
+    "groupMembershipClaims": null,
+    "identifierUris": [
+      "api://bed92d68-4a7d-4786-b0b8-87547ac14bc4"
+    ],
+    "isFallbackPublicClient": false,
+    "signInAudience": "AzureADMultipleOrgs",
+    "publisherDomain": "azpilot.onmicrosoft.com",
+    "requiredResourceAccess": [],
+    "web": {
+      "homePageUrl": null,
+      "redirectUris": [],
+      "implicitGrantSettings": {
+        "enableAccessTokenIssuance": false,
+        "enableIdTokenIssuance": false
+      }
+    },
+    "passwordCredentials": [
+      {
+        "customKeyIdentifier": null,
+        "displayName": "Pipeline secret",
+        "endDateTime": "2027-08-06T00:00:00Z",
+        "hint": "60f",
+        "keyId": "ba64ad02-2526-436c-ad48-34f9632f9550",
+        "secretText": null,
+        "startDateTime": "2027-02-07T00:00:00Z"
+      }
+    ],
+    "keyCredentials": [],
+    "ExtensionProperties": [],
+    "Owners": [
+      {
+        "id": "69832856-f4e9-4073-8db0-f8aabd29a9a8",
+        "userPrincipalName": "mei.jensen@azpilot.onmicrosoft.com",
+        "displayName": "Mei Jensen"
+      },
+      {
+        "id": "cb1d4c71-1cd9-45b3-9e69-83e19391b259",
+        "userPrincipalName": "farah.svensson@azpilot.onmicrosoft.com",
+        "displayName": "Farah Svensson"
+      }
+    ],
+    "TokenIssuancePolicies": [],
+    "TokenLifetimePolicies": [],
+    "AppManagementPolicies": []
+  },
+  {
+    "id": "ab79db78-dc36-4723-bb83-3e42786a8aae",
+    "deletedDateTime": null,
+    "appId": "6282a447-2d1c-4f02-af0f-5753e7522d00",
+    "applicationTemplateId": null,
+    "createdDateTime": "2025-12-22T00:00:00Z",
+    "description": null,
+    "displayName": "azpilot-graph-automation",
+    "groupMembershipClaims": null,
+    "identifierUris": [],
+    "isFallbackPublicClient": false,
+    "signInAudience": "AzureADMyOrg",
+    "publisherDomain": "azpilot.onmicrosoft.com",
+    "requiredResourceAccess": [
+      {
+        "resourceAppId": "00000003-0000-0000-c000-000000000000",
+        "resourceAccess": [
+          {
+            "id": "0ae10993-c6ba-4864-b3a3-dd9401fba47f",
+            "type": "Role"
+          },
+          {
+            "id": "103a8bec-0050-4c84-b84c-249212488b06",
+            "type": "Role"
+          },
+          {
+            "id": "56c842ce-35d0-4fe2-8494-6272ef7e5fab",
+            "type": "Role"
+          },
+          {
+            "id": "857a8a25-25a1-4c19-a206-195c84ffd3cc",
+            "type": "Role"
+          },
+          {
+            "id": "c145c4fd-0497-46be-83bb-b98ff82641a4",
+            "type": "Role"
+          },
+          {
+            "id": "257613ea-bfde-4305-9016-c8d423e88566",
+            "type": "Role"
+          }
+        ]
+      }
+    ],
+    "web": {
+      "homePageUrl": null,
+      "redirectUris": [
+        "https://azpilot-graph-automation.azpilot-demo.example/signin-oidc"
+      ],
+      "implicitGrantSettings": {
+        "enableAccessTokenIssuance": false,
+        "enableIdTokenIssuance": false
+      }
+    },
+    "passwordCredentials": [
+      {
+        "customKeyIdentifier": null,
+        "displayName": "Pipeline secret",
+        "endDateTime": "2026-12-10T00:00:00Z",
+        "hint": "ecb",
+        "keyId": "0c57a56d-4a61-4127-a834-33d152499be2",
+        "secretText": null,
+        "startDateTime": "2024-12-10T00:00:00Z"
+      }
+    ],
+    "keyCredentials": [
+      {
+        "customKeyIdentifier": "DD005619918FD6B404285E58EE1ADD16E928D8D2",
+        "displayName": "azpilot-graph-automation-cert",
+        "endDateTime": "2028-09-05T00:00:00Z",
+        "key": null,
+        "keyId": "41b4911c-cda4-4a69-8170-412d52ad099c",
+        "startDateTime": "2027-09-06T00:00:00Z",
+        "type": "AsymmetricX509Cert",
+        "usage": "Verify"
+      }
+    ],
+    "ExtensionProperties": [],
+    "Owners": [],
+    "TokenIssuancePolicies": [],
+    "TokenLifetimePolicies": [],
+    "AppManagementPolicies": []
+  },
+  {
+    "id": "6fe3a9a2-fb3e-4bb4-8c0e-8dae18aed83c",
+    "deletedDateTime": null,
+    "appId": "4efa7b36-fa5e-4e3a-adcb-8cb06cd831ac",
+    "applicationTemplateId": null,
+    "createdDateTime": "2024-07-11T00:00:00Z",
+    "description": null,
+    "displayName": "azpilot-sftp-bridge",
+    "groupMembershipClaims": null,
+    "identifierUris": [
+      "api://0b954388-2d13-492f-94a0-750350576c66"
+    ],
+    "isFallbackPublicClient": false,
+    "signInAudience": "AzureADMyOrg",
+    "publisherDomain": "azpilot.onmicrosoft.com",
+    "requiredResourceAccess": [],
+    "web": {
+      "homePageUrl": null,
+      "redirectUris": [],
+      "implicitGrantSettings": {
+        "enableAccessTokenIssuance": false,
+        "enableIdTokenIssuance": false
+      }
+    },
+    "passwordCredentials": [
+      {
+        "customKeyIdentifier": null,
+        "displayName": "client-secret",
+        "endDateTime": "2027-09-14T00:00:00Z",
+        "hint": "250",
+        "keyId": "d499071d-afc1-483d-a299-5475048891c5",
+        "secretText": null,
+        "startDateTime": "2025-09-14T00:00:00Z"
+      }
+    ],
+    "keyCredentials": [],
+    "ExtensionProperties": [],
+    "Owners": [
+      {
+        "id": "b2b3677d-5f0d-456c-8e92-fd24d8ac5e3e",
+        "userPrincipalName": "gabriel.cieslak@azpilot.onmicrosoft.com",
+        "displayName": "Gabriel Cieslak"
+      },
+      {
+        "id": "cb1d4c71-1cd9-45b3-9e69-83e19391b259",
+        "userPrincipalName": "farah.svensson@azpilot.onmicrosoft.com",
+        "displayName": "Farah Svensson"
+      }
+    ],
+    "TokenIssuancePolicies": [],
+    "TokenLifetimePolicies": [],
+    "AppManagementPolicies": []
+  },
+  {
+    "id": "818195b0-222b-4989-b630-045572af7b4e",
+    "deletedDateTime": null,
+    "appId": "44a6f096-403f-4dad-866c-70804182edc0",
+    "applicationTemplateId": null,
+    "createdDateTime": "2025-10-15T00:00:00Z",
+    "description": null,
+    "displayName": "old-poc-app-2023",
+    "groupMembershipClaims": null,
+    "identifierUris": [
+      "api://75ca8ce0-7440-4aed-bb84-39d1bf5a0bfd"
+    ],
+    "isFallbackPublicClient": false,
+    "signInAudience": "AzureADMyOrg",
+    "publisherDomain": "azpilot.onmicrosoft.com",
+    "requiredResourceAccess": [],
+    "web": {
+      "homePageUrl": null,
+      "redirectUris": [],
+      "implicitGrantSettings": {
+        "enableAccessTokenIssuance": false,
+        "enableIdTokenIssuance": false
+      }
+    },
+    "passwordCredentials": [
+      {
+        "customKeyIdentifier": null,
+        "displayName": "automation",
+        "endDateTime": "2028-04-06T00:00:00Z",
+        "hint": "3fe",
+        "keyId": "d74b524c-dc5c-4a80-808e-4b2b2c9da6a0",
+        "secretText": null,
+        "startDateTime": "2027-04-07T00:00:00Z"
+      }
+    ],
+    "keyCredentials": [],
+    "ExtensionProperties": [],
+    "Owners": [],
+    "TokenIssuancePolicies": [],
+    "TokenLifetimePolicies": [],
+    "AppManagementPolicies": []
+  },
+  {
+    "id": "ff99770f-93be-4d4a-984b-cc1748ff33f5",
+    "deletedDateTime": null,
+    "appId": "c9ba52b0-b91d-41b2-bf31-d3a357a4a6e1",
+    "applicationTemplateId": null,
+    "createdDateTime": "2025-11-29T00:00:00Z",
+    "description": null,
+    "displayName": "test-app-registration",
+    "groupMembershipClaims": null,
+    "identifierUris": [
+      "api://54dccf74-17a6-4fd0-a833-d28de3af2896"
+    ],
+    "isFallbackPublicClient": false,
+    "signInAudience": "AzureADMyOrg",
+    "publisherDomain": "azpilot.onmicrosoft.com",
+    "requiredResourceAccess": [],
+    "web": {
+      "homePageUrl": null,
+      "redirectUris": [],
+      "implicitGrantSettings": {
+        "enableAccessTokenIssuance": false,
+        "enableIdTokenIssuance": false
+      }
+    },
+    "passwordCredentials": [
+      {
+        "customKeyIdentifier": null,
+        "displayName": "prod-secret-2025",
+        "endDateTime": "2027-09-08T00:00:00Z",
+        "hint": "df2",
+        "keyId": "cc7f7181-9a01-49a5-9b32-8831d748c83b",
+        "secretText": null,
+        "startDateTime": "2027-03-12T00:00:00Z"
+      }
+    ],
+    "keyCredentials": [],
+    "ExtensionProperties": [],
+    "Owners": [
+      {
+        "id": "cb1d4c71-1cd9-45b3-9e69-83e19391b259",
+        "userPrincipalName": "farah.svensson@azpilot.onmicrosoft.com",
+        "displayName": "Farah Svensson"
+      },
+      {
+        "id": "149ae964-818b-4f35-a0a5-473a937a6821",
+        "userPrincipalName": "pavel.keller@azpilot.onmicrosoft.com",
+        "displayName": "Pavel Keller"
+      }
+    ],
+    "TokenIssuancePolicies": [],
+    "TokenLifetimePolicies": [],
+    "AppManagementPolicies": []
+  },
+  {
+    "id": "66abdf9f-a6d6-4457-9c08-15e28d1d7ac8",
+    "deletedDateTime": null,
+    "appId": "0828be1a-3e10-4d04-a72f-738d258a23fa",
+    "applicationTemplateId": null,
+    "createdDateTime": "2024-07-10T00:00:00Z",
+    "description": null,
+    "displayName": "azpilot-hackathon-demo",
+    "groupMembershipClaims": null,
+    "identifierUris": [],
+    "isFallbackPublicClient": false,
+    "signInAudience": "AzureADMyOrg",
+    "publisherDomain": "azpilot.onmicrosoft.com",
+    "requiredResourceAccess": [],
+    "web": {
+      "homePageUrl": null,
+      "redirectUris": [
+        "https://azpilot-hackathon-demo.azpilot-demo.example/signin-oidc"
+      ],
+      "implicitGrantSettings": {
+        "enableAccessTokenIssuance": false,
+        "enableIdTokenIssuance": false
+      }
+    },
+    "passwordCredentials": [
+      {
+        "customKeyIdentifier": null,
+        "displayName": "prod-secret-2025",
+        "endDateTime": "2026-10-15T00:00:00Z",
+        "hint": "8bc",
+        "keyId": "9579b3fe-a558-4e5e-bf1c-d2910cfc64a6",
+        "secretText": null,
+        "startDateTime": "2024-10-15T00:00:00Z"
+      }
+    ],
+    "keyCredentials": [],
+    "ExtensionProperties": [],
+    "Owners": [],
+    "TokenIssuancePolicies": [],
+    "TokenLifetimePolicies": [],
+    "AppManagementPolicies": []
+  },
+  {
+    "id": "7d1541ed-5c43-4a9e-a22a-659f0984f8f3",
+    "deletedDateTime": null,
+    "appId": "45ef41db-596e-4d34-ab2d-c8a5c1700e94",
+    "applicationTemplateId": null,
+    "createdDateTime": "2025-10-11T00:00:00Z",
+    "description": null,
+    "displayName": "azpilot-legacy-reporting",
+    "groupMembershipClaims": null,
+    "identifierUris": [],
+    "isFallbackPublicClient": false,
+    "signInAudience": "AzureADMyOrg",
+    "publisherDomain": "azpilot.onmicrosoft.com",
+    "requiredResourceAccess": [
+      {
+        "resourceAppId": "00000003-0000-0000-c000-000000000000",
+        "resourceAccess": [
+          {
+            "id": "c145c4fd-0497-46be-83bb-b98ff82641a4",
+            "type": "Role"
+          }
+        ]
+      }
+    ],
+    "web": {
+      "homePageUrl": null,
+      "redirectUris": [
+        "https://azpilot-legacy-reporting.azpilot-demo.example/signin-oidc"
+      ],
+      "implicitGrantSettings": {
+        "enableAccessTokenIssuance": false,
+        "enableIdTokenIssuance": false
+      }
+    },
+    "passwordCredentials": [
+      {
+        "customKeyIdentifier": null,
+        "displayName": "Secret 1",
+        "endDateTime": "2028-06-12T00:00:00Z",
+        "hint": "914",
+        "keyId": "700fdc8e-8d08-4c73-8639-04a1bfcf5ad0",
+        "secretText": null,
+        "startDateTime": "2026-06-13T00:00:00Z"
+      }
+    ],
+    "keyCredentials": [],
+    "ExtensionProperties": [],
+    "Owners": [
+      {
+        "id": "69832856-f4e9-4073-8db0-f8aabd29a9a8",
+        "userPrincipalName": "mei.jensen@azpilot.onmicrosoft.com",
+        "displayName": "Mei Jensen"
+      }
+    ],
+    "TokenIssuancePolicies": [],
+    "TokenLifetimePolicies": [],
+    "AppManagementPolicies": []
+  }
+]

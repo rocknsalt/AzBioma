@@ -1,0 +1,32 @@
+[
+  {
+    "UserDisplayName": "Elena Yilmaz",
+    "UserPrincipalName": "elena.yilmaz@azpilot.onmicrosoft.com",
+    "RiskLevel": "medium",
+    "RiskState": "atRisk",
+    "IPAddress": "41.102.247.122",
+    "Location": "Bucharest, Romania",
+    "CreatedDateTime": "2026-10-30T00:00:00Z",
+    "Status": "Needs review"
+  },
+  {
+    "UserDisplayName": "Carlos Pereira",
+    "UserPrincipalName": "carlos.pereira@azpilot.onmicrosoft.com",
+    "RiskLevel": "high",
+    "RiskState": "atRisk",
+    "IPAddress": "102.162.46.239",
+    "Location": "Sao Paulo, Brazil",
+    "CreatedDateTime": "2026-11-02T00:00:00Z",
+    "Status": "Needs review"
+  },
+  {
+    "UserDisplayName": "Mila Albrecht",
+    "UserPrincipalName": "mila.albrecht@azpilot.onmicrosoft.com",
+    "RiskLevel": "high",
+    "RiskState": "atRisk",
+    "IPAddress": "102.24.172.147",
+    "Location": "Moscow, Russia",
+    "CreatedDateTime": "2026-10-30T00:00:00Z",
+    "Status": "Needs review"
+  }
+]

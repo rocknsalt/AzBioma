@@ -1,0 +1,35 @@
+[
+  {
+    "DisplayName": "Facilities",
+    "PrimarySmtpAddress": "facilities@azpilot.onmicrosoft.com",
+    "WhenCreated": "2025-06-16T00:00:00Z",
+    "FullAccessPermissions": "",
+    "SendAsPermissions": "",
+    "SendOnBehalfPermissions": "",
+    "ForwardingAddress": null,
+    "InboxRuleCount": 1,
+    "Status": "No access of any kind - fully abandoned"
+  },
+  {
+    "DisplayName": "Old Webshop Orders",
+    "PrimarySmtpAddress": "old.webshop.orders@azpilot.onmicrosoft.com",
+    "WhenCreated": "2026-04-07T00:00:00Z",
+    "FullAccessPermissions": "",
+    "SendAsPermissions": "",
+    "SendOnBehalfPermissions": "",
+    "ForwardingAddress": "archive@azpilot.onmicrosoft.com",
+    "InboxRuleCount": 4,
+    "Status": "No direct delegates but access exists elsewhere"
+  },
+  {
+    "DisplayName": "Press",
+    "PrimarySmtpAddress": "press@azpilot.onmicrosoft.com",
+    "WhenCreated": "2023-09-14T00:00:00Z",
+    "FullAccessPermissions": "",
+    "SendAsPermissions": "",
+    "SendOnBehalfPermissions": "",
+    "ForwardingAddress": null,
+    "InboxRuleCount": 3,
+    "Status": "No access of any kind - fully abandoned"
+  }
+]

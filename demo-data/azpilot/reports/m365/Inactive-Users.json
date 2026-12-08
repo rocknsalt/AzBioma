@@ -1,0 +1,192 @@
+[
+  {
+    "DisplayName": "Amara Vogel",
+    "UserPrincipalName": "amara.vogel@azpilot.onmicrosoft.com",
+    "Department": "Human Resources",
+    "LastInteractive": "2025-09-23T00:00:00Z",
+    "LastNonInteractive": "2025-10-01T00:00:00Z",
+    "LastAnyActivity": "2025-10-01T00:00:00Z",
+    "DaysSinceActivity": 397,
+    "Status": "Inactive (>=90 days or never)"
+  },
+  {
+    "DisplayName": "Nils Andersson",
+    "UserPrincipalName": "nils.andersson@azpilot.onmicrosoft.com",
+    "Department": "Engineering",
+    "LastInteractive": null,
+    "LastNonInteractive": null,
+    "LastAnyActivity": null,
+    "DaysSinceActivity": "Never",
+    "Status": "Inactive (>=90 days or never)"
+  },
+  {
+    "DisplayName": "Hana Sokolov",
+    "UserPrincipalName": "hana.sokolov@azpilot.onmicrosoft.com",
+    "Department": "Operations",
+    "LastInteractive": "2026-06-26T00:00:00Z",
+    "LastNonInteractive": "2026-07-05T00:00:00Z",
+    "LastAnyActivity": "2026-07-05T00:00:00Z",
+    "DaysSinceActivity": 120,
+    "Status": "Inactive (>=90 days or never)"
+  },
+  {
+    "DisplayName": "Nils Walker",
+    "UserPrincipalName": "nils.walker@azpilot.onmicrosoft.com",
+    "Department": "Sales",
+    "LastInteractive": "2025-10-07T00:00:00Z",
+    "LastNonInteractive": "2025-10-21T00:00:00Z",
+    "LastAnyActivity": "2025-10-21T00:00:00Z",
+    "DaysSinceActivity": 377,
+    "Status": "Inactive (>=90 days or never)"
+  },
+  {
+    "DisplayName": "Bruno Hoffmann",
+    "UserPrincipalName": "bruno.hoffmann@azpilot.onmicrosoft.com",
+    "Department": "Finance",
+    "LastInteractive": "2026-04-07T00:00:00Z",
+    "LastNonInteractive": "2026-04-16T00:00:00Z",
+    "LastAnyActivity": "2026-04-16T00:00:00Z",
+    "DaysSinceActivity": 200,
+    "Status": "Inactive (>=90 days or never)"
+  },
+  {
+    "DisplayName": "Viktor Albrecht",
+    "UserPrincipalName": "viktor.albrecht@azpilot.onmicrosoft.com",
+    "Department": "Sales",
+    "LastInteractive": "2025-11-05T00:00:00Z",
+    "LastNonInteractive": "2025-11-24T00:00:00Z",
+    "LastAnyActivity": "2025-11-24T00:00:00Z",
+    "DaysSinceActivity": 343,
+    "Status": "Inactive (>=90 days or never)"
+  },
+  {
+    "DisplayName": "Bruno Santos",
+    "UserPrincipalName": "bruno.santos@azpilot.onmicrosoft.com",
+    "Department": "Engineering",
+    "LastInteractive": "2026-03-16T00:00:00Z",
+    "LastNonInteractive": "2026-04-03T00:00:00Z",
+    "LastAnyActivity": "2026-04-03T00:00:00Z",
+    "DaysSinceActivity": 213,
+    "Status": "Inactive (>=90 days or never)"
+  },
+  {
+    "DisplayName": "Alicja Grabowski",
+    "UserPrincipalName": "alicja.grabowski@azpilot.onmicrosoft.com",
+    "Department": "Engineering",
+    "LastInteractive": "2026-06-10T00:00:00Z",
+    "LastNonInteractive": "2026-06-16T00:00:00Z",
+    "LastAnyActivity": "2026-06-16T00:00:00Z",
+    "DaysSinceActivity": 139,
+    "Status": "Inactive (>=90 days or never)"
+  },
+  {
+    "DisplayName": "Rania Lopez",
+    "UserPrincipalName": "rania.lopez@azpilot.onmicrosoft.com",
+    "Department": "Engineering",
+    "LastInteractive": "2026-05-14T00:00:00Z",
+    "LastNonInteractive": "2026-05-27T00:00:00Z",
+    "LastAnyActivity": "2026-05-27T00:00:00Z",
+    "DaysSinceActivity": 159,
+    "Status": "Inactive (>=90 days or never)"
+  },
+  {
+    "DisplayName": "Chiara Kowalczyk",
+    "UserPrincipalName": "chiara.kowalczyk@azpilot.onmicrosoft.com",
+    "Department": "Retail Stores",
+    "LastInteractive": "2026-05-17T00:00:00Z",
+    "LastNonInteractive": "2026-05-29T00:00:00Z",
+    "LastAnyActivity": "2026-05-29T00:00:00Z",
+    "DaysSinceActivity": 157,
+    "Status": "Inactive (>=90 days or never)"
+  },
+  {
+    "DisplayName": "Hana Olsen",
+    "UserPrincipalName": "hana.olsen@azpilot.onmicrosoft.com",
+    "Department": "Human Resources",
+    "LastInteractive": "2026-07-11T00:00:00Z",
+    "LastNonInteractive": "2026-07-31T00:00:00Z",
+    "LastAnyActivity": "2026-07-31T00:00:00Z",
+    "DaysSinceActivity": 94,
+    "Status": "Inactive (>=90 days or never)"
+  },
+  {
+    "DisplayName": "Dmitri Bergstrom",
+    "UserPrincipalName": "dmitri.bergstrom@azpilot.onmicrosoft.com",
+    "Department": "Sales",
+    "LastInteractive": "2026-01-20T00:00:00Z",
+    "LastNonInteractive": "2026-02-02T00:00:00Z",
+    "LastAnyActivity": "2026-02-02T00:00:00Z",
+    "DaysSinceActivity": 273,
+    "Status": "Inactive (>=90 days or never)"
+  },
+  {
+    "DisplayName": "Camille Nowicki",
+    "UserPrincipalName": "camille.nowicki@azpilot.onmicrosoft.com",
+    "Department": "Marketing",
+    "LastInteractive": null,
+    "LastNonInteractive": null,
+    "LastAnyActivity": null,
+    "DaysSinceActivity": "Never",
+    "Status": "Inactive (>=90 days or never)"
+  },
+  {
+    "DisplayName": "Aiden Quinn",
+    "UserPrincipalName": "aiden.quinn@azpilot.onmicrosoft.com",
+    "Department": "Finance",
+    "LastInteractive": "2025-11-19T00:00:00Z",
+    "LastNonInteractive": "2025-12-08T00:00:00Z",
+    "LastAnyActivity": "2025-12-08T00:00:00Z",
+    "DaysSinceActivity": 329,
+    "Status": "Inactive (>=90 days or never)"
+  },
+  {
+    "DisplayName": "Sofia Novak",
+    "UserPrincipalName": "sofia.novak@azpilot.onmicrosoft.com",
+    "Department": "Sales",
+    "LastInteractive": "2026-05-18T00:00:00Z",
+    "LastNonInteractive": "2026-06-03T00:00:00Z",
+    "LastAnyActivity": "2026-06-03T00:00:00Z",
+    "DaysSinceActivity": 152,
+    "Status": "Inactive (>=90 days or never)"
+  },
+  {
+    "DisplayName": "Dario Cieslak",
+    "UserPrincipalName": "dario.cieslak@azpilot.onmicrosoft.com",
+    "Department": "Finance",
+    "LastInteractive": null,
+    "LastNonInteractive": null,
+    "LastAnyActivity": null,
+    "DaysSinceActivity": "Never",
+    "Status": "Inactive (>=90 days or never)"
+  },
+  {
+    "DisplayName": "Sebastian Okafor",
+    "UserPrincipalName": "sebastian.okafor@azpilot.onmicrosoft.com",
+    "Department": "Engineering",
+    "LastInteractive": "2026-07-21T00:00:00Z",
+    "LastNonInteractive": "2026-08-10T00:00:00Z",
+    "LastAnyActivity": "2026-08-10T00:00:00Z",
+    "DaysSinceActivity": 84,
+    "Status": "Inactive (>=90 days or never)"
+  },
+  {
+    "DisplayName": "Hana Okafor",
+    "UserPrincipalName": "hana.okafor@azpilot.onmicrosoft.com",
+    "Department": "Marketing",
+    "LastInteractive": "2026-03-21T00:00:00Z",
+    "LastNonInteractive": "2026-03-29T00:00:00Z",
+    "LastAnyActivity": "2026-03-29T00:00:00Z",
+    "DaysSinceActivity": 218,
+    "Status": "Inactive (>=90 days or never)"
+  },
+  {
+    "DisplayName": "Selin Sokolov",
+    "UserPrincipalName": "selin.sokolov@azpilot.onmicrosoft.com",
+    "Department": "Engineering",
+    "LastInteractive": "2026-01-31T00:00:00Z",
+    "LastNonInteractive": "2026-02-11T00:00:00Z",
+    "LastAnyActivity": "2026-02-11T00:00:00Z",
+    "DaysSinceActivity": 264,
+    "Status": "Inactive (>=90 days or never)"
+  }
+]

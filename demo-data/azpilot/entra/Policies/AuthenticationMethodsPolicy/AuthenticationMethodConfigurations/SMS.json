@@ -1,0 +1,13 @@
+{
+  "@odata.type": "#microsoft.graph.smsAuthenticationMethodConfiguration",
+  "id": "Sms",
+  "state": "disabled",
+  "includeTargets": [
+    {
+      "targetType": "group",
+      "id": "all_users",
+      "isRegistrationRequired": false
+    }
+  ],
+  "excludeTargets": []
+}

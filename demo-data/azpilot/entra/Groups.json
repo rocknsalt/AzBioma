@@ -1,0 +1,2153 @@
+[
+  {
+    "id": "efc5dae1-03cd-4cff-9311-9322f3932293",
+    "deletedDateTime": null,
+    "classification": null,
+    "createdDateTime": "2024-02-02T00:00:00Z",
+    "description": null,
+    "displayName": "sg-azure-platform-owners",
+    "expirationDateTime": null,
+    "groupTypes": [],
+    "isAssignableToRole": true,
+    "mail": null,
+    "mailEnabled": false,
+    "mailNickname": "sgazureplatformowners",
+    "membershipRule": null,
+    "membershipRuleProcessingState": null,
+    "securityEnabled": true,
+    "visibility": null,
+    "Owners": [
+      {
+        "id": "cc832163-2fae-4a6b-82f4-35c1cb7b5bf9",
+        "userPrincipalName": "julia.jensen@azpilot.onmicrosoft.com",
+        "displayName": "Julia Jensen"
+      },
+      {
+        "id": "c6a5c3ef-6cce-4e55-85a7-051224b01d3c",
+        "userPrincipalName": "camille.albrecht@azpilot.onmicrosoft.com",
+        "displayName": "Camille Albrecht"
+      }
+    ],
+    "Members": [
+      {
+        "id": "816b9d93-9cb8-4fee-8bfc-151552fdb4f5",
+        "userPrincipalName": "mila.albrecht@azpilot.onmicrosoft.com",
+        "displayName": "Mila Albrecht"
+      },
+      {
+        "id": "b19c5226-b8f9-4908-b511-020b0047fa83",
+        "userPrincipalName": "arjun.novak@azpilot.onmicrosoft.com",
+        "displayName": "Arjun Novak"
+      },
+      {
+        "id": "8c2519fc-7277-4ca3-bc1e-e87de1fe43a3",
+        "userPrincipalName": "elif.rosen@azpilot.onmicrosoft.com",
+        "displayName": "Elif Rosen"
+      },
+      {
+        "id": "c6a5c3ef-6cce-4e55-85a7-051224b01d3c",
+        "userPrincipalName": "camille.albrecht@azpilot.onmicrosoft.com",
+        "displayName": "Camille Albrecht"
+      },
+      {
+        "id": "5fb9c79a-a994-4e08-94de-bf7163c7d141",
+        "userPrincipalName": "elena.yilmaz@azpilot.onmicrosoft.com",
+        "displayName": "Elena Yilmaz"
+      },
+      {
+        "id": "d467dfdc-3ad0-4ec6-adc7-73efb410e19d",
+        "userPrincipalName": "greta.vogel@azpilot.onmicrosoft.com",
+        "displayName": "Greta Vogel"
+      },
+      {
+        "id": "f0fa2087-8c2f-4e02-83a1-1e4b6ce49ce5",
+        "userPrincipalName": "karolina.bianchi@azpilot.onmicrosoft.com",
+        "displayName": "Karolina Bianchi"
+      },
+      {
+        "id": "bb4e8f66-aeaf-498b-8e02-3b5507948baa",
+        "userPrincipalName": "gabriel.okafor@azpilot.onmicrosoft.com",
+        "displayName": "Gabriel Okafor"
+      },
+      {
+        "id": "cb1d4c71-1cd9-45b3-9e69-83e19391b259",
+        "userPrincipalName": "farah.svensson@azpilot.onmicrosoft.com",
+        "displayName": "Farah Svensson"
+      },
+      {
+        "id": "c3896838-4538-442c-9463-a0dbcc1435f1",
+        "userPrincipalName": "alicja.grabowski@azpilot.onmicrosoft.com",
+        "displayName": "Alicja Grabowski"
+      },
+      {
+        "id": "a4b59f4a-092f-48fc-8899-24542ba7a8fa",
+        "userPrincipalName": "dario.cieslak@azpilot.onmicrosoft.com",
+        "displayName": "Dario Cieslak"
+      },
+      {
+        "id": "3900d04a-9df3-49c2-bb36-1d7fa6f7d9e6",
+        "userPrincipalName": "amara.santos@azpilot.onmicrosoft.com",
+        "displayName": "Amara Santos"
+      },
+      {
+        "id": "50d44756-7013-4eff-b4a7-c0fe3b72d80e",
+        "userPrincipalName": "paula.jensen@azpilot.onmicrosoft.com",
+        "displayName": "Paula Jensen"
+      }
+    ]
+  },
+  {
+    "id": "4f9dcfcd-bf40-4c43-b788-588d3e9b81fd",
+    "deletedDateTime": null,
+    "classification": null,
+    "createdDateTime": "2024-03-19T00:00:00Z",
+    "description": null,
+    "displayName": "sg-azure-prod-contributors",
+    "expirationDateTime": null,
+    "groupTypes": [],
+    "isAssignableToRole": false,
+    "mail": null,
+    "mailEnabled": false,
+    "mailNickname": "sgazureprodcontributors",
+    "membershipRule": null,
+    "membershipRuleProcessingState": null,
+    "securityEnabled": true,
+    "visibility": null,
+    "Owners": [
+      {
+        "id": "cc832163-2fae-4a6b-82f4-35c1cb7b5bf9",
+        "userPrincipalName": "julia.jensen@azpilot.onmicrosoft.com",
+        "displayName": "Julia Jensen"
+      },
+      {
+        "id": "c6a5c3ef-6cce-4e55-85a7-051224b01d3c",
+        "userPrincipalName": "camille.albrecht@azpilot.onmicrosoft.com",
+        "displayName": "Camille Albrecht"
+      }
+    ],
+    "Members": [
+      {
+        "id": "b5eb4e4d-0e62-465f-9d2b-a1b8dbbc5bf0",
+        "userPrincipalName": "felix.sokolov@azpilot.onmicrosoft.com",
+        "displayName": "Felix Sokolov"
+      },
+      {
+        "id": "b7b8c2da-ce50-4629-abeb-7ce6a8f91446",
+        "userPrincipalName": "anya.fontaine@azpilot.onmicrosoft.com",
+        "displayName": "Anya Fontaine"
+      },
+      {
+        "id": "ef013fb4-9379-4a20-9409-c8b089edfc23",
+        "userPrincipalName": "callum.eriksen@azpilot.onmicrosoft.com",
+        "displayName": "Callum Eriksen"
+      },
+      {
+        "id": "da99e0f4-52fa-488c-b4fd-b1ea0efd2c25",
+        "userPrincipalName": "rhys.castillo@azpilot.onmicrosoft.com",
+        "displayName": "Rhys Castillo"
+      },
+      {
+        "id": "04836ab2-7a94-4188-8fce-d0532eab3710",
+        "userPrincipalName": "viktor.tanaka@azpilot.onmicrosoft.com",
+        "displayName": "Viktor Tanaka"
+      },
+      {
+        "id": "408ebd1b-d6b3-4318-9be0-5e76bd96cfc2",
+        "userPrincipalName": "bruno.hoffmann@azpilot.onmicrosoft.com",
+        "displayName": "Bruno Hoffmann"
+      },
+      {
+        "id": "50d44756-7013-4eff-b4a7-c0fe3b72d80e",
+        "userPrincipalName": "paula.jensen@azpilot.onmicrosoft.com",
+        "displayName": "Paula Jensen"
+      },
+      {
+        "id": "5fb9c79a-a994-4e08-94de-bf7163c7d141",
+        "userPrincipalName": "elena.yilmaz@azpilot.onmicrosoft.com",
+        "displayName": "Elena Yilmaz"
+      },
+      {
+        "id": "69832856-f4e9-4073-8db0-f8aabd29a9a8",
+        "userPrincipalName": "mei.jensen@azpilot.onmicrosoft.com",
+        "displayName": "Mei Jensen"
+      },
+      {
+        "id": "00574a63-7922-4422-aa95-c59f442da86e",
+        "userPrincipalName": "felix.jensen@azpilot.onmicrosoft.com",
+        "displayName": "Felix Jensen"
+      }
+    ]
+  },
+  {
+    "id": "10e6f1e0-ec10-4983-b11d-659e955297ad",
+    "deletedDateTime": null,
+    "classification": null,
+    "createdDateTime": "2023-08-25T00:00:00Z",
+    "description": null,
+    "displayName": "sg-azure-nonprod-contributors",
+    "expirationDateTime": null,
+    "groupTypes": [],
+    "isAssignableToRole": false,
+    "mail": null,
+    "mailEnabled": false,
+    "mailNickname": "sgazurenonprodcontributors",
+    "membershipRule": null,
+    "membershipRuleProcessingState": null,
+    "securityEnabled": true,
+    "visibility": null,
+    "Owners": [
+      {
+        "id": "cc832163-2fae-4a6b-82f4-35c1cb7b5bf9",
+        "userPrincipalName": "julia.jensen@azpilot.onmicrosoft.com",
+        "displayName": "Julia Jensen"
+      },
+      {
+        "id": "c6a5c3ef-6cce-4e55-85a7-051224b01d3c",
+        "userPrincipalName": "camille.albrecht@azpilot.onmicrosoft.com",
+        "displayName": "Camille Albrecht"
+      }
+    ],
+    "Members": [
+      {
+        "id": "408ebd1b-d6b3-4318-9be0-5e76bd96cfc2",
+        "userPrincipalName": "bruno.hoffmann@azpilot.onmicrosoft.com",
+        "displayName": "Bruno Hoffmann"
+      },
+      {
+        "id": "86dec57b-b88b-4ac9-affe-4cfa9c835905",
+        "userPrincipalName": "thea.sokolov@azpilot.onmicrosoft.com",
+        "displayName": "Thea Sokolov"
+      },
+      {
+        "id": "e9acc222-d8e8-4881-a848-9177c9d84893",
+        "userPrincipalName": "viktor.brandt@azpilot.onmicrosoft.com",
+        "displayName": "Viktor Brandt"
+      },
+      {
+        "id": "59f60f53-8620-4b92-bbcf-f1269544500e",
+        "userPrincipalName": "wanda.kowalczyk@azpilot.onmicrosoft.com",
+        "displayName": "Wanda Kowalczyk"
+      },
+      {
+        "id": "cda18e9f-ee6b-4154-a775-3b03c52ca103",
+        "userPrincipalName": "petra.gallagher@azpilot.onmicrosoft.com",
+        "displayName": "Petra Gallagher"
+      },
+      {
+        "id": "295d8024-36a6-4425-917e-1b92cabdd602",
+        "userPrincipalName": "isla.vogel@azpilot.onmicrosoft.com",
+        "displayName": "Isla Vogel"
+      },
+      {
+        "id": "ea166a9b-b08d-4016-884e-4db150430161",
+        "userPrincipalName": "dmitri.bergstrom@azpilot.onmicrosoft.com",
+        "displayName": "Dmitri Bergstrom"
+      },
+      {
+        "id": "7e6ad23d-868b-4bc3-a8f6-7029dc0b2990",
+        "userPrincipalName": "pavel.dubois@azpilot.onmicrosoft.com",
+        "displayName": "Pavel Dubois"
+      },
+      {
+        "id": "a4b59f4a-092f-48fc-8899-24542ba7a8fa",
+        "userPrincipalName": "dario.cieslak@azpilot.onmicrosoft.com",
+        "displayName": "Dario Cieslak"
+      },
+      {
+        "id": "1c3a808c-6d8d-42b1-a183-43cd3a6e3dd0",
+        "userPrincipalName": "julia.hoffmann@azpilot.onmicrosoft.com",
+        "displayName": "Julia Hoffmann"
+      },
+      {
+        "id": "b8826d3e-ac0b-44ce-b784-de29f7342623",
+        "userPrincipalName": "selin.sokolov@azpilot.onmicrosoft.com",
+        "displayName": "Selin Sokolov"
+      },
+      {
+        "id": "6d64d92a-ee70-4e77-a4f8-b9b577eb7ada",
+        "userPrincipalName": "amara.sokolov@azpilot.onmicrosoft.com",
+        "displayName": "Amara Sokolov"
+      }
+    ]
+  },
+  {
+    "id": "6a24689a-97de-40b2-812d-e40eb27c87d4",
+    "deletedDateTime": null,
+    "classification": null,
+    "createdDateTime": "2023-11-17T00:00:00Z",
+    "description": null,
+    "displayName": "sg-webshop-deployers",
+    "expirationDateTime": null,
+    "groupTypes": [],
+    "isAssignableToRole": false,
+    "mail": null,
+    "mailEnabled": false,
+    "mailNickname": "sgwebshopdeployers",
+    "membershipRule": null,
+    "membershipRuleProcessingState": null,
+    "securityEnabled": true,
+    "visibility": null,
+    "Owners": [
+      {
+        "id": "cc832163-2fae-4a6b-82f4-35c1cb7b5bf9",
+        "userPrincipalName": "julia.jensen@azpilot.onmicrosoft.com",
+        "displayName": "Julia Jensen"
+      },
+      {
+        "id": "c6a5c3ef-6cce-4e55-85a7-051224b01d3c",
+        "userPrincipalName": "camille.albrecht@azpilot.onmicrosoft.com",
+        "displayName": "Camille Albrecht"
+      }
+    ],
+    "Members": [
+      {
+        "id": "283bb7a8-cb9b-4369-b0a9-589727c62b8c",
+        "userPrincipalName": "mateusz.demir@azpilot.onmicrosoft.com",
+        "displayName": "Mateusz Demir"
+      },
+      {
+        "id": "379df721-cbc2-41c5-b95d-280d648d4780",
+        "userPrincipalName": "lucia.thorsen@azpilot.onmicrosoft.com",
+        "displayName": "Lucia Thorsen"
+      },
+      {
+        "id": "7873bbfc-107b-4925-886f-4b97b4e814ab",
+        "userPrincipalName": "marco.albrecht@azpilot.onmicrosoft.com",
+        "displayName": "Marco Albrecht"
+      },
+      {
+        "id": "cc832163-2fae-4a6b-82f4-35c1cb7b5bf9",
+        "userPrincipalName": "julia.jensen@azpilot.onmicrosoft.com",
+        "displayName": "Julia Jensen"
+      }
+    ]
+  },
+  {
+    "id": "6bb6c09c-3baa-473e-93f0-5bd688cc1d03",
+    "deletedDateTime": null,
+    "classification": null,
+    "createdDateTime": "2026-03-09T00:00:00Z",
+    "description": null,
+    "displayName": "sg-breakglass-excluded",
+    "expirationDateTime": null,
+    "groupTypes": [],
+    "isAssignableToRole": false,
+    "mail": null,
+    "mailEnabled": false,
+    "mailNickname": "sgbreakglassexcluded",
+    "membershipRule": null,
+    "membershipRuleProcessingState": null,
+    "securityEnabled": true,
+    "visibility": null,
+    "Owners": [
+      {
+        "id": "cc832163-2fae-4a6b-82f4-35c1cb7b5bf9",
+        "userPrincipalName": "julia.jensen@azpilot.onmicrosoft.com",
+        "displayName": "Julia Jensen"
+      },
+      {
+        "id": "c6a5c3ef-6cce-4e55-85a7-051224b01d3c",
+        "userPrincipalName": "camille.albrecht@azpilot.onmicrosoft.com",
+        "displayName": "Camille Albrecht"
+      }
+    ],
+    "Members": [
+      {
+        "id": "eacb478c-cc9b-45e2-815b-61e817ad5409",
+        "userPrincipalName": "arjun.nakamura@azpilot.onmicrosoft.com",
+        "displayName": "Arjun Nakamura"
+      },
+      {
+        "id": "2c448e5d-e85f-472f-bbd6-fa2ad1e1f9eb",
+        "userPrincipalName": "yara.albrecht@azpilot.onmicrosoft.com",
+        "displayName": "Yara Albrecht"
+      }
+    ]
+  },
+  {
+    "id": "f2203058-e2aa-4750-ba9c-b6432b2919d8",
+    "deletedDateTime": null,
+    "classification": null,
+    "createdDateTime": "2024-08-01T00:00:00Z",
+    "description": null,
+    "displayName": "sg-mfa-exempt-service-accounts",
+    "expirationDateTime": null,
+    "groupTypes": [],
+    "isAssignableToRole": false,
+    "mail": null,
+    "mailEnabled": false,
+    "mailNickname": "sgmfaexemptserviceaccounts",
+    "membershipRule": null,
+    "membershipRuleProcessingState": null,
+    "securityEnabled": true,
+    "visibility": null,
+    "Owners": [
+      {
+        "id": "cc832163-2fae-4a6b-82f4-35c1cb7b5bf9",
+        "userPrincipalName": "julia.jensen@azpilot.onmicrosoft.com",
+        "displayName": "Julia Jensen"
+      },
+      {
+        "id": "c6a5c3ef-6cce-4e55-85a7-051224b01d3c",
+        "userPrincipalName": "camille.albrecht@azpilot.onmicrosoft.com",
+        "displayName": "Camille Albrecht"
+      }
+    ],
+    "Members": [
+      {
+        "id": "da99e0f4-52fa-488c-b4fd-b1ea0efd2c25",
+        "userPrincipalName": "rhys.castillo@azpilot.onmicrosoft.com",
+        "displayName": "Rhys Castillo"
+      },
+      {
+        "id": "6aac4637-15dc-47c6-a193-363960f8296d",
+        "userPrincipalName": "bruno.santos@azpilot.onmicrosoft.com",
+        "displayName": "Bruno Santos"
+      },
+      {
+        "id": "3b28eb46-46fd-4426-aaaa-fd6586532658",
+        "userPrincipalName": "nils.andersson@azpilot.onmicrosoft.com",
+        "displayName": "Nils Andersson"
+      },
+      {
+        "id": "816b9d93-9cb8-4fee-8bfc-151552fdb4f5",
+        "userPrincipalName": "mila.albrecht@azpilot.onmicrosoft.com",
+        "displayName": "Mila Albrecht"
+      },
+      {
+        "id": "a4b59f4a-092f-48fc-8899-24542ba7a8fa",
+        "userPrincipalName": "dario.cieslak@azpilot.onmicrosoft.com",
+        "displayName": "Dario Cieslak"
+      },
+      {
+        "id": "301f699c-b3e7-4ad5-b81e-a38ce4798709",
+        "userPrincipalName": "hana.sokolov@azpilot.onmicrosoft.com",
+        "displayName": "Hana Sokolov"
+      },
+      {
+        "id": "f1bd2759-b783-4aaa-a844-31d779fd275c",
+        "userPrincipalName": "lars.vogel@azpilot.onmicrosoft.com",
+        "displayName": "Lars Vogel"
+      },
+      {
+        "id": "04836ab2-7a94-4188-8fce-d0532eab3710",
+        "userPrincipalName": "viktor.tanaka@azpilot.onmicrosoft.com",
+        "displayName": "Viktor Tanaka"
+      },
+      {
+        "id": "86dec57b-b88b-4ac9-affe-4cfa9c835905",
+        "userPrincipalName": "thea.sokolov@azpilot.onmicrosoft.com",
+        "displayName": "Thea Sokolov"
+      },
+      {
+        "id": "5dfbe92c-dc18-4b59-8e11-532d092e9998",
+        "userPrincipalName": "dmitri.petrov@azpilot.onmicrosoft.com",
+        "displayName": "Dmitri Petrov"
+      }
+    ]
+  },
+  {
+    "id": "a3b18baa-9633-47b4-81c0-db2a3409273a",
+    "deletedDateTime": null,
+    "classification": null,
+    "createdDateTime": "2024-02-17T00:00:00Z",
+    "description": null,
+    "displayName": "sg-finance-reporting",
+    "expirationDateTime": null,
+    "groupTypes": [],
+    "isAssignableToRole": false,
+    "mail": null,
+    "mailEnabled": false,
+    "mailNickname": "sgfinancereporting",
+    "membershipRule": null,
+    "membershipRuleProcessingState": null,
+    "securityEnabled": true,
+    "visibility": null,
+    "Owners": [
+      {
+        "id": "cc832163-2fae-4a6b-82f4-35c1cb7b5bf9",
+        "userPrincipalName": "julia.jensen@azpilot.onmicrosoft.com",
+        "displayName": "Julia Jensen"
+      },
+      {
+        "id": "c6a5c3ef-6cce-4e55-85a7-051224b01d3c",
+        "userPrincipalName": "camille.albrecht@azpilot.onmicrosoft.com",
+        "displayName": "Camille Albrecht"
+      }
+    ],
+    "Members": [
+      {
+        "id": "149ae964-818b-4f35-a0a5-473a937a6821",
+        "userPrincipalName": "pavel.keller@azpilot.onmicrosoft.com",
+        "displayName": "Pavel Keller"
+      },
+      {
+        "id": "3b28eb46-46fd-4426-aaaa-fd6586532658",
+        "userPrincipalName": "nils.andersson@azpilot.onmicrosoft.com",
+        "displayName": "Nils Andersson"
+      },
+      {
+        "id": "09960745-547d-40b3-b40a-5e175d16b49a",
+        "userPrincipalName": "freya.albrecht@azpilot.onmicrosoft.com",
+        "displayName": "Freya Albrecht"
+      },
+      {
+        "id": "5eebd8d1-b9e6-4f35-85c1-439e42db0525",
+        "userPrincipalName": "yusuf.marek@azpilot.onmicrosoft.com",
+        "displayName": "Yusuf Marek"
+      },
+      {
+        "id": "f1bd2759-b783-4aaa-a844-31d779fd275c",
+        "userPrincipalName": "lars.vogel@azpilot.onmicrosoft.com",
+        "displayName": "Lars Vogel"
+      },
+      {
+        "id": "d1c64721-5835-4714-a063-247768f5d495",
+        "userPrincipalName": "oscar.okafor@azpilot.onmicrosoft.com",
+        "displayName": "Oscar Okafor"
+      }
+    ]
+  },
+  {
+    "id": "d51e9910-efd2-4f1b-92cb-87d33331180f",
+    "deletedDateTime": null,
+    "classification": null,
+    "createdDateTime": "2025-11-26T00:00:00Z",
+    "description": null,
+    "displayName": "sg-copilot-pilot",
+    "expirationDateTime": null,
+    "groupTypes": [],
+    "isAssignableToRole": false,
+    "mail": null,
+    "mailEnabled": false,
+    "mailNickname": "sgcopilotpilot",
+    "membershipRule": null,
+    "membershipRuleProcessingState": null,
+    "securityEnabled": true,
+    "visibility": null,
+    "Owners": [
+      {
+        "id": "cc832163-2fae-4a6b-82f4-35c1cb7b5bf9",
+        "userPrincipalName": "julia.jensen@azpilot.onmicrosoft.com",
+        "displayName": "Julia Jensen"
+      },
+      {
+        "id": "c6a5c3ef-6cce-4e55-85a7-051224b01d3c",
+        "userPrincipalName": "camille.albrecht@azpilot.onmicrosoft.com",
+        "displayName": "Camille Albrecht"
+      }
+    ],
+    "Members": [
+      {
+        "id": "c6a5c3ef-6cce-4e55-85a7-051224b01d3c",
+        "userPrincipalName": "camille.albrecht@azpilot.onmicrosoft.com",
+        "displayName": "Camille Albrecht"
+      },
+      {
+        "id": "edb29b42-982f-435f-832e-79739c1cb30a",
+        "userPrincipalName": "bruno.walker@azpilot.onmicrosoft.com",
+        "displayName": "Bruno Walker"
+      },
+      {
+        "id": "eb7428a4-5468-4097-bed3-5742137c5262",
+        "userPrincipalName": "beatrix.dahl@azpilot.onmicrosoft.com",
+        "displayName": "Beatrix Dahl"
+      },
+      {
+        "id": "eacb478c-cc9b-45e2-815b-61e817ad5409",
+        "userPrincipalName": "arjun.nakamura@azpilot.onmicrosoft.com",
+        "displayName": "Arjun Nakamura"
+      },
+      {
+        "id": "c3896838-4538-442c-9463-a0dbcc1435f1",
+        "userPrincipalName": "alicja.grabowski@azpilot.onmicrosoft.com",
+        "displayName": "Alicja Grabowski"
+      },
+      {
+        "id": "b7833e5c-ef82-47c0-bba6-c2f69760cbd1",
+        "userPrincipalName": "rhys.marek@azpilot.onmicrosoft.com",
+        "displayName": "Rhys Marek"
+      },
+      {
+        "id": "4747d219-c7ef-4d48-87dd-8fe8d5097239",
+        "userPrincipalName": "sofia.zielinski@azpilot.onmicrosoft.com",
+        "displayName": "Sofia Zielinski"
+      },
+      {
+        "id": "068728a6-ce39-478b-a843-5716099d9cf7",
+        "userPrincipalName": "sebastian.okafor@azpilot.onmicrosoft.com",
+        "displayName": "Sebastian Okafor"
+      },
+      {
+        "id": "3b28eb46-46fd-4426-aaaa-fd6586532658",
+        "userPrincipalName": "nils.andersson@azpilot.onmicrosoft.com",
+        "displayName": "Nils Andersson"
+      },
+      {
+        "id": "b7b8c2da-ce50-4629-abeb-7ce6a8f91446",
+        "userPrincipalName": "anya.fontaine@azpilot.onmicrosoft.com",
+        "displayName": "Anya Fontaine"
+      },
+      {
+        "id": "d8369c74-8bfe-4a47-96b7-74b3aacd2fa6",
+        "userPrincipalName": "anya.jensen@azpilot.onmicrosoft.com",
+        "displayName": "Anya Jensen"
+      },
+      {
+        "id": "149ae964-818b-4f35-a0a5-473a937a6821",
+        "userPrincipalName": "pavel.keller@azpilot.onmicrosoft.com",
+        "displayName": "Pavel Keller"
+      },
+      {
+        "id": "cd86e8d1-3e99-4a04-8430-699660eb6c12",
+        "userPrincipalName": "laila.bianchi@azpilot.onmicrosoft.com",
+        "displayName": "Laila Bianchi"
+      },
+      {
+        "id": "816b9d93-9cb8-4fee-8bfc-151552fdb4f5",
+        "userPrincipalName": "mila.albrecht@azpilot.onmicrosoft.com",
+        "displayName": "Mila Albrecht"
+      },
+      {
+        "id": "30493e26-0e33-4be8-ab5e-035fb68c41d9",
+        "userPrincipalName": "hana.okafor@azpilot.onmicrosoft.com",
+        "displayName": "Hana Okafor"
+      }
+    ]
+  },
+  {
+    "id": "9144d4f8-05f6-4434-874f-255097396fd1",
+    "deletedDateTime": null,
+    "classification": null,
+    "createdDateTime": "2024-10-16T00:00:00Z",
+    "description": null,
+    "displayName": "sg-avd-support-users",
+    "expirationDateTime": null,
+    "groupTypes": [],
+    "isAssignableToRole": false,
+    "mail": null,
+    "mailEnabled": false,
+    "mailNickname": "sgavdsupportusers",
+    "membershipRule": null,
+    "membershipRuleProcessingState": null,
+    "securityEnabled": true,
+    "visibility": null,
+    "Owners": [
+      {
+        "id": "cc832163-2fae-4a6b-82f4-35c1cb7b5bf9",
+        "userPrincipalName": "julia.jensen@azpilot.onmicrosoft.com",
+        "displayName": "Julia Jensen"
+      },
+      {
+        "id": "c6a5c3ef-6cce-4e55-85a7-051224b01d3c",
+        "userPrincipalName": "camille.albrecht@azpilot.onmicrosoft.com",
+        "displayName": "Camille Albrecht"
+      }
+    ],
+    "Members": [
+      {
+        "id": "d8369c74-8bfe-4a47-96b7-74b3aacd2fa6",
+        "userPrincipalName": "anya.jensen@azpilot.onmicrosoft.com",
+        "displayName": "Anya Jensen"
+      },
+      {
+        "id": "f0fa2087-8c2f-4e02-83a1-1e4b6ce49ce5",
+        "userPrincipalName": "karolina.bianchi@azpilot.onmicrosoft.com",
+        "displayName": "Karolina Bianchi"
+      },
+      {
+        "id": "45822152-cae8-421e-ba1a-1f45a44dc4fb",
+        "userPrincipalName": "nadia.stein@azpilot.onmicrosoft.com",
+        "displayName": "Nadia Stein"
+      },
+      {
+        "id": "864c0531-2bc8-46f2-bc0b-bd89b96b2c1e",
+        "userPrincipalName": "lucia.haas@azpilot.onmicrosoft.com",
+        "displayName": "Lucia Haas"
+      },
+      {
+        "id": "320482fe-421b-4e80-be59-8530660056fa",
+        "userPrincipalName": "viktor.vogel@azpilot.onmicrosoft.com",
+        "displayName": "Viktor Vogel"
+      }
+    ]
+  },
+  {
+    "id": "97df8c6e-567b-49c1-9a7d-8a66543fa55f",
+    "deletedDateTime": null,
+    "classification": null,
+    "createdDateTime": "2025-04-27T00:00:00Z",
+    "description": null,
+    "displayName": "sg-privileged-access-reviewers",
+    "expirationDateTime": null,
+    "groupTypes": [],
+    "isAssignableToRole": true,
+    "mail": null,
+    "mailEnabled": false,
+    "mailNickname": "sgprivilegedaccessreviewers",
+    "membershipRule": null,
+    "membershipRuleProcessingState": null,
+    "securityEnabled": true,
+    "visibility": null,
+    "Owners": [
+      {
+        "id": "cc832163-2fae-4a6b-82f4-35c1cb7b5bf9",
+        "userPrincipalName": "julia.jensen@azpilot.onmicrosoft.com",
+        "displayName": "Julia Jensen"
+      },
+      {
+        "id": "c6a5c3ef-6cce-4e55-85a7-051224b01d3c",
+        "userPrincipalName": "camille.albrecht@azpilot.onmicrosoft.com",
+        "displayName": "Camille Albrecht"
+      }
+    ],
+    "Members": [
+      {
+        "id": "408ebd1b-d6b3-4318-9be0-5e76bd96cfc2",
+        "userPrincipalName": "bruno.hoffmann@azpilot.onmicrosoft.com",
+        "displayName": "Bruno Hoffmann"
+      },
+      {
+        "id": "47bf0716-4d70-4331-98a4-79a6ff427111",
+        "userPrincipalName": "carlos.pereira@azpilot.onmicrosoft.com",
+        "displayName": "Carlos Pereira"
+      },
+      {
+        "id": "5dfbe92c-dc18-4b59-8e11-532d092e9998",
+        "userPrincipalName": "dmitri.petrov@azpilot.onmicrosoft.com",
+        "displayName": "Dmitri Petrov"
+      },
+      {
+        "id": "77c6f14b-fec5-4cd9-bcf1-8bdd45797110",
+        "userPrincipalName": "henrik.svensson@azpilot.onmicrosoft.com",
+        "displayName": "Henrik Svensson"
+      },
+      {
+        "id": "18d4c97b-02e8-42a7-bf71-a4118e24a753",
+        "userPrincipalName": "nadia.lindqvist@azpilot.onmicrosoft.com",
+        "displayName": "Nadia Lindqvist"
+      },
+      {
+        "id": "b7833e5c-ef82-47c0-bba6-c2f69760cbd1",
+        "userPrincipalName": "rhys.marek@azpilot.onmicrosoft.com",
+        "displayName": "Rhys Marek"
+      },
+      {
+        "id": "04836ab2-7a94-4188-8fce-d0532eab3710",
+        "userPrincipalName": "viktor.tanaka@azpilot.onmicrosoft.com",
+        "displayName": "Viktor Tanaka"
+      },
+      {
+        "id": "bfdff868-03eb-41be-9c0e-309a6cb43fe4",
+        "userPrincipalName": "laila.albrecht@azpilot.onmicrosoft.com",
+        "displayName": "Laila Albrecht"
+      },
+      {
+        "id": "56aa0a3b-bef2-4d8a-8a52-641d01fd8238",
+        "userPrincipalName": "ingrid.kruger@azpilot.onmicrosoft.com",
+        "displayName": "Ingrid Kruger"
+      },
+      {
+        "id": "4f617f45-3ce9-4280-839e-3be2b0986a43",
+        "userPrincipalName": "maja.pereira@azpilot.onmicrosoft.com",
+        "displayName": "Maja Pereira"
+      },
+      {
+        "id": "da8d51eb-96d0-45c0-8646-2fdcad860d6e",
+        "userPrincipalName": "maja.jensen@azpilot.onmicrosoft.com",
+        "displayName": "Maja Jensen"
+      },
+      {
+        "id": "eb7428a4-5468-4097-bed3-5742137c5262",
+        "userPrincipalName": "beatrix.dahl@azpilot.onmicrosoft.com",
+        "displayName": "Beatrix Dahl"
+      }
+    ]
+  },
+  {
+    "id": "fe1b4af4-140e-45f7-a356-5988feb89a3d",
+    "deletedDateTime": null,
+    "classification": null,
+    "createdDateTime": "2025-11-20T00:00:00Z",
+    "description": null,
+    "displayName": "Engineering",
+    "expirationDateTime": null,
+    "groupTypes": [
+      "Unified"
+    ],
+    "isAssignableToRole": false,
+    "mail": "engineering@azpilot.onmicrosoft.com",
+    "mailEnabled": true,
+    "mailNickname": "engineering",
+    "membershipRule": null,
+    "membershipRuleProcessingState": null,
+    "securityEnabled": false,
+    "visibility": "Private",
+    "Owners": [
+      {
+        "id": "241fe751-9daa-430f-883a-4a0795454464",
+        "userPrincipalName": "nils.walker@azpilot.onmicrosoft.com",
+        "displayName": "Nils Walker"
+      },
+      {
+        "id": "7aa4cf26-0b2b-469d-a7af-890802b1f131",
+        "userPrincipalName": "amara.vogel@azpilot.onmicrosoft.com",
+        "displayName": "Amara Vogel"
+      }
+    ],
+    "Members": [
+      {
+        "id": "295d8024-36a6-4425-917e-1b92cabdd602",
+        "userPrincipalName": "isla.vogel@azpilot.onmicrosoft.com",
+        "displayName": "Isla Vogel"
+      },
+      {
+        "id": "7873bbfc-107b-4925-886f-4b97b4e814ab",
+        "userPrincipalName": "marco.albrecht@azpilot.onmicrosoft.com",
+        "displayName": "Marco Albrecht"
+      },
+      {
+        "id": "320482fe-421b-4e80-be59-8530660056fa",
+        "userPrincipalName": "viktor.vogel@azpilot.onmicrosoft.com",
+        "displayName": "Viktor Vogel"
+      },
+      {
+        "id": "38d8253a-71bf-4247-bcdb-d1bcee8e556a",
+        "userPrincipalName": "maja.haas@azpilot.onmicrosoft.com",
+        "displayName": "Maja Haas"
+      },
+      {
+        "id": "f9717284-229c-42c1-ab79-d6a9e9a2e633",
+        "userPrincipalName": "karolina.demir@azpilot.onmicrosoft.com",
+        "displayName": "Karolina Demir"
+      },
+      {
+        "id": "7aa4cf26-0b2b-469d-a7af-890802b1f131",
+        "userPrincipalName": "amara.vogel@azpilot.onmicrosoft.com",
+        "displayName": "Amara Vogel"
+      },
+      {
+        "id": "83fb0a1a-0236-4999-83ee-e21c356ce7d0",
+        "userPrincipalName": "mila.tanaka@azpilot.onmicrosoft.com",
+        "displayName": "Mila Tanaka"
+      },
+      {
+        "id": "5ecf9911-ec54-413e-9a74-5ee9f835dbc1",
+        "userPrincipalName": "freya.lopez@azpilot.onmicrosoft.com",
+        "displayName": "Freya Lopez"
+      },
+      {
+        "id": "da99e0f4-52fa-488c-b4fd-b1ea0efd2c25",
+        "userPrincipalName": "rhys.castillo@azpilot.onmicrosoft.com",
+        "displayName": "Rhys Castillo"
+      },
+      {
+        "id": "c6a5c3ef-6cce-4e55-85a7-051224b01d3c",
+        "userPrincipalName": "camille.albrecht@azpilot.onmicrosoft.com",
+        "displayName": "Camille Albrecht"
+      }
+    ]
+  },
+  {
+    "id": "36b16132-e62d-4215-a5fa-92d670bf3061",
+    "deletedDateTime": null,
+    "classification": null,
+    "createdDateTime": "2024-12-19T00:00:00Z",
+    "description": null,
+    "displayName": "Sales EMEA",
+    "expirationDateTime": null,
+    "groupTypes": [
+      "Unified"
+    ],
+    "isAssignableToRole": false,
+    "mail": "salesemea@azpilot.onmicrosoft.com",
+    "mailEnabled": true,
+    "mailNickname": "salesemea",
+    "membershipRule": null,
+    "membershipRuleProcessingState": null,
+    "securityEnabled": false,
+    "visibility": "Private",
+    "Owners": [
+      {
+        "id": "5dfafc31-ea51-4ddc-8cd2-31b142f5ce5e",
+        "userPrincipalName": "laila.ibrahim@azpilot.onmicrosoft.com",
+        "displayName": "Laila Ibrahim"
+      }
+    ],
+    "Members": [
+      {
+        "id": "63abc800-7bfa-4678-8740-92fd59d8e9e1",
+        "userPrincipalName": "nadia.sokolov@azpilot.onmicrosoft.com",
+        "displayName": "Nadia Sokolov"
+      },
+      {
+        "id": "6d64d92a-ee70-4e77-a4f8-b9b577eb7ada",
+        "userPrincipalName": "amara.sokolov@azpilot.onmicrosoft.com",
+        "displayName": "Amara Sokolov"
+      },
+      {
+        "id": "b7b8c2da-ce50-4629-abeb-7ce6a8f91446",
+        "userPrincipalName": "anya.fontaine@azpilot.onmicrosoft.com",
+        "displayName": "Anya Fontaine"
+      },
+      {
+        "id": "2661a51b-497f-45a1-8c99-d948fa53f7b4",
+        "userPrincipalName": "uma.lindqvist@azpilot.onmicrosoft.com",
+        "displayName": "Uma Lindqvist"
+      }
+    ]
+  },
+  {
+    "id": "5253ba8e-378e-43e5-ba9d-dcc260c99396",
+    "deletedDateTime": null,
+    "classification": null,
+    "createdDateTime": "2025-06-19T00:00:00Z",
+    "description": null,
+    "displayName": "Marketing Campaigns",
+    "expirationDateTime": null,
+    "groupTypes": [
+      "Unified"
+    ],
+    "isAssignableToRole": false,
+    "mail": "marketingcampaigns@azpilot.onmicrosoft.com",
+    "mailEnabled": true,
+    "mailNickname": "marketingcampaigns",
+    "membershipRule": null,
+    "membershipRuleProcessingState": null,
+    "securityEnabled": false,
+    "visibility": "Private",
+    "Owners": [
+      {
+        "id": "d4fb9f37-f241-4321-94dc-5c7d4c999edd",
+        "userPrincipalName": "kai.walker@azpilot.onmicrosoft.com",
+        "displayName": "Kai Walker"
+      },
+      {
+        "id": "5cb74c31-b9da-49ad-b664-1b76a244fd35",
+        "userPrincipalName": "arjun.hoffmann@azpilot.onmicrosoft.com",
+        "displayName": "Arjun Hoffmann"
+      }
+    ],
+    "Members": [
+      {
+        "id": "56aa0a3b-bef2-4d8a-8a52-641d01fd8238",
+        "userPrincipalName": "ingrid.kruger@azpilot.onmicrosoft.com",
+        "displayName": "Ingrid Kruger"
+      },
+      {
+        "id": "c9c20f8c-895a-4686-87f2-c0919645f773",
+        "userPrincipalName": "camille.moreau@azpilot.onmicrosoft.com",
+        "displayName": "Camille Moreau"
+      },
+      {
+        "id": "77c6f14b-fec5-4cd9-bcf1-8bdd45797110",
+        "userPrincipalName": "henrik.svensson@azpilot.onmicrosoft.com",
+        "displayName": "Henrik Svensson"
+      },
+      {
+        "id": "83fb0a1a-0236-4999-83ee-e21c356ce7d0",
+        "userPrincipalName": "mila.tanaka@azpilot.onmicrosoft.com",
+        "displayName": "Mila Tanaka"
+      },
+      {
+        "id": "abe3e291-c845-4b83-a5de-8a6a4ebc1871",
+        "userPrincipalName": "magnus.nowicki@azpilot.onmicrosoft.com",
+        "displayName": "Magnus Nowicki"
+      },
+      {
+        "id": "cb0d754e-9a16-4fd6-a903-93f4bf784418",
+        "userPrincipalName": "greta.olsen@azpilot.onmicrosoft.com",
+        "displayName": "Greta Olsen"
+      },
+      {
+        "id": "7aa4cf26-0b2b-469d-a7af-890802b1f131",
+        "userPrincipalName": "amara.vogel@azpilot.onmicrosoft.com",
+        "displayName": "Amara Vogel"
+      },
+      {
+        "id": "3727c1dd-2f20-4877-9e05-c48e583f0772",
+        "userPrincipalName": "chiara.svensson@azpilot.onmicrosoft.com",
+        "displayName": "Chiara Svensson"
+      },
+      {
+        "id": "b7833e5c-ef82-47c0-bba6-c2f69760cbd1",
+        "userPrincipalName": "rhys.marek@azpilot.onmicrosoft.com",
+        "displayName": "Rhys Marek"
+      },
+      {
+        "id": "0b5c964c-a4e7-462a-96dd-b7fcac5ec84a",
+        "userPrincipalName": "hana.olsen@azpilot.onmicrosoft.com",
+        "displayName": "Hana Olsen"
+      }
+    ]
+  },
+  {
+    "id": "907b9060-1fd1-44a1-8379-498a43ca2a27",
+    "deletedDateTime": null,
+    "classification": null,
+    "createdDateTime": "2025-06-24T00:00:00Z",
+    "description": null,
+    "displayName": "Customer Support",
+    "expirationDateTime": null,
+    "groupTypes": [],
+    "isAssignableToRole": false,
+    "mail": "customersupport@azpilot.onmicrosoft.com",
+    "mailEnabled": true,
+    "mailNickname": "customersupport",
+    "membershipRule": null,
+    "membershipRuleProcessingState": null,
+    "securityEnabled": false,
+    "visibility": "Private",
+    "Owners": [
+      {
+        "id": "abe3e291-c845-4b83-a5de-8a6a4ebc1871",
+        "userPrincipalName": "magnus.nowicki@azpilot.onmicrosoft.com",
+        "displayName": "Magnus Nowicki"
+      },
+      {
+        "id": "864c0531-2bc8-46f2-bc0b-bd89b96b2c1e",
+        "userPrincipalName": "lucia.haas@azpilot.onmicrosoft.com",
+        "displayName": "Lucia Haas"
+      }
+    ],
+    "Members": [
+      {
+        "id": "83fb0a1a-0236-4999-83ee-e21c356ce7d0",
+        "userPrincipalName": "mila.tanaka@azpilot.onmicrosoft.com",
+        "displayName": "Mila Tanaka"
+      },
+      {
+        "id": "cb1d4c71-1cd9-45b3-9e69-83e19391b259",
+        "userPrincipalName": "farah.svensson@azpilot.onmicrosoft.com",
+        "displayName": "Farah Svensson"
+      },
+      {
+        "id": "2661a51b-497f-45a1-8c99-d948fa53f7b4",
+        "userPrincipalName": "uma.lindqvist@azpilot.onmicrosoft.com",
+        "displayName": "Uma Lindqvist"
+      },
+      {
+        "id": "6f2a85d6-8023-4e14-85ed-b74a560aa510",
+        "userPrincipalName": "beatrix.silva@azpilot.onmicrosoft.com",
+        "displayName": "Beatrix Silva"
+      },
+      {
+        "id": "1c3a808c-6d8d-42b1-a183-43cd3a6e3dd0",
+        "userPrincipalName": "julia.hoffmann@azpilot.onmicrosoft.com",
+        "displayName": "Julia Hoffmann"
+      },
+      {
+        "id": "d91c67b5-1c1b-4cf8-9323-c4007a57ab40",
+        "userPrincipalName": "camille.nowicki@azpilot.onmicrosoft.com",
+        "displayName": "Camille Nowicki"
+      },
+      {
+        "id": "b8826d3e-ac0b-44ce-b784-de29f7342623",
+        "userPrincipalName": "selin.sokolov@azpilot.onmicrosoft.com",
+        "displayName": "Selin Sokolov"
+      },
+      {
+        "id": "47bf0716-4d70-4331-98a4-79a6ff427111",
+        "userPrincipalName": "carlos.pereira@azpilot.onmicrosoft.com",
+        "displayName": "Carlos Pereira"
+      },
+      {
+        "id": "04836ab2-7a94-4188-8fce-d0532eab3710",
+        "userPrincipalName": "viktor.tanaka@azpilot.onmicrosoft.com",
+        "displayName": "Viktor Tanaka"
+      },
+      {
+        "id": "379df721-cbc2-41c5-b95d-280d648d4780",
+        "userPrincipalName": "lucia.thorsen@azpilot.onmicrosoft.com",
+        "displayName": "Lucia Thorsen"
+      }
+    ]
+  },
+  {
+    "id": "7954c0f8-2f81-4170-b47b-ef916ced6a66",
+    "deletedDateTime": null,
+    "classification": null,
+    "createdDateTime": "2024-12-11T00:00:00Z",
+    "description": null,
+    "displayName": "IT Operations",
+    "expirationDateTime": null,
+    "groupTypes": [
+      "Unified"
+    ],
+    "isAssignableToRole": false,
+    "mail": "itoperations@azpilot.onmicrosoft.com",
+    "mailEnabled": true,
+    "mailNickname": "itoperations",
+    "membershipRule": null,
+    "membershipRuleProcessingState": null,
+    "securityEnabled": false,
+    "visibility": "Private",
+    "Owners": [
+      {
+        "id": "cda18e9f-ee6b-4154-a775-3b03c52ca103",
+        "userPrincipalName": "petra.gallagher@azpilot.onmicrosoft.com",
+        "displayName": "Petra Gallagher"
+      },
+      {
+        "id": "922890f9-d061-4374-bed5-b754ef5e7405",
+        "userPrincipalName": "chiara.kowalczyk@azpilot.onmicrosoft.com",
+        "displayName": "Chiara Kowalczyk"
+      }
+    ],
+    "Members": [
+      {
+        "id": "f0fa2087-8c2f-4e02-83a1-1e4b6ce49ce5",
+        "userPrincipalName": "karolina.bianchi@azpilot.onmicrosoft.com",
+        "displayName": "Karolina Bianchi"
+      },
+      {
+        "id": "7e6ad23d-868b-4bc3-a8f6-7029dc0b2990",
+        "userPrincipalName": "pavel.dubois@azpilot.onmicrosoft.com",
+        "displayName": "Pavel Dubois"
+      },
+      {
+        "id": "6b772fb6-b41d-4981-b546-1fdafe6eaaaa",
+        "userPrincipalName": "rhys.silva@azpilot.onmicrosoft.com",
+        "displayName": "Rhys Silva"
+      },
+      {
+        "id": "4b0b59a6-0ed5-4221-bbf7-d8945d855ce4",
+        "userPrincipalName": "camille.kowalczyk@azpilot.onmicrosoft.com",
+        "displayName": "Camille Kowalczyk"
+      },
+      {
+        "id": "d321b663-25f0-4775-9e4d-52699d765a0b",
+        "userPrincipalName": "gabriel.stein@azpilot.onmicrosoft.com",
+        "displayName": "Gabriel Stein"
+      },
+      {
+        "id": "922890f9-d061-4374-bed5-b754ef5e7405",
+        "userPrincipalName": "chiara.kowalczyk@azpilot.onmicrosoft.com",
+        "displayName": "Chiara Kowalczyk"
+      },
+      {
+        "id": "068728a6-ce39-478b-a843-5716099d9cf7",
+        "userPrincipalName": "sebastian.okafor@azpilot.onmicrosoft.com",
+        "displayName": "Sebastian Okafor"
+      },
+      {
+        "id": "b19c5226-b8f9-4908-b511-020b0047fa83",
+        "userPrincipalName": "arjun.novak@azpilot.onmicrosoft.com",
+        "displayName": "Arjun Novak"
+      },
+      {
+        "id": "b8826d3e-ac0b-44ce-b784-de29f7342623",
+        "userPrincipalName": "selin.sokolov@azpilot.onmicrosoft.com",
+        "displayName": "Selin Sokolov"
+      },
+      {
+        "id": "cda18e9f-ee6b-4154-a775-3b03c52ca103",
+        "userPrincipalName": "petra.gallagher@azpilot.onmicrosoft.com",
+        "displayName": "Petra Gallagher"
+      }
+    ]
+  },
+  {
+    "id": "e704aa72-f80b-4595-881c-c9e2d2ee4a3d",
+    "deletedDateTime": null,
+    "classification": null,
+    "createdDateTime": "2024-07-15T00:00:00Z",
+    "description": null,
+    "displayName": "Finance",
+    "expirationDateTime": null,
+    "groupTypes": [
+      "Unified"
+    ],
+    "isAssignableToRole": false,
+    "mail": "finance@azpilot.onmicrosoft.com",
+    "mailEnabled": true,
+    "mailNickname": "finance",
+    "membershipRule": null,
+    "membershipRuleProcessingState": null,
+    "securityEnabled": false,
+    "visibility": "Private",
+    "Owners": [
+      {
+        "id": "6d64d92a-ee70-4e77-a4f8-b9b577eb7ada",
+        "userPrincipalName": "amara.sokolov@azpilot.onmicrosoft.com",
+        "displayName": "Amara Sokolov"
+      },
+      {
+        "id": "283bb7a8-cb9b-4369-b0a9-589727c62b8c",
+        "userPrincipalName": "mateusz.demir@azpilot.onmicrosoft.com",
+        "displayName": "Mateusz Demir"
+      }
+    ],
+    "Members": [
+      {
+        "id": "5dfbe92c-dc18-4b59-8e11-532d092e9998",
+        "userPrincipalName": "dmitri.petrov@azpilot.onmicrosoft.com",
+        "displayName": "Dmitri Petrov"
+      },
+      {
+        "id": "d91c67b5-1c1b-4cf8-9323-c4007a57ab40",
+        "userPrincipalName": "camille.nowicki@azpilot.onmicrosoft.com",
+        "displayName": "Camille Nowicki"
+      },
+      {
+        "id": "b7833e5c-ef82-47c0-bba6-c2f69760cbd1",
+        "userPrincipalName": "rhys.marek@azpilot.onmicrosoft.com",
+        "displayName": "Rhys Marek"
+      },
+      {
+        "id": "816b9d93-9cb8-4fee-8bfc-151552fdb4f5",
+        "userPrincipalName": "mila.albrecht@azpilot.onmicrosoft.com",
+        "displayName": "Mila Albrecht"
+      },
+      {
+        "id": "a8ba7686-1ddf-4f14-91c1-13d0af04240f",
+        "userPrincipalName": "rania.lopez@azpilot.onmicrosoft.com",
+        "displayName": "Rania Lopez"
+      },
+      {
+        "id": "8c2519fc-7277-4ca3-bc1e-e87de1fe43a3",
+        "userPrincipalName": "elif.rosen@azpilot.onmicrosoft.com",
+        "displayName": "Elif Rosen"
+      },
+      {
+        "id": "da8d51eb-96d0-45c0-8646-2fdcad860d6e",
+        "userPrincipalName": "maja.jensen@azpilot.onmicrosoft.com",
+        "displayName": "Maja Jensen"
+      },
+      {
+        "id": "3b28eb46-46fd-4426-aaaa-fd6586532658",
+        "userPrincipalName": "nils.andersson@azpilot.onmicrosoft.com",
+        "displayName": "Nils Andersson"
+      },
+      {
+        "id": "38d8253a-71bf-4247-bcdb-d1bcee8e556a",
+        "userPrincipalName": "maja.haas@azpilot.onmicrosoft.com",
+        "displayName": "Maja Haas"
+      },
+      {
+        "id": "295d8024-36a6-4425-917e-1b92cabdd602",
+        "userPrincipalName": "isla.vogel@azpilot.onmicrosoft.com",
+        "displayName": "Isla Vogel"
+      }
+    ]
+  },
+  {
+    "id": "de1c2573-883d-49bb-8c94-0fe88b4aa85b",
+    "deletedDateTime": null,
+    "classification": null,
+    "createdDateTime": "2025-09-03T00:00:00Z",
+    "description": null,
+    "displayName": "HR Announcements",
+    "expirationDateTime": null,
+    "groupTypes": [
+      "Unified"
+    ],
+    "isAssignableToRole": false,
+    "mail": "hrannouncements@azpilot.onmicrosoft.com",
+    "mailEnabled": true,
+    "mailNickname": "hrannouncements",
+    "membershipRule": null,
+    "membershipRuleProcessingState": null,
+    "securityEnabled": false,
+    "visibility": "Private",
+    "Owners": [
+      {
+        "id": "a4b59f4a-092f-48fc-8899-24542ba7a8fa",
+        "userPrincipalName": "dario.cieslak@azpilot.onmicrosoft.com",
+        "displayName": "Dario Cieslak"
+      },
+      {
+        "id": "625ea57f-7cb1-44b7-a5ee-4eb8c1af03dd",
+        "userPrincipalName": "viktor.albrecht@azpilot.onmicrosoft.com",
+        "displayName": "Viktor Albrecht"
+      }
+    ],
+    "Members": [
+      {
+        "id": "a4b59f4a-092f-48fc-8899-24542ba7a8fa",
+        "userPrincipalName": "dario.cieslak@azpilot.onmicrosoft.com",
+        "displayName": "Dario Cieslak"
+      },
+      {
+        "id": "e9acc222-d8e8-4881-a848-9177c9d84893",
+        "userPrincipalName": "viktor.brandt@azpilot.onmicrosoft.com",
+        "displayName": "Viktor Brandt"
+      },
+      {
+        "id": "3900d04a-9df3-49c2-bb36-1d7fa6f7d9e6",
+        "userPrincipalName": "amara.santos@azpilot.onmicrosoft.com",
+        "displayName": "Amara Santos"
+      },
+      {
+        "id": "ef013fb4-9379-4a20-9409-c8b089edfc23",
+        "userPrincipalName": "callum.eriksen@azpilot.onmicrosoft.com",
+        "displayName": "Callum Eriksen"
+      },
+      {
+        "id": "5eebd8d1-b9e6-4f35-85c1-439e42db0525",
+        "userPrincipalName": "yusuf.marek@azpilot.onmicrosoft.com",
+        "displayName": "Yusuf Marek"
+      },
+      {
+        "id": "b19c5226-b8f9-4908-b511-020b0047fa83",
+        "userPrincipalName": "arjun.novak@azpilot.onmicrosoft.com",
+        "displayName": "Arjun Novak"
+      },
+      {
+        "id": "320482fe-421b-4e80-be59-8530660056fa",
+        "userPrincipalName": "viktor.vogel@azpilot.onmicrosoft.com",
+        "displayName": "Viktor Vogel"
+      },
+      {
+        "id": "67e7a03d-08c2-4f38-b434-0d3fdaebf023",
+        "userPrincipalName": "lars.lopez@azpilot.onmicrosoft.com",
+        "displayName": "Lars Lopez"
+      },
+      {
+        "id": "cc832163-2fae-4a6b-82f4-35c1cb7b5bf9",
+        "userPrincipalName": "julia.jensen@azpilot.onmicrosoft.com",
+        "displayName": "Julia Jensen"
+      },
+      {
+        "id": "1d950f55-2923-44bf-a7e8-52978e0e3fac",
+        "userPrincipalName": "petra.dahl@azpilot.onmicrosoft.com",
+        "displayName": "Petra Dahl"
+      }
+    ]
+  },
+  {
+    "id": "417af322-1ca8-43cc-a5fd-f851332f7b90",
+    "deletedDateTime": null,
+    "classification": null,
+    "createdDateTime": "2025-08-11T00:00:00Z",
+    "description": null,
+    "displayName": "Warehouse Planning",
+    "expirationDateTime": null,
+    "groupTypes": [],
+    "isAssignableToRole": false,
+    "mail": "warehouseplanning@azpilot.onmicrosoft.com",
+    "mailEnabled": true,
+    "mailNickname": "warehouseplanning",
+    "membershipRule": null,
+    "membershipRuleProcessingState": null,
+    "securityEnabled": false,
+    "visibility": "Private",
+    "Owners": [
+      {
+        "id": "cd86e8d1-3e99-4a04-8430-699660eb6c12",
+        "userPrincipalName": "laila.bianchi@azpilot.onmicrosoft.com",
+        "displayName": "Laila Bianchi"
+      },
+      {
+        "id": "a0489679-6be3-4d25-8dee-55497efa5bcc",
+        "userPrincipalName": "lucia.brandt@azpilot.onmicrosoft.com",
+        "displayName": "Lucia Brandt"
+      }
+    ],
+    "Members": [
+      {
+        "id": "d91c67b5-1c1b-4cf8-9323-c4007a57ab40",
+        "userPrincipalName": "camille.nowicki@azpilot.onmicrosoft.com",
+        "displayName": "Camille Nowicki"
+      },
+      {
+        "id": "e9acc222-d8e8-4881-a848-9177c9d84893",
+        "userPrincipalName": "viktor.brandt@azpilot.onmicrosoft.com",
+        "displayName": "Viktor Brandt"
+      },
+      {
+        "id": "d5af7e19-d271-4bd3-93d1-943d89fe472f",
+        "userPrincipalName": "beatrix.cieslak@azpilot.onmicrosoft.com",
+        "displayName": "Beatrix Cieslak"
+      },
+      {
+        "id": "3900d04a-9df3-49c2-bb36-1d7fa6f7d9e6",
+        "userPrincipalName": "amara.santos@azpilot.onmicrosoft.com",
+        "displayName": "Amara Santos"
+      },
+      {
+        "id": "e181df12-822a-4313-91f8-6fec43dca259",
+        "userPrincipalName": "tomasz.demir@azpilot.onmicrosoft.com",
+        "displayName": "Tomasz Demir"
+      },
+      {
+        "id": "1c3a808c-6d8d-42b1-a183-43cd3a6e3dd0",
+        "userPrincipalName": "julia.hoffmann@azpilot.onmicrosoft.com",
+        "displayName": "Julia Hoffmann"
+      },
+      {
+        "id": "d8369c74-8bfe-4a47-96b7-74b3aacd2fa6",
+        "userPrincipalName": "anya.jensen@azpilot.onmicrosoft.com",
+        "displayName": "Anya Jensen"
+      },
+      {
+        "id": "a8ba7686-1ddf-4f14-91c1-13d0af04240f",
+        "userPrincipalName": "rania.lopez@azpilot.onmicrosoft.com",
+        "displayName": "Rania Lopez"
+      },
+      {
+        "id": "241fe751-9daa-430f-883a-4a0795454464",
+        "userPrincipalName": "nils.walker@azpilot.onmicrosoft.com",
+        "displayName": "Nils Walker"
+      },
+      {
+        "id": "149ae964-818b-4f35-a0a5-473a937a6821",
+        "userPrincipalName": "pavel.keller@azpilot.onmicrosoft.com",
+        "displayName": "Pavel Keller"
+      }
+    ]
+  },
+  {
+    "id": "da6e648d-bf17-40db-8f76-4475b0bbdc9b",
+    "deletedDateTime": null,
+    "classification": null,
+    "createdDateTime": "2025-04-01T00:00:00Z",
+    "description": null,
+    "displayName": "Project Phoenix",
+    "expirationDateTime": null,
+    "groupTypes": [
+      "Unified"
+    ],
+    "isAssignableToRole": false,
+    "mail": "projectphoenix@azpilot.onmicrosoft.com",
+    "mailEnabled": true,
+    "mailNickname": "projectphoenix",
+    "membershipRule": null,
+    "membershipRuleProcessingState": null,
+    "securityEnabled": false,
+    "visibility": "Private",
+    "Owners": [],
+    "Members": [
+      {
+        "id": "edb29b42-982f-435f-832e-79739c1cb30a",
+        "userPrincipalName": "bruno.walker@azpilot.onmicrosoft.com",
+        "displayName": "Bruno Walker"
+      },
+      {
+        "id": "0b5c964c-a4e7-462a-96dd-b7fcac5ec84a",
+        "userPrincipalName": "hana.olsen@azpilot.onmicrosoft.com",
+        "displayName": "Hana Olsen"
+      },
+      {
+        "id": "283bb7a8-cb9b-4369-b0a9-589727c62b8c",
+        "userPrincipalName": "mateusz.demir@azpilot.onmicrosoft.com",
+        "displayName": "Mateusz Demir"
+      },
+      {
+        "id": "eb6f211a-aa81-46a1-b4e5-c2b395bb099a",
+        "userPrincipalName": "arjun.jensen@azpilot.onmicrosoft.com",
+        "displayName": "Arjun Jensen"
+      },
+      {
+        "id": "f0fa2087-8c2f-4e02-83a1-1e4b6ce49ce5",
+        "userPrincipalName": "karolina.bianchi@azpilot.onmicrosoft.com",
+        "displayName": "Karolina Bianchi"
+      },
+      {
+        "id": "16b36949-936a-4e99-b3e3-50c9e45531c4",
+        "userPrincipalName": "rania.walker@azpilot.onmicrosoft.com",
+        "displayName": "Rania Walker"
+      },
+      {
+        "id": "cb0d754e-9a16-4fd6-a903-93f4bf784418",
+        "userPrincipalName": "greta.olsen@azpilot.onmicrosoft.com",
+        "displayName": "Greta Olsen"
+      },
+      {
+        "id": "1c3a808c-6d8d-42b1-a183-43cd3a6e3dd0",
+        "userPrincipalName": "julia.hoffmann@azpilot.onmicrosoft.com",
+        "displayName": "Julia Hoffmann"
+      },
+      {
+        "id": "cc832163-2fae-4a6b-82f4-35c1cb7b5bf9",
+        "userPrincipalName": "julia.jensen@azpilot.onmicrosoft.com",
+        "displayName": "Julia Jensen"
+      },
+      {
+        "id": "8c2519fc-7277-4ca3-bc1e-e87de1fe43a3",
+        "userPrincipalName": "elif.rosen@azpilot.onmicrosoft.com",
+        "displayName": "Elif Rosen"
+      }
+    ]
+  },
+  {
+    "id": "869b3774-639d-41d1-8d7c-00ce5ecd1eed",
+    "deletedDateTime": null,
+    "classification": null,
+    "createdDateTime": "2024-09-12T00:00:00Z",
+    "description": null,
+    "displayName": "Hackathon Q3",
+    "expirationDateTime": null,
+    "groupTypes": [
+      "Unified"
+    ],
+    "isAssignableToRole": false,
+    "mail": "hackathonq3@azpilot.onmicrosoft.com",
+    "mailEnabled": true,
+    "mailNickname": "hackathonq3",
+    "membershipRule": null,
+    "membershipRuleProcessingState": null,
+    "securityEnabled": false,
+    "visibility": "Private",
+    "Owners": [],
+    "Members": [
+      {
+        "id": "27ab116c-4f57-427a-a0d4-6006778f4478",
+        "userPrincipalName": "karolina.dubois@azpilot.onmicrosoft.com",
+        "displayName": "Karolina Dubois"
+      },
+      {
+        "id": "a332ad81-9b52-4388-b330-b4694aaf8d04",
+        "userPrincipalName": "magnus.jankowski@azpilot.onmicrosoft.com",
+        "displayName": "Magnus Jankowski"
+      },
+      {
+        "id": "c6a5c3ef-6cce-4e55-85a7-051224b01d3c",
+        "userPrincipalName": "camille.albrecht@azpilot.onmicrosoft.com",
+        "displayName": "Camille Albrecht"
+      },
+      {
+        "id": "3b28eb46-46fd-4426-aaaa-fd6586532658",
+        "userPrincipalName": "nils.andersson@azpilot.onmicrosoft.com",
+        "displayName": "Nils Andersson"
+      },
+      {
+        "id": "c694a383-bb03-40ae-9311-800fb0bcab88",
+        "userPrincipalName": "uma.zielinski@azpilot.onmicrosoft.com",
+        "displayName": "Uma Zielinski"
+      },
+      {
+        "id": "77c6f14b-fec5-4cd9-bcf1-8bdd45797110",
+        "userPrincipalName": "henrik.svensson@azpilot.onmicrosoft.com",
+        "displayName": "Henrik Svensson"
+      },
+      {
+        "id": "6aac4637-15dc-47c6-a193-363960f8296d",
+        "userPrincipalName": "bruno.santos@azpilot.onmicrosoft.com",
+        "displayName": "Bruno Santos"
+      },
+      {
+        "id": "d467dfdc-3ad0-4ec6-adc7-73efb410e19d",
+        "userPrincipalName": "greta.vogel@azpilot.onmicrosoft.com",
+        "displayName": "Greta Vogel"
+      },
+      {
+        "id": "5dfbe92c-dc18-4b59-8e11-532d092e9998",
+        "userPrincipalName": "dmitri.petrov@azpilot.onmicrosoft.com",
+        "displayName": "Dmitri Petrov"
+      },
+      {
+        "id": "eb7428a4-5468-4097-bed3-5742137c5262",
+        "userPrincipalName": "beatrix.dahl@azpilot.onmicrosoft.com",
+        "displayName": "Beatrix Dahl"
+      }
+    ]
+  },
+  {
+    "id": "cb8b893c-ac7f-45ea-a6e5-32de76a19de8",
+    "deletedDateTime": null,
+    "classification": null,
+    "createdDateTime": "2024-08-11T00:00:00Z",
+    "description": null,
+    "displayName": "Webshop Squad",
+    "expirationDateTime": null,
+    "groupTypes": [
+      "Unified"
+    ],
+    "isAssignableToRole": false,
+    "mail": "webshopsquad@azpilot.onmicrosoft.com",
+    "mailEnabled": true,
+    "mailNickname": "webshopsquad",
+    "membershipRule": null,
+    "membershipRuleProcessingState": null,
+    "securityEnabled": false,
+    "visibility": "Private",
+    "Owners": [
+      {
+        "id": "0b5c964c-a4e7-462a-96dd-b7fcac5ec84a",
+        "userPrincipalName": "hana.olsen@azpilot.onmicrosoft.com",
+        "displayName": "Hana Olsen"
+      },
+      {
+        "id": "295d8024-36a6-4425-917e-1b92cabdd602",
+        "userPrincipalName": "isla.vogel@azpilot.onmicrosoft.com",
+        "displayName": "Isla Vogel"
+      }
+    ],
+    "Members": [
+      {
+        "id": "379df721-cbc2-41c5-b95d-280d648d4780",
+        "userPrincipalName": "lucia.thorsen@azpilot.onmicrosoft.com",
+        "displayName": "Lucia Thorsen"
+      },
+      {
+        "id": "295d8024-36a6-4425-917e-1b92cabdd602",
+        "userPrincipalName": "isla.vogel@azpilot.onmicrosoft.com",
+        "displayName": "Isla Vogel"
+      },
+      {
+        "id": "d321b663-25f0-4775-9e4d-52699d765a0b",
+        "userPrincipalName": "gabriel.stein@azpilot.onmicrosoft.com",
+        "displayName": "Gabriel Stein"
+      },
+      {
+        "id": "da8d51eb-96d0-45c0-8646-2fdcad860d6e",
+        "userPrincipalName": "maja.jensen@azpilot.onmicrosoft.com",
+        "displayName": "Maja Jensen"
+      },
+      {
+        "id": "2661a51b-497f-45a1-8c99-d948fa53f7b4",
+        "userPrincipalName": "uma.lindqvist@azpilot.onmicrosoft.com",
+        "displayName": "Uma Lindqvist"
+      },
+      {
+        "id": "f0fa2087-8c2f-4e02-83a1-1e4b6ce49ce5",
+        "userPrincipalName": "karolina.bianchi@azpilot.onmicrosoft.com",
+        "displayName": "Karolina Bianchi"
+      },
+      {
+        "id": "d91c67b5-1c1b-4cf8-9323-c4007a57ab40",
+        "userPrincipalName": "camille.nowicki@azpilot.onmicrosoft.com",
+        "displayName": "Camille Nowicki"
+      },
+      {
+        "id": "c694a383-bb03-40ae-9311-800fb0bcab88",
+        "userPrincipalName": "uma.zielinski@azpilot.onmicrosoft.com",
+        "displayName": "Uma Zielinski"
+      },
+      {
+        "id": "45822152-cae8-421e-ba1a-1f45a44dc4fb",
+        "userPrincipalName": "nadia.stein@azpilot.onmicrosoft.com",
+        "displayName": "Nadia Stein"
+      },
+      {
+        "id": "ea166a9b-b08d-4016-884e-4db150430161",
+        "userPrincipalName": "dmitri.bergstrom@azpilot.onmicrosoft.com",
+        "displayName": "Dmitri Bergstrom"
+      }
+    ]
+  },
+  {
+    "id": "21a49d92-93a3-4b80-9bc7-c1ae9f1fff1f",
+    "deletedDateTime": null,
+    "classification": null,
+    "createdDateTime": "2026-04-21T00:00:00Z",
+    "description": null,
+    "displayName": "ERP Rollout",
+    "expirationDateTime": null,
+    "groupTypes": [],
+    "isAssignableToRole": false,
+    "mail": "erprollout@azpilot.onmicrosoft.com",
+    "mailEnabled": true,
+    "mailNickname": "erprollout",
+    "membershipRule": null,
+    "membershipRuleProcessingState": null,
+    "securityEnabled": false,
+    "visibility": "Private",
+    "Owners": [
+      {
+        "id": "648973c1-e700-4623-ac7e-eee72e2ac65b",
+        "userPrincipalName": "amara.hoffmann@azpilot.onmicrosoft.com",
+        "displayName": "Amara Hoffmann"
+      },
+      {
+        "id": "69832856-f4e9-4073-8db0-f8aabd29a9a8",
+        "userPrincipalName": "mei.jensen@azpilot.onmicrosoft.com",
+        "displayName": "Mei Jensen"
+      }
+    ],
+    "Members": [
+      {
+        "id": "c6a5c3ef-6cce-4e55-85a7-051224b01d3c",
+        "userPrincipalName": "camille.albrecht@azpilot.onmicrosoft.com",
+        "displayName": "Camille Albrecht"
+      },
+      {
+        "id": "4747d219-c7ef-4d48-87dd-8fe8d5097239",
+        "userPrincipalName": "sofia.zielinski@azpilot.onmicrosoft.com",
+        "displayName": "Sofia Zielinski"
+      },
+      {
+        "id": "7aa4cf26-0b2b-469d-a7af-890802b1f131",
+        "userPrincipalName": "amara.vogel@azpilot.onmicrosoft.com",
+        "displayName": "Amara Vogel"
+      },
+      {
+        "id": "4e4f448b-fd7e-4040-bba3-65213cef8ca5",
+        "userPrincipalName": "sofia.kruger@azpilot.onmicrosoft.com",
+        "displayName": "Sofia Kruger"
+      },
+      {
+        "id": "b19c5226-b8f9-4908-b511-020b0047fa83",
+        "userPrincipalName": "arjun.novak@azpilot.onmicrosoft.com",
+        "displayName": "Arjun Novak"
+      },
+      {
+        "id": "9672049b-28eb-46e1-9769-6f8d3ff085a0",
+        "userPrincipalName": "isla.quinn@azpilot.onmicrosoft.com",
+        "displayName": "Isla Quinn"
+      }
+    ]
+  },
+  {
+    "id": "1a7fdd58-7492-4aed-baed-2d4bad055ca9",
+    "deletedDateTime": null,
+    "classification": null,
+    "createdDateTime": "2026-07-09T00:00:00Z",
+    "description": null,
+    "displayName": "Data Platform Guild",
+    "expirationDateTime": null,
+    "groupTypes": [
+      "Unified"
+    ],
+    "isAssignableToRole": false,
+    "mail": "dataplatformguild@azpilot.onmicrosoft.com",
+    "mailEnabled": true,
+    "mailNickname": "dataplatformguild",
+    "membershipRule": null,
+    "membershipRuleProcessingState": null,
+    "securityEnabled": false,
+    "visibility": "Private",
+    "Owners": [
+      {
+        "id": "cc832163-2fae-4a6b-82f4-35c1cb7b5bf9",
+        "userPrincipalName": "julia.jensen@azpilot.onmicrosoft.com",
+        "displayName": "Julia Jensen"
+      }
+    ],
+    "Members": [
+      {
+        "id": "922890f9-d061-4374-bed5-b754ef5e7405",
+        "userPrincipalName": "chiara.kowalczyk@azpilot.onmicrosoft.com",
+        "displayName": "Chiara Kowalczyk"
+      },
+      {
+        "id": "c6a5c3ef-6cce-4e55-85a7-051224b01d3c",
+        "userPrincipalName": "camille.albrecht@azpilot.onmicrosoft.com",
+        "displayName": "Camille Albrecht"
+      },
+      {
+        "id": "f9717284-229c-42c1-ab79-d6a9e9a2e633",
+        "userPrincipalName": "karolina.demir@azpilot.onmicrosoft.com",
+        "displayName": "Karolina Demir"
+      },
+      {
+        "id": "b7b8c2da-ce50-4629-abeb-7ce6a8f91446",
+        "userPrincipalName": "anya.fontaine@azpilot.onmicrosoft.com",
+        "displayName": "Anya Fontaine"
+      },
+      {
+        "id": "30493e26-0e33-4be8-ab5e-035fb68c41d9",
+        "userPrincipalName": "hana.okafor@azpilot.onmicrosoft.com",
+        "displayName": "Hana Okafor"
+      },
+      {
+        "id": "e9acc222-d8e8-4881-a848-9177c9d84893",
+        "userPrincipalName": "viktor.brandt@azpilot.onmicrosoft.com",
+        "displayName": "Viktor Brandt"
+      },
+      {
+        "id": "3a76a84a-081d-47fb-af4a-7c006dd25477",
+        "userPrincipalName": "anya.stein@azpilot.onmicrosoft.com",
+        "displayName": "Anya Stein"
+      },
+      {
+        "id": "d5af7e19-d271-4bd3-93d1-943d89fe472f",
+        "userPrincipalName": "beatrix.cieslak@azpilot.onmicrosoft.com",
+        "displayName": "Beatrix Cieslak"
+      },
+      {
+        "id": "f770c7a7-068a-4c48-ac6f-daa50a0dfbff",
+        "userPrincipalName": "mei.novak@azpilot.onmicrosoft.com",
+        "displayName": "Mei Novak"
+      },
+      {
+        "id": "7aa4cf26-0b2b-469d-a7af-890802b1f131",
+        "userPrincipalName": "amara.vogel@azpilot.onmicrosoft.com",
+        "displayName": "Amara Vogel"
+      }
+    ]
+  },
+  {
+    "id": "20416081-a470-4948-84a2-324ac89d0450",
+    "deletedDateTime": null,
+    "classification": null,
+    "createdDateTime": "2026-05-17T00:00:00Z",
+    "description": null,
+    "displayName": "Store Operations",
+    "expirationDateTime": null,
+    "groupTypes": [
+      "Unified"
+    ],
+    "isAssignableToRole": false,
+    "mail": "storeoperations@azpilot.onmicrosoft.com",
+    "mailEnabled": true,
+    "mailNickname": "storeoperations",
+    "membershipRule": null,
+    "membershipRuleProcessingState": null,
+    "securityEnabled": false,
+    "visibility": "Private",
+    "Owners": [
+      {
+        "id": "a332ad81-9b52-4388-b330-b4694aaf8d04",
+        "userPrincipalName": "magnus.jankowski@azpilot.onmicrosoft.com",
+        "displayName": "Magnus Jankowski"
+      }
+    ],
+    "Members": [
+      {
+        "id": "cc832163-2fae-4a6b-82f4-35c1cb7b5bf9",
+        "userPrincipalName": "julia.jensen@azpilot.onmicrosoft.com",
+        "displayName": "Julia Jensen"
+      },
+      {
+        "id": "d4fb9f37-f241-4321-94dc-5c7d4c999edd",
+        "userPrincipalName": "kai.walker@azpilot.onmicrosoft.com",
+        "displayName": "Kai Walker"
+      },
+      {
+        "id": "320482fe-421b-4e80-be59-8530660056fa",
+        "userPrincipalName": "viktor.vogel@azpilot.onmicrosoft.com",
+        "displayName": "Viktor Vogel"
+      },
+      {
+        "id": "1c3a808c-6d8d-42b1-a183-43cd3a6e3dd0",
+        "userPrincipalName": "julia.hoffmann@azpilot.onmicrosoft.com",
+        "displayName": "Julia Hoffmann"
+      },
+      {
+        "id": "83b2a3b7-9669-4b4e-a059-43e21507195c",
+        "userPrincipalName": "arjun.grabowski@azpilot.onmicrosoft.com",
+        "displayName": "Arjun Grabowski"
+      },
+      {
+        "id": "5eebd8d1-b9e6-4f35-85c1-439e42db0525",
+        "userPrincipalName": "yusuf.marek@azpilot.onmicrosoft.com",
+        "displayName": "Yusuf Marek"
+      },
+      {
+        "id": "508c7c09-2944-4ba1-a920-1bb3b8be8bf1",
+        "userPrincipalName": "sofia.novak@azpilot.onmicrosoft.com",
+        "displayName": "Sofia Novak"
+      },
+      {
+        "id": "5dfafc31-ea51-4ddc-8cd2-31b142f5ce5e",
+        "userPrincipalName": "laila.ibrahim@azpilot.onmicrosoft.com",
+        "displayName": "Laila Ibrahim"
+      },
+      {
+        "id": "3991585b-652c-401b-9379-20828e09dd0f",
+        "userPrincipalName": "selin.haas@azpilot.onmicrosoft.com",
+        "displayName": "Selin Haas"
+      },
+      {
+        "id": "283bb7a8-cb9b-4369-b0a9-589727c62b8c",
+        "userPrincipalName": "mateusz.demir@azpilot.onmicrosoft.com",
+        "displayName": "Mateusz Demir"
+      }
+    ]
+  },
+  {
+    "id": "3b363262-3363-4dd6-bbea-1856d3b7c0c7",
+    "deletedDateTime": null,
+    "classification": null,
+    "createdDateTime": "2024-11-19T00:00:00Z",
+    "description": null,
+    "displayName": "Legal & Compliance",
+    "expirationDateTime": null,
+    "groupTypes": [
+      "Unified"
+    ],
+    "isAssignableToRole": false,
+    "mail": "legalcompliance@azpilot.onmicrosoft.com",
+    "mailEnabled": true,
+    "mailNickname": "legalcompliance",
+    "membershipRule": null,
+    "membershipRuleProcessingState": null,
+    "securityEnabled": false,
+    "visibility": "Private",
+    "Owners": [
+      {
+        "id": "5fb9c79a-a994-4e08-94de-bf7163c7d141",
+        "userPrincipalName": "elena.yilmaz@azpilot.onmicrosoft.com",
+        "displayName": "Elena Yilmaz"
+      }
+    ],
+    "Members": [
+      {
+        "id": "e59e1b20-a783-402d-9ce0-b9b386d986e4",
+        "userPrincipalName": "aiden.quinn@azpilot.onmicrosoft.com",
+        "displayName": "Aiden Quinn"
+      },
+      {
+        "id": "301f699c-b3e7-4ad5-b81e-a38ce4798709",
+        "userPrincipalName": "hana.sokolov@azpilot.onmicrosoft.com",
+        "displayName": "Hana Sokolov"
+      },
+      {
+        "id": "5cb74c31-b9da-49ad-b664-1b76a244fd35",
+        "userPrincipalName": "arjun.hoffmann@azpilot.onmicrosoft.com",
+        "displayName": "Arjun Hoffmann"
+      },
+      {
+        "id": "00574a63-7922-4422-aa95-c59f442da86e",
+        "userPrincipalName": "felix.jensen@azpilot.onmicrosoft.com",
+        "displayName": "Felix Jensen"
+      },
+      {
+        "id": "b7833e5c-ef82-47c0-bba6-c2f69760cbd1",
+        "userPrincipalName": "rhys.marek@azpilot.onmicrosoft.com",
+        "displayName": "Rhys Marek"
+      },
+      {
+        "id": "d1c64721-5835-4714-a063-247768f5d495",
+        "userPrincipalName": "oscar.okafor@azpilot.onmicrosoft.com",
+        "displayName": "Oscar Okafor"
+      },
+      {
+        "id": "648973c1-e700-4623-ac7e-eee72e2ac65b",
+        "userPrincipalName": "amara.hoffmann@azpilot.onmicrosoft.com",
+        "displayName": "Amara Hoffmann"
+      },
+      {
+        "id": "56aa0a3b-bef2-4d8a-8a52-641d01fd8238",
+        "userPrincipalName": "ingrid.kruger@azpilot.onmicrosoft.com",
+        "displayName": "Ingrid Kruger"
+      },
+      {
+        "id": "5dfafc31-ea51-4ddc-8cd2-31b142f5ce5e",
+        "userPrincipalName": "laila.ibrahim@azpilot.onmicrosoft.com",
+        "displayName": "Laila Ibrahim"
+      }
+    ]
+  },
+  {
+    "id": "21b84174-249a-46ff-8902-d4ba5be342cf",
+    "deletedDateTime": null,
+    "classification": null,
+    "createdDateTime": "2024-02-06T00:00:00Z",
+    "description": null,
+    "displayName": "Old Marketing Events",
+    "expirationDateTime": null,
+    "groupTypes": [],
+    "isAssignableToRole": false,
+    "mail": "oldmarketingevents@azpilot.onmicrosoft.com",
+    "mailEnabled": true,
+    "mailNickname": "oldmarketingevents",
+    "membershipRule": null,
+    "membershipRuleProcessingState": null,
+    "securityEnabled": false,
+    "visibility": "Private",
+    "Owners": [],
+    "Members": [
+      {
+        "id": "659bd78e-29df-42a0-b2dc-1dedcd8b6eb1",
+        "userPrincipalName": "beatrix.schaefer@azpilot.onmicrosoft.com",
+        "displayName": "Beatrix Schaefer"
+      },
+      {
+        "id": "da99e0f4-52fa-488c-b4fd-b1ea0efd2c25",
+        "userPrincipalName": "rhys.castillo@azpilot.onmicrosoft.com",
+        "displayName": "Rhys Castillo"
+      },
+      {
+        "id": "86dec57b-b88b-4ac9-affe-4cfa9c835905",
+        "userPrincipalName": "thea.sokolov@azpilot.onmicrosoft.com",
+        "displayName": "Thea Sokolov"
+      },
+      {
+        "id": "f770c7a7-068a-4c48-ac6f-daa50a0dfbff",
+        "userPrincipalName": "mei.novak@azpilot.onmicrosoft.com",
+        "displayName": "Mei Novak"
+      },
+      {
+        "id": "d4fb9f37-f241-4321-94dc-5c7d4c999edd",
+        "userPrincipalName": "kai.walker@azpilot.onmicrosoft.com",
+        "displayName": "Kai Walker"
+      },
+      {
+        "id": "9672049b-28eb-46e1-9769-6f8d3ff085a0",
+        "userPrincipalName": "isla.quinn@azpilot.onmicrosoft.com",
+        "displayName": "Isla Quinn"
+      },
+      {
+        "id": "77c6f14b-fec5-4cd9-bcf1-8bdd45797110",
+        "userPrincipalName": "henrik.svensson@azpilot.onmicrosoft.com",
+        "displayName": "Henrik Svensson"
+      },
+      {
+        "id": "408ebd1b-d6b3-4318-9be0-5e76bd96cfc2",
+        "userPrincipalName": "bruno.hoffmann@azpilot.onmicrosoft.com",
+        "displayName": "Bruno Hoffmann"
+      }
+    ]
+  },
+  {
+    "id": "e19f7ca8-e102-4e35-80ee-2b05a9bc2743",
+    "deletedDateTime": null,
+    "classification": null,
+    "createdDateTime": "2024-01-14T00:00:00Z",
+    "description": null,
+    "displayName": "Intranet Editors",
+    "expirationDateTime": null,
+    "groupTypes": [
+      "Unified"
+    ],
+    "isAssignableToRole": false,
+    "mail": "intraneteditors@azpilot.onmicrosoft.com",
+    "mailEnabled": true,
+    "mailNickname": "intraneteditors",
+    "membershipRule": null,
+    "membershipRuleProcessingState": null,
+    "securityEnabled": false,
+    "visibility": "Private",
+    "Owners": [],
+    "Members": [
+      {
+        "id": "bb4e8f66-aeaf-498b-8e02-3b5507948baa",
+        "userPrincipalName": "gabriel.okafor@azpilot.onmicrosoft.com",
+        "displayName": "Gabriel Okafor"
+      },
+      {
+        "id": "d321b663-25f0-4775-9e4d-52699d765a0b",
+        "userPrincipalName": "gabriel.stein@azpilot.onmicrosoft.com",
+        "displayName": "Gabriel Stein"
+      },
+      {
+        "id": "38d8253a-71bf-4247-bcdb-d1bcee8e556a",
+        "userPrincipalName": "maja.haas@azpilot.onmicrosoft.com",
+        "displayName": "Maja Haas"
+      },
+      {
+        "id": "47bf0716-4d70-4331-98a4-79a6ff427111",
+        "userPrincipalName": "carlos.pereira@azpilot.onmicrosoft.com",
+        "displayName": "Carlos Pereira"
+      },
+      {
+        "id": "f1bd2759-b783-4aaa-a844-31d779fd275c",
+        "userPrincipalName": "lars.vogel@azpilot.onmicrosoft.com",
+        "displayName": "Lars Vogel"
+      },
+      {
+        "id": "659bd78e-29df-42a0-b2dc-1dedcd8b6eb1",
+        "userPrincipalName": "beatrix.schaefer@azpilot.onmicrosoft.com",
+        "displayName": "Beatrix Schaefer"
+      },
+      {
+        "id": "30493e26-0e33-4be8-ab5e-035fb68c41d9",
+        "userPrincipalName": "hana.okafor@azpilot.onmicrosoft.com",
+        "displayName": "Hana Okafor"
+      },
+      {
+        "id": "f0fa2087-8c2f-4e02-83a1-1e4b6ce49ce5",
+        "userPrincipalName": "karolina.bianchi@azpilot.onmicrosoft.com",
+        "displayName": "Karolina Bianchi"
+      },
+      {
+        "id": "4f617f45-3ce9-4280-839e-3be2b0986a43",
+        "userPrincipalName": "maja.pereira@azpilot.onmicrosoft.com",
+        "displayName": "Maja Pereira"
+      },
+      {
+        "id": "83fb0a1a-0236-4999-83ee-e21c356ce7d0",
+        "userPrincipalName": "mila.tanaka@azpilot.onmicrosoft.com",
+        "displayName": "Mila Tanaka"
+      }
+    ]
+  },
+  {
+    "id": "a36a4efa-fe37-44d3-983e-47ee2206ee05",
+    "deletedDateTime": null,
+    "classification": null,
+    "createdDateTime": "2025-07-14T00:00:00Z",
+    "description": null,
+    "displayName": "Partner Collaboration",
+    "expirationDateTime": null,
+    "groupTypes": [
+      "Unified"
+    ],
+    "isAssignableToRole": false,
+    "mail": "partnercollaboration@azpilot.onmicrosoft.com",
+    "mailEnabled": true,
+    "mailNickname": "partnercollaboration",
+    "membershipRule": null,
+    "membershipRuleProcessingState": null,
+    "securityEnabled": false,
+    "visibility": "Private",
+    "Owners": [],
+    "Members": [
+      {
+        "id": "f0fa2087-8c2f-4e02-83a1-1e4b6ce49ce5",
+        "userPrincipalName": "karolina.bianchi@azpilot.onmicrosoft.com",
+        "displayName": "Karolina Bianchi"
+      },
+      {
+        "id": "d4fb9f37-f241-4321-94dc-5c7d4c999edd",
+        "userPrincipalName": "kai.walker@azpilot.onmicrosoft.com",
+        "displayName": "Kai Walker"
+      },
+      {
+        "id": "cc832163-2fae-4a6b-82f4-35c1cb7b5bf9",
+        "userPrincipalName": "julia.jensen@azpilot.onmicrosoft.com",
+        "displayName": "Julia Jensen"
+      },
+      {
+        "id": "b5eb4e4d-0e62-465f-9d2b-a1b8dbbc5bf0",
+        "userPrincipalName": "felix.sokolov@azpilot.onmicrosoft.com",
+        "displayName": "Felix Sokolov"
+      },
+      {
+        "id": "4e4f448b-fd7e-4040-bba3-65213cef8ca5",
+        "userPrincipalName": "sofia.kruger@azpilot.onmicrosoft.com",
+        "displayName": "Sofia Kruger"
+      },
+      {
+        "id": "379df721-cbc2-41c5-b95d-280d648d4780",
+        "userPrincipalName": "lucia.thorsen@azpilot.onmicrosoft.com",
+        "displayName": "Lucia Thorsen"
+      },
+      {
+        "id": "ea166a9b-b08d-4016-884e-4db150430161",
+        "userPrincipalName": "dmitri.bergstrom@azpilot.onmicrosoft.com",
+        "displayName": "Dmitri Bergstrom"
+      },
+      {
+        "id": "e59e1b20-a783-402d-9ce0-b9b386d986e4",
+        "userPrincipalName": "aiden.quinn@azpilot.onmicrosoft.com",
+        "displayName": "Aiden Quinn"
+      },
+      {
+        "id": "cb0d754e-9a16-4fd6-a903-93f4bf784418",
+        "userPrincipalName": "greta.olsen@azpilot.onmicrosoft.com",
+        "displayName": "Greta Olsen"
+      },
+      {
+        "id": "5fb9c79a-a994-4e08-94de-bf7163c7d141",
+        "userPrincipalName": "elena.yilmaz@azpilot.onmicrosoft.com",
+        "displayName": "Elena Yilmaz"
+      }
+    ]
+  },
+  {
+    "id": "8f9f27f0-c0a8-489f-a122-807eba456a7b",
+    "deletedDateTime": null,
+    "classification": null,
+    "createdDateTime": "2024-11-27T00:00:00Z",
+    "description": null,
+    "displayName": "dyn-all-engineers",
+    "expirationDateTime": null,
+    "groupTypes": [
+      "DynamicMembership"
+    ],
+    "isAssignableToRole": false,
+    "mail": null,
+    "mailEnabled": false,
+    "mailNickname": "dynallengineers",
+    "membershipRule": "(user.department -eq \"Engineering\") and (user.accountEnabled -eq true)",
+    "membershipRuleProcessingState": "On",
+    "securityEnabled": true,
+    "visibility": null,
+    "Owners": [],
+    "Members": []
+  }
+]

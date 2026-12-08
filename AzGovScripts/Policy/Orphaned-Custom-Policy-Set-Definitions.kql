@@ -1,0 +1,23 @@
+# Description: Custom policy set (initiative) definitions that are not assigned anywhere — tenant wide
+policyresources
+| where type =~ 'microsoft.authorization/policysetdefinitions'
+| where tostring(properties.policyType) =~ 'Custom'
+| extend defId = tolower(id)
+| join kind=leftouter (
+    policyresources
+    | where type =~ 'microsoft.authorization/policyassignments'
+    | summarize assignments = count() by defId = tolower(tostring(properties.policyDefinitionId))
+) on defId
+| where isnull(assignments)
+| extend DefinedAt = tostring(split(defId, '/providers/microsoft.authorization/')[0])
+| extend ScopeType = case(DefinedAt startswith '/providers/microsoft.management/managementgroups/', 'Management group',
+                          DefinedAt startswith '/subscriptions/', 'Subscription', 'Tenant')
+| project Name = name,
+          DisplayName = tostring(properties.displayName),
+          Category = tostring(properties.metadata.category),
+          PolicyCount = array_length(properties.policyDefinitions),
+          ScopeType, DefinedAt,
+          SubscriptionId = subscriptionId,
+          Description = tostring(properties.description),
+          SetDefinitionId = id
+| order by ScopeType asc, DisplayName asc

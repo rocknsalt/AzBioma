@@ -1,0 +1,58 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-slate-50 text-gray-900 antialiased;
+  }
+}
+
+@layer components {
+  .az-card {
+    @apply bg-white rounded-2xl border border-gray-100 shadow-sm;
+  }
+
+  .az-input {
+    @apply w-full border border-gray-200 rounded-xl px-3 py-2 text-sm focus:ring-2 focus:ring-az-500 focus:border-az-500 outline-none transition-colors;
+  }
+
+  .az-btn-primary {
+    @apply flex items-center gap-2 bg-az-600 text-white px-4 py-2 rounded-xl hover:bg-az-700 disabled:opacity-50 font-medium text-sm transition-colors;
+  }
+
+  .az-btn-outline {
+    @apply flex items-center gap-2 border border-gray-200 text-gray-600 px-4 py-2 rounded-xl hover:border-az-300 hover:text-az-700 disabled:opacity-50 text-sm transition-colors;
+  }
+
+  .az-section-title {
+    @apply text-xs font-semibold text-az-400 uppercase tracking-widest px-4 py-2;
+  }
+}
+
+/* Progress bar animation */
+@keyframes progress-stripe {
+  from { background-position: 40px 0; }
+  to   { background-position: 0 0; }
+}
+
+.progress-animated {
+  background-image: linear-gradient(
+    45deg,
+    rgba(255,255,255,.15) 25%,
+    transparent 25%,
+    transparent 50%,
+    rgba(255,255,255,.15) 50%,
+    rgba(255,255,255,.15) 75%,
+    transparent 75%,
+    transparent
+  );
+  background-size: 40px 40px;
+  animation: progress-stripe 1s linear infinite;
+}
+
+/* Scrollbar styling */
+::-webkit-scrollbar { width: 6px; height: 6px; }
+::-webkit-scrollbar-track { background: transparent; }
+::-webkit-scrollbar-thumb { background: #99f6e4; border-radius: 3px; }
+::-webkit-scrollbar-thumb:hover { background: #14b8a6; }

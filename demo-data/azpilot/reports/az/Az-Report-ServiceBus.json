@@ -1,0 +1,38 @@
+[
+  {
+    "SubscriptionName": "AzPilot-Prod",
+    "SubscriptionId": "52076f5a-975e-4668-8a0a-3bc2cc822bd8",
+    "Name": "sb-azpilot-prod-weu",
+    "ResourceGroup": "rg-integration-prod-weu-001",
+    "IncomingMsgs": 3326250,
+    "OutgoingMsgs": 3236441,
+    "AvgConnections": 38.1,
+    "SuccessfulReqs": 6562691,
+    "ThrottledReqs": 15,
+    "Status": "ACTIVE"
+  },
+  {
+    "SubscriptionName": "AzPilot-NonProd",
+    "SubscriptionId": "a60770d4-0ea5-487a-bf4d-9c9d9b3a7120",
+    "Name": "sb-azpilot-test-weu",
+    "ResourceGroup": "rg-integration-test-weu-001",
+    "IncomingMsgs": 29,
+    "OutgoingMsgs": 29,
+    "AvgConnections": 14.6,
+    "SuccessfulReqs": 58,
+    "ThrottledReqs": 0,
+    "Status": "LOW ACTIVITY"
+  },
+  {
+    "SubscriptionName": "AzPilot-Prod",
+    "SubscriptionId": "52076f5a-975e-4668-8a0a-3bc2cc822bd8",
+    "Name": "sb-legacy-biztalk-weu",
+    "ResourceGroup": "rg-integration-prod-weu-001",
+    "IncomingMsgs": 0,
+    "OutgoingMsgs": 0,
+    "AvgConnections": 0,
+    "SuccessfulReqs": 0,
+    "ThrottledReqs": 0,
+    "Status": "INACTIVE"
+  }
+]

@@ -1,0 +1,18 @@
+{
+  "@odata.type": "#microsoft.graph.x509CertificateAuthenticationMethodConfiguration",
+  "id": "X509Certificate",
+  "state": "disabled",
+  "includeTargets": [
+    {
+      "targetType": "group",
+      "id": "all_users",
+      "isRegistrationRequired": false
+    }
+  ],
+  "excludeTargets": [],
+  "certificateUserBindings": [],
+  "authenticationModeConfiguration": {
+    "x509CertificateAuthenticationDefaultMode": "x509CertificateSingleFactor",
+    "rules": []
+  }
+}

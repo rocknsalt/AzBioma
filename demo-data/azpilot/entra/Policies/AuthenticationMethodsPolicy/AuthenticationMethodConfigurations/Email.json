@@ -1,0 +1,14 @@
+{
+  "@odata.type": "#microsoft.graph.emailAuthenticationMethodConfiguration",
+  "id": "Email",
+  "state": "enabled",
+  "includeTargets": [
+    {
+      "targetType": "group",
+      "id": "all_users",
+      "isRegistrationRequired": false
+    }
+  ],
+  "excludeTargets": [],
+  "allowExternalIdLogin": true
+}

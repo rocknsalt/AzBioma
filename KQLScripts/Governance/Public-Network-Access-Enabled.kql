@@ -1,0 +1,17 @@
+# Description: Identify Storage Accounts and Key Vaults where public network access is enabled or not explicitly disabled
+Resources
+| where type in~ (
+    'microsoft.storage/storageaccounts',
+    'microsoft.keyvault/vaults'
+)
+| extend pna = tostring(properties.publicNetworkAccess)
+| where isempty(pna) or pna !~ 'Disabled'
+| project
+    subscriptionId,
+    resourceGroup,
+    name,
+    type,
+    location,
+    pna = iff(isempty(pna), 'Not set / default', pna),
+    sku = tostring(sku.name)
+| order by subscriptionId, resourceGroup, type, name

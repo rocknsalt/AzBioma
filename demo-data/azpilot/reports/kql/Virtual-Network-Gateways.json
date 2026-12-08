@@ -1,0 +1,51 @@
+[
+  {
+    "name": "vpng-legacy-site-neu-01",
+    "subscriptionId": "52076f5a-975e-4668-8a0a-3bc2cc822bd8",
+    "Resource": "/subscriptions/52076f5a-975e-4668-8a0a-3bc2cc822bd8/resourceGroups/rg-hub-network-prod-neu-001/providers/Microsoft.Network/virtualNetworkGateways/vpng-legacy-site-neu-01",
+    "resourceGroup": "rg-hub-network-prod-neu-001",
+    "location": "northeurope",
+    "GatewayType": "Vpn",
+    "SKU": "VpnGw1",
+    "Tier": "VpnGw1",
+    "tags": {
+      "Environment": "Shared",
+      "Application": "Hub Network",
+      "CostCenter": "CC-3946",
+      "Owner": "julia.jensen@azpilot.onmicrosoft.com"
+    },
+    "Details": {
+      "id": "/subscriptions/52076f5a-975e-4668-8a0a-3bc2cc822bd8/resourceGroups/rg-hub-network-prod-neu-001/providers/microsoft.network/virtualnetworkgateways/vpng-legacy-site-neu-01",
+      "name": "vpng-legacy-site-neu-01",
+      "type": "microsoft.network/virtualnetworkgateways",
+      "tenantId": "0b856d4f-eb2b-4721-9b7c-30788168d4f6",
+      "kind": "",
+      "location": "northeurope",
+      "resourceGroup": "rg-hub-network-prod-neu-001",
+      "subscriptionId": "52076f5a-975e-4668-8a0a-3bc2cc822bd8",
+      "managedBy": "",
+      "sku": null,
+      "plan": null,
+      "properties": {
+        "gatewayType": "Vpn",
+        "vpnType": "RouteBased",
+        "sku": {
+          "name": "VpnGw1",
+          "tier": "VpnGw1",
+          "capacity": 2
+        },
+        "activeActive": false,
+        "enableBgp": false
+      },
+      "tags": {
+        "Environment": "Shared",
+        "Application": "Hub Network",
+        "CostCenter": "CC-3946",
+        "Owner": "julia.jensen@azpilot.onmicrosoft.com"
+      },
+      "identity": null,
+      "zones": null,
+      "extendedLocation": null
+    }
+  }
+]

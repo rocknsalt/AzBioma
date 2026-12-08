@@ -1,0 +1,20 @@
+[
+  {
+    "name": "epool-data-dev-01",
+    "Resource": "/subscriptions/a60770d4-0ea5-487a-bf4d-9c9d9b3a7120/resourceGroups/rg-data-platform-dev-weu-001/providers/Microsoft.Sql/servers/sql-dp-dev-weu-01/elasticPools/epool-data-dev-01",
+    "resourceGroup": "rg-data-platform-dev-weu-001",
+    "location": "westeurope",
+    "subscriptionId": "a60770d4-0ea5-487a-bf4d-9c9d9b3a7120",
+    "tags": "{\"Environment\":\"Development\",\"Application\":\"Data Platform\",\"CostCenter\":\"CC-1478\",\"Owner\":\"farah.svensson@azpilot.onmicrosoft.com\"}",
+    "Details": "{\"id\":\"/subscriptions/a60770d4-0ea5-487a-bf4d-9c9d9b3a7120/resourceGroups/rg-data-platform-dev-weu-001/providers/microsoft.sql/servers/elasticpools/epool-data-dev-01\",\"name\":\"epool-data-dev-01\",\"type\":\"microsoft.sql/servers/elasticpools\",\"tenantId\":\"0b856d4f-eb2b-4721-9b7c-30788168d4f6\",\"kind\":\"\",\"location\":\"westeurope\",\"resourceGroup\":\"rg-data-platform-dev-weu-001\",\"subscriptionId\":\"a60770d4-0ea5-487a-bf4d-9c9d9b3a7120\",\"managedBy\":\"\",\"sku\":{\"name\":\"GP_Gen5\",\"tier\":\"GeneralPurpose\",\"family\":\"Gen5\",\"capacity\":2},\"plan\":null,\"properties\":{\"state\":\"Ready\",\"maxSizeBytes\":274877906944,\"perDatabaseSettings\":{\"minCapacity\":0,\"maxCapacity\":2},\"zoneRedundant\":false},\"tags\":{\"Environment\":\"Development\",\"Application\":\"Data Platform\",\"CostCenter\":\"CC-1478\",\"Owner\":\"farah.svensson@azpilot.onmicrosoft.com\"},\"identity\":null,\"zones\":null,\"extendedLocation\":null}"
+  },
+  {
+    "name": "epool-legacy-prod",
+    "Resource": "/subscriptions/52076f5a-975e-4668-8a0a-3bc2cc822bd8/resourceGroups/rg-erp-prod-weu-001/providers/Microsoft.Sql/servers/sql-erp-prod-weu-01/elasticPools/epool-legacy-prod",
+    "resourceGroup": "rg-erp-prod-weu-001",
+    "location": "westeurope",
+    "subscriptionId": "52076f5a-975e-4668-8a0a-3bc2cc822bd8",
+    "tags": "{\"Environment\":\"Production\",\"Application\":\"ERP\",\"CostCenter\":\"CC-1770\",\"Owner\":\"mei.jensen@azpilot.onmicrosoft.com\"}",
+    "Details": "{\"id\":\"/subscriptions/52076f5a-975e-4668-8a0a-3bc2cc822bd8/resourceGroups/rg-erp-prod-weu-001/providers/microsoft.sql/servers/elasticpools/epool-legacy-prod\",\"name\":\"epool-legacy-prod\",\"type\":\"microsoft.sql/servers/elasticpools\",\"tenantId\":\"0b856d4f-eb2b-4721-9b7c-30788168d4f6\",\"kind\":\"\",\"location\":\"westeurope\",\"resourceGroup\":\"rg-erp-prod-weu-001\",\"subscriptionId\":\"52076f5a-975e-4668-8a0a-3bc2cc822bd8\",\"managedBy\":\"\",\"sku\":{\"name\":\"GP_Gen5\",\"tier\":\"GeneralPurpose\",\"family\":\"Gen5\",\"capacity\":2},\"plan\":null,\"properties\":{\"state\":\"Ready\",\"maxSizeBytes\":274877906944,\"perDatabaseSettings\":{\"minCapacity\":0,\"maxCapacity\":2},\"zoneRedundant\":false},\"tags\":{\"Environment\":\"Production\",\"Application\":\"ERP\",\"CostCenter\":\"CC-1770\",\"Owner\":\"mei.jensen@azpilot.onmicrosoft.com\"},\"identity\":null,\"zones\":null,\"extendedLocation\":null}"
+  }
+]

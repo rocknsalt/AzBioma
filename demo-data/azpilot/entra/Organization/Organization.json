@@ -1,0 +1,65 @@
+[
+  {
+    "id": "0b856d4f-eb2b-4721-9b7c-30788168d4f6",
+    "deletedDateTime": null,
+    "businessPhones": [],
+    "city": "Amsterdam",
+    "country": "Netherlands",
+    "countryLetterCode": "NL",
+    "displayName": "AzPilot",
+    "isMultipleDataLocationsForServicesEnabled": null,
+    "marketingNotificationEmails": [],
+    "onPremisesLastSyncDateTime": null,
+    "onPremisesSyncEnabled": null,
+    "postalCode": "1011 AB",
+    "preferredLanguage": "en",
+    "securityComplianceNotificationMails": [],
+    "securityComplianceNotificationPhones": [],
+    "state": "NH",
+    "street": "Keizersgracht 123",
+    "technicalNotificationMails": [
+      "it-alerts@azpilot.onmicrosoft.com"
+    ],
+    "tenantType": "AAD",
+    "createdDateTime": "2022-10-14T00:00:00Z",
+    "directorySizeQuota": {
+      "used": 4263,
+      "total": 50000
+    },
+    "assignedPlans": [
+      {
+        "assignedDateTime": "2024-05-16T00:00:00Z",
+        "capabilityStatus": "Enabled",
+        "service": "exchange",
+        "servicePlanId": "eee48db3-0b9b-4657-aeb2-ee58c292608c"
+      },
+      {
+        "assignedDateTime": "2024-05-16T00:00:00Z",
+        "capabilityStatus": "Enabled",
+        "service": "MicrosoftOffice",
+        "servicePlanId": "98edb00e-52d1-4186-ad7f-d7ab3eabfcde"
+      }
+    ],
+    "provisionedPlans": [
+      {
+        "capabilityStatus": "Enabled",
+        "provisioningStatus": "Success",
+        "service": "exchange"
+      },
+      {
+        "capabilityStatus": "Enabled",
+        "provisioningStatus": "Success",
+        "service": "SharePoint"
+      }
+    ],
+    "verifiedDomains": [
+      {
+        "capabilities": "Email, OfficeCommunicationsOnline",
+        "isDefault": false,
+        "isInitial": true,
+        "name": "azpilot.onmicrosoft.com",
+        "type": "Managed"
+      }
+    ]
+  }
+]

@@ -1,0 +1,172 @@
+[
+  {
+    "DisplayName": "Amara Vogel",
+    "UserPrincipalName": "amara.vogel@azpilot.onmicrosoft.com",
+    "Department": "Human Resources",
+    "LastSignIn": "2025-09-23T00:00:00Z",
+    "DaysSinceSignIn": 405,
+    "LicenseCount": 1,
+    "Licenses": "SPE_E3",
+    "Status": "Inactive - License Waste"
+  },
+  {
+    "DisplayName": "Nils Andersson",
+    "UserPrincipalName": "nils.andersson@azpilot.onmicrosoft.com",
+    "Department": "Engineering",
+    "LastSignIn": null,
+    "DaysSinceSignIn": "Never",
+    "LicenseCount": 1,
+    "Licenses": "SPE_E5",
+    "Status": "Inactive - License Waste"
+  },
+  {
+    "DisplayName": "Hana Sokolov",
+    "UserPrincipalName": "hana.sokolov@azpilot.onmicrosoft.com",
+    "Department": "Operations",
+    "LastSignIn": "2026-06-26T00:00:00Z",
+    "DaysSinceSignIn": 129,
+    "LicenseCount": 1,
+    "Licenses": "SPE_E3",
+    "Status": "Inactive - License Waste"
+  },
+  {
+    "DisplayName": "Bruno Hoffmann",
+    "UserPrincipalName": "bruno.hoffmann@azpilot.onmicrosoft.com",
+    "Department": "Finance",
+    "LastSignIn": "2026-04-07T00:00:00Z",
+    "DaysSinceSignIn": 209,
+    "LicenseCount": 1,
+    "Licenses": "SPE_E3",
+    "Status": "Inactive - License Waste"
+  },
+  {
+    "DisplayName": "Viktor Albrecht",
+    "UserPrincipalName": "viktor.albrecht@azpilot.onmicrosoft.com",
+    "Department": "Sales",
+    "LastSignIn": "2025-11-05T00:00:00Z",
+    "DaysSinceSignIn": 362,
+    "LicenseCount": 1,
+    "Licenses": "SPE_E3",
+    "Status": "Inactive - License Waste"
+  },
+  {
+    "DisplayName": "Bruno Santos",
+    "UserPrincipalName": "bruno.santos@azpilot.onmicrosoft.com",
+    "Department": "Engineering",
+    "LastSignIn": "2026-03-16T00:00:00Z",
+    "DaysSinceSignIn": 231,
+    "LicenseCount": 1,
+    "Licenses": "SPE_E3",
+    "Status": "Inactive - License Waste"
+  },
+  {
+    "DisplayName": "Rania Lopez",
+    "UserPrincipalName": "rania.lopez@azpilot.onmicrosoft.com",
+    "Department": "Engineering",
+    "LastSignIn": "2026-05-14T00:00:00Z",
+    "DaysSinceSignIn": 172,
+    "LicenseCount": 2,
+    "Licenses": "SPE_E3; Microsoft_365_Copilot",
+    "Status": "Inactive - License Waste"
+  },
+  {
+    "DisplayName": "Chiara Kowalczyk",
+    "UserPrincipalName": "chiara.kowalczyk@azpilot.onmicrosoft.com",
+    "Department": "Retail Stores",
+    "LastSignIn": "2026-05-17T00:00:00Z",
+    "DaysSinceSignIn": 169,
+    "LicenseCount": 1,
+    "Licenses": "SPE_F1",
+    "Status": "Inactive - License Waste"
+  },
+  {
+    "DisplayName": "Hana Olsen",
+    "UserPrincipalName": "hana.olsen@azpilot.onmicrosoft.com",
+    "Department": "Human Resources",
+    "LastSignIn": "2026-07-11T00:00:00Z",
+    "DaysSinceSignIn": 114,
+    "LicenseCount": 1,
+    "Licenses": "SPE_E3",
+    "Status": "Inactive - License Waste"
+  },
+  {
+    "DisplayName": "Dmitri Bergstrom",
+    "UserPrincipalName": "dmitri.bergstrom@azpilot.onmicrosoft.com",
+    "Department": "Sales",
+    "LastSignIn": "2026-01-20T00:00:00Z",
+    "DaysSinceSignIn": 286,
+    "LicenseCount": 1,
+    "Licenses": "SPE_E3",
+    "Status": "Inactive - License Waste"
+  },
+  {
+    "DisplayName": "Camille Nowicki",
+    "UserPrincipalName": "camille.nowicki@azpilot.onmicrosoft.com",
+    "Department": "Marketing",
+    "LastSignIn": null,
+    "DaysSinceSignIn": "Never",
+    "LicenseCount": 3,
+    "Licenses": "SPE_E3; Microsoft_365_Copilot; AAD_PREMIUM",
+    "Status": "Inactive - License Waste"
+  },
+  {
+    "DisplayName": "Aiden Quinn",
+    "UserPrincipalName": "aiden.quinn@azpilot.onmicrosoft.com",
+    "Department": "Finance",
+    "LastSignIn": "2025-11-19T00:00:00Z",
+    "DaysSinceSignIn": 348,
+    "LicenseCount": 2,
+    "Licenses": "SPE_E5; POWER_BI_PRO",
+    "Status": "Inactive - License Waste"
+  },
+  {
+    "DisplayName": "Sofia Novak",
+    "UserPrincipalName": "sofia.novak@azpilot.onmicrosoft.com",
+    "Department": "Sales",
+    "LastSignIn": "2026-05-18T00:00:00Z",
+    "DaysSinceSignIn": 168,
+    "LicenseCount": 1,
+    "Licenses": "SPE_E5",
+    "Status": "Inactive - License Waste"
+  },
+  {
+    "DisplayName": "Dario Cieslak",
+    "UserPrincipalName": "dario.cieslak@azpilot.onmicrosoft.com",
+    "Department": "Finance",
+    "LastSignIn": null,
+    "DaysSinceSignIn": "Never",
+    "LicenseCount": 1,
+    "Licenses": "SPE_E3",
+    "Status": "Inactive - License Waste"
+  },
+  {
+    "DisplayName": "Sebastian Okafor",
+    "UserPrincipalName": "sebastian.okafor@azpilot.onmicrosoft.com",
+    "Department": "Engineering",
+    "LastSignIn": "2026-07-21T00:00:00Z",
+    "DaysSinceSignIn": 104,
+    "LicenseCount": 1,
+    "Licenses": "SPE_E3",
+    "Status": "Inactive - License Waste"
+  },
+  {
+    "DisplayName": "Hana Okafor",
+    "UserPrincipalName": "hana.okafor@azpilot.onmicrosoft.com",
+    "Department": "Marketing",
+    "LastSignIn": "2026-03-21T00:00:00Z",
+    "DaysSinceSignIn": 226,
+    "LicenseCount": 1,
+    "Licenses": "SPE_E5",
+    "Status": "Inactive - License Waste"
+  },
+  {
+    "DisplayName": "Selin Sokolov",
+    "UserPrincipalName": "selin.sokolov@azpilot.onmicrosoft.com",
+    "Department": "Engineering",
+    "LastSignIn": "2026-01-31T00:00:00Z",
+    "DaysSinceSignIn": 275,
+    "LicenseCount": 2,
+    "Licenses": "SPE_E3; Microsoft_365_Copilot",
+    "Status": "Inactive - License Waste"
+  }
+]

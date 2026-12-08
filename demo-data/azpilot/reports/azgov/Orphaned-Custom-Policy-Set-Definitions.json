@@ -1,0 +1,24 @@
+[
+  {
+    "Name": "azpilot-baseline-2022",
+    "DisplayName": "AzPilot baseline (2022)",
+    "Category": "Regulatory Compliance",
+    "PolicyCount": 38,
+    "ScopeType": "Management group",
+    "DefinedAt": "/providers/microsoft.management/managementgroups/mg-azpilot-root",
+    "SubscriptionId": "",
+    "Description": "",
+    "SetDefinitionId": "/providers/microsoft.management/managementgroups/mg-azpilot-root/providers/Microsoft.Authorization/policySetDefinitions/azpilot-baseline-2022"
+  },
+  {
+    "Name": "azpilot-network-hardening-wip",
+    "DisplayName": "Network hardening (work in progress)",
+    "Category": "Network",
+    "PolicyCount": 12,
+    "ScopeType": "Management group",
+    "DefinedAt": "/providers/microsoft.management/managementgroups/mg-azpilot-root",
+    "SubscriptionId": "",
+    "Description": "",
+    "SetDefinitionId": "/providers/microsoft.management/managementgroups/mg-azpilot-root/providers/Microsoft.Authorization/policySetDefinitions/azpilot-network-hardening-wip"
+  }
+]

@@ -1,0 +1,20 @@
+# Description: Find NSGs that have allow rule (check if a VM behind it has a public IP)
+Resources
+| where type =~ 'microsoft.network/networksecuritygroups'
+| mv-expand r = properties.securityRules
+| extend 
+    direction = tostring(r.properties.direction),
+    access = tostring(r.properties.access),
+    sourceSingle = tostring(r.properties.sourceAddressPrefix),
+    sourceMany = r.properties.sourceAddressPrefixes,
+    portSingle = tostring(r.properties.destinationPortRange),
+    portMany = r.properties.destinationPortRanges,
+    ruleName = tostring(r.name),
+    priority = toint(r.properties.priority)
+| where direction =~ 'Inbound' and access =~ 'Allow'
+| where sourceSingle in ('*', 'Internet', '0.0.0.0/0', 'Any', '::/0')
+    or sourceMany has_any ('*', 'Internet', '0.0.0.0/0', 'Any', '::/0')
+| where portSingle in ('22', '3389', '*')
+    or portMany has_any ('22', '3389', '*')
+| project subscriptionId, resourceGroup, nsg = name, ruleName, priority, sourceSingle, sourceMany, portSingle, portMany
+| order by subscriptionId, resourceGroup, nsg, priority

@@ -1,0 +1,30 @@
+[
+  {
+    "RoleName": "User Access Administrator",
+    "PrincipalId": "7c274e6e-4085-43a8-b82d-51afd2790a67",
+    "PrincipalType": "ServicePrincipal",
+    "PrincipalName": "azpilot-terraform-sp",
+    "PrincipalUPN": "",
+    "PrincipalAppId": "b789cc77-8933-4dc5-8fd1-13f55d80abf4",
+    "UserType": "",
+    "ScopeType": "Subscription",
+    "Scope": "/subscriptions/d33771c9-5553-4270-b587-4c70fa888e64",
+    "SubscriptionId": "d33771c9-5553-4270-b587-4c70fa888e64",
+    "CreatedOn": "2025-09-05T00:00:00.0000000Z",
+    "AssignmentId": "/subscriptions/d33771c9-5553-4270-b587-4c70fa888e64/providers/Microsoft.Authorization/roleAssignments/5bd99e39-0547-4dc1-a377-422c56f8ec4b"
+  },
+  {
+    "RoleName": "User Access Administrator",
+    "PrincipalId": "6b772fb6-b41d-4981-b546-1fdafe6eaaaa",
+    "PrincipalType": "User",
+    "PrincipalName": "Rhys Silva",
+    "PrincipalUPN": "rhys.silva@azpilot.onmicrosoft.com",
+    "PrincipalAppId": "",
+    "UserType": "Member",
+    "ScopeType": "Subscription",
+    "Scope": "/subscriptions/a60770d4-0ea5-487a-bf4d-9c9d9b3a7120",
+    "SubscriptionId": "a60770d4-0ea5-487a-bf4d-9c9d9b3a7120",
+    "CreatedOn": "2024-04-15T00:00:00.0000000Z",
+    "AssignmentId": "/subscriptions/a60770d4-0ea5-487a-bf4d-9c9d9b3a7120/providers/Microsoft.Authorization/roleAssignments/f5499f15-ac66-44f3-94c2-7674bf27d32b"
+  }
+]

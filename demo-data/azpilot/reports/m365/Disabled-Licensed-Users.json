@@ -1,0 +1,42 @@
+[
+  {
+    "DisplayName": "Olga Pereira",
+    "UserPrincipalName": "olga.pereira@azpilot.onmicrosoft.com",
+    "Department": "Warehouse",
+    "LastSignIn": "2026-05-19T00:00:00Z",
+    "DaysSinceLastSignIn": 167,
+    "LicenseCount": 1,
+    "Licenses": "Microsoft 365 F3",
+    "Status": "Disabled - License Waste"
+  },
+  {
+    "DisplayName": "Marco Zielinski",
+    "UserPrincipalName": "marco.zielinski@azpilot.onmicrosoft.com",
+    "Department": "Sales",
+    "LastSignIn": "2026-07-06T00:00:00Z",
+    "DaysSinceLastSignIn": 119,
+    "LicenseCount": 1,
+    "Licenses": "Microsoft 365 E3",
+    "Status": "Disabled - License Waste"
+  },
+  {
+    "DisplayName": "Felix Ibrahim",
+    "UserPrincipalName": "felix.ibrahim@azpilot.onmicrosoft.com",
+    "Department": "Warehouse",
+    "LastSignIn": "2026-10-04T00:00:00Z",
+    "DaysSinceLastSignIn": 29,
+    "LicenseCount": 1,
+    "Licenses": "Microsoft 365 F3",
+    "Status": "Disabled - License Waste"
+  },
+  {
+    "DisplayName": "Rania Santos",
+    "UserPrincipalName": "rania.santos@azpilot.onmicrosoft.com",
+    "Department": "Finance",
+    "LastSignIn": "2026-07-17T00:00:00Z",
+    "DaysSinceLastSignIn": 108,
+    "LicenseCount": 2,
+    "Licenses": "Microsoft 365 E5; Power BI Pro",
+    "Status": "Disabled - License Waste"
+  }
+]

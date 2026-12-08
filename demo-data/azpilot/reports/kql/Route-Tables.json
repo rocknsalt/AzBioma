@@ -1,0 +1,86 @@
+[
+  {
+    "name": "rt-spoke-legacy",
+    "subscriptionId": "52076f5a-975e-4668-8a0a-3bc2cc822bd8",
+    "Resource": "/subscriptions/52076f5a-975e-4668-8a0a-3bc2cc822bd8/resourceGroups/rg-hub-network-prod-weu-001/providers/Microsoft.Network/routeTables/rt-spoke-legacy",
+    "resourceGroup": "rg-hub-network-prod-weu-001",
+    "location": "westeurope",
+    "tags": {
+      "Environment": "Shared",
+      "Application": "Hub Network",
+      "CostCenter": "CC-3946",
+      "Owner": "gabriel.cieslak@azpilot.onmicrosoft.com"
+    },
+    "Details": {
+      "id": "/subscriptions/52076f5a-975e-4668-8a0a-3bc2cc822bd8/resourceGroups/rg-hub-network-prod-weu-001/providers/microsoft.network/routetables/rt-spoke-legacy",
+      "name": "rt-spoke-legacy",
+      "type": "microsoft.network/routetables",
+      "tenantId": "0b856d4f-eb2b-4721-9b7c-30788168d4f6",
+      "kind": "",
+      "location": "westeurope",
+      "resourceGroup": "rg-hub-network-prod-weu-001",
+      "subscriptionId": "52076f5a-975e-4668-8a0a-3bc2cc822bd8",
+      "managedBy": "",
+      "sku": null,
+      "plan": null,
+      "properties": {
+        "routes": [
+          {
+            "name": "to-fw",
+            "properties": {
+              "addressPrefix": "0.0.0.0/0",
+              "nextHopType": "VirtualAppliance"
+            }
+          }
+        ]
+      },
+      "tags": {
+        "Environment": "Shared",
+        "Application": "Hub Network",
+        "CostCenter": "CC-3946",
+        "Owner": "gabriel.cieslak@azpilot.onmicrosoft.com"
+      },
+      "identity": null,
+      "zones": null,
+      "extendedLocation": null
+    }
+  },
+  {
+    "name": "rt-poc-iot",
+    "subscriptionId": "a60770d4-0ea5-487a-bf4d-9c9d9b3a7120",
+    "Resource": "/subscriptions/a60770d4-0ea5-487a-bf4d-9c9d9b3a7120/resourceGroups/rg-poc-iot-neu-001/providers/Microsoft.Network/routeTables/rt-poc-iot",
+    "resourceGroup": "rg-poc-iot-neu-001",
+    "location": "northeurope",
+    "tags": {
+      "Environment": "Development",
+      "Application": "IoT Pilot",
+      "CostCenter": "CC-2944",
+      "Owner": "julia.jensen@azpilot.onmicrosoft.com"
+    },
+    "Details": {
+      "id": "/subscriptions/a60770d4-0ea5-487a-bf4d-9c9d9b3a7120/resourceGroups/rg-poc-iot-neu-001/providers/microsoft.network/routetables/rt-poc-iot",
+      "name": "rt-poc-iot",
+      "type": "microsoft.network/routetables",
+      "tenantId": "0b856d4f-eb2b-4721-9b7c-30788168d4f6",
+      "kind": "",
+      "location": "northeurope",
+      "resourceGroup": "rg-poc-iot-neu-001",
+      "subscriptionId": "a60770d4-0ea5-487a-bf4d-9c9d9b3a7120",
+      "managedBy": "",
+      "sku": null,
+      "plan": null,
+      "properties": {
+        "routes": []
+      },
+      "tags": {
+        "Environment": "Development",
+        "Application": "IoT Pilot",
+        "CostCenter": "CC-2944",
+        "Owner": "julia.jensen@azpilot.onmicrosoft.com"
+      },
+      "identity": null,
+      "zones": null,
+      "extendedLocation": null
+    }
+  }
+]

@@ -1,0 +1,13 @@
+# dependencies / build output
+node_modules/
+dist/
+# per-tenant secrets and customer data
+server/.*.enc.json
+server/data/
+server/logs/
+server/*.csv
+.env
+
+# generated static-demo artefacts (npm run build:demo)
+client/public-demo/
+client/dist-demo/

@@ -1,0 +1,222 @@
+[
+  {
+    "id": "0b856d4f-eb2b-4721-9b7c-30788168d4f6_05e9a617-0261-4cee-bb44-138d3ef5d965",
+    "capabilityStatus": "Enabled",
+    "consumedUnits": 59,
+    "skuId": "05e9a617-0261-4cee-bb44-138d3ef5d965",
+    "skuPartNumber": "SPE_E3",
+    "appliesTo": "User",
+    "prepaidUnits": {
+      "enabled": 67,
+      "suspended": 0,
+      "warning": 0,
+      "lockedOut": 0
+    },
+    "servicePlans": [
+      {
+        "servicePlanId": "8778c4b6-24e1-4b51-8f16-4fb838e72d33",
+        "servicePlanName": "SPE_E3_BASE",
+        "provisioningStatus": "Success",
+        "appliesTo": "User"
+      }
+    ]
+  },
+  {
+    "id": "0b856d4f-eb2b-4721-9b7c-30788168d4f6_06ebc4ee-1bb5-47dd-8120-11324bc54e06",
+    "capabilityStatus": "Enabled",
+    "consumedUnits": 39,
+    "skuId": "06ebc4ee-1bb5-47dd-8120-11324bc54e06",
+    "skuPartNumber": "SPE_E5",
+    "appliesTo": "User",
+    "prepaidUnits": {
+      "enabled": 42,
+      "suspended": 0,
+      "warning": 0,
+      "lockedOut": 0
+    },
+    "servicePlans": [
+      {
+        "servicePlanId": "9e19ab70-ea10-4894-bf39-83d87210d070",
+        "servicePlanName": "SPE_E5_BASE",
+        "provisioningStatus": "Success",
+        "appliesTo": "User"
+      }
+    ]
+  },
+  {
+    "id": "0b856d4f-eb2b-4721-9b7c-30788168d4f6_639dec6b-bb19-468b-871c-c5c441c4b0cb",
+    "capabilityStatus": "Enabled",
+    "consumedUnits": 14,
+    "skuId": "639dec6b-bb19-468b-871c-c5c441c4b0cb",
+    "skuPartNumber": "Microsoft_365_Copilot",
+    "appliesTo": "User",
+    "prepaidUnits": {
+      "enabled": 14,
+      "suspended": 0,
+      "warning": 0,
+      "lockedOut": 0
+    },
+    "servicePlans": [
+      {
+        "servicePlanId": "7cc90284-bc2e-4801-802f-5b1dd9ecd60c",
+        "servicePlanName": "Microsoft_365_Copilot_BASE",
+        "provisioningStatus": "Success",
+        "appliesTo": "User"
+      }
+    ]
+  },
+  {
+    "id": "0b856d4f-eb2b-4721-9b7c-30788168d4f6_66b55226-6b4f-492c-910c-a3b7a3c9d993",
+    "capabilityStatus": "Enabled",
+    "consumedUnits": 19,
+    "skuId": "66b55226-6b4f-492c-910c-a3b7a3c9d993",
+    "skuPartNumber": "SPE_F1",
+    "appliesTo": "User",
+    "prepaidUnits": {
+      "enabled": 25,
+      "suspended": 0,
+      "warning": 0,
+      "lockedOut": 0
+    },
+    "servicePlans": [
+      {
+        "servicePlanId": "13832f37-2070-4070-abbf-3622412e4ea6",
+        "servicePlanName": "SPE_F1_BASE",
+        "provisioningStatus": "Success",
+        "appliesTo": "User"
+      }
+    ]
+  },
+  {
+    "id": "0b856d4f-eb2b-4721-9b7c-30788168d4f6_f8a1db68-be16-40ed-86d5-cb42ce701560",
+    "capabilityStatus": "Enabled",
+    "consumedUnits": 10,
+    "skuId": "f8a1db68-be16-40ed-86d5-cb42ce701560",
+    "skuPartNumber": "POWER_BI_PRO",
+    "appliesTo": "User",
+    "prepaidUnits": {
+      "enabled": 14,
+      "suspended": 0,
+      "warning": 0,
+      "lockedOut": 0
+    },
+    "servicePlans": [
+      {
+        "servicePlanId": "0c682cd7-af8b-4f11-a348-021a6e3e1d21",
+        "servicePlanName": "POWER_BI_PRO_BASE",
+        "provisioningStatus": "Success",
+        "appliesTo": "User"
+      }
+    ]
+  },
+  {
+    "id": "0b856d4f-eb2b-4721-9b7c-30788168d4f6_84a661c4-e949-4bd2-a560-ed7766fcaf2b",
+    "capabilityStatus": "Enabled",
+    "consumedUnits": 19,
+    "skuId": "84a661c4-e949-4bd2-a560-ed7766fcaf2b",
+    "skuPartNumber": "AAD_PREMIUM_P2",
+    "appliesTo": "User",
+    "prepaidUnits": {
+      "enabled": 21,
+      "suspended": 0,
+      "warning": 0,
+      "lockedOut": 0
+    },
+    "servicePlans": [
+      {
+        "servicePlanId": "d834cefc-266d-43df-95a2-d25e55c5093a",
+        "servicePlanName": "AAD_PREMIUM_P2_BASE",
+        "provisioningStatus": "Success",
+        "appliesTo": "User"
+      }
+    ]
+  },
+  {
+    "id": "0b856d4f-eb2b-4721-9b7c-30788168d4f6_b05e124f-c7cc-45a0-a6aa-8cf78c946968",
+    "capabilityStatus": "Enabled",
+    "consumedUnits": 2,
+    "skuId": "b05e124f-c7cc-45a0-a6aa-8cf78c946968",
+    "skuPartNumber": "EMSPREMIUM",
+    "appliesTo": "User",
+    "prepaidUnits": {
+      "enabled": 5,
+      "suspended": 0,
+      "warning": 0,
+      "lockedOut": 0
+    },
+    "servicePlans": [
+      {
+        "servicePlanId": "c9709498-aeb2-4887-8bc0-0c4c8325e349",
+        "servicePlanName": "EMSPREMIUM_BASE",
+        "provisioningStatus": "Success",
+        "appliesTo": "User"
+      }
+    ]
+  },
+  {
+    "id": "0b856d4f-eb2b-4721-9b7c-30788168d4f6_c2273bd0-dff7-4215-9ef5-2c7bcfb06425",
+    "capabilityStatus": "Enabled",
+    "consumedUnits": 2,
+    "skuId": "c2273bd0-dff7-4215-9ef5-2c7bcfb06425",
+    "skuPartNumber": "OFFICESUBSCRIPTION",
+    "appliesTo": "User",
+    "prepaidUnits": {
+      "enabled": 5,
+      "suspended": 0,
+      "warning": 0,
+      "lockedOut": 0
+    },
+    "servicePlans": [
+      {
+        "servicePlanId": "ba980e2d-e2e5-4e83-9cc4-966680e9e188",
+        "servicePlanName": "OFFICESUBSCRIPTION_BASE",
+        "provisioningStatus": "Success",
+        "appliesTo": "User"
+      }
+    ]
+  },
+  {
+    "id": "0b856d4f-eb2b-4721-9b7c-30788168d4f6_4b9405b0-7788-4568-add1-99614e613b69",
+    "capabilityStatus": "Enabled",
+    "consumedUnits": 2,
+    "skuId": "4b9405b0-7788-4568-add1-99614e613b69",
+    "skuPartNumber": "EXCHANGESTANDARD",
+    "appliesTo": "User",
+    "prepaidUnits": {
+      "enabled": 6,
+      "suspended": 0,
+      "warning": 0,
+      "lockedOut": 0
+    },
+    "servicePlans": [
+      {
+        "servicePlanId": "0af9acbd-8348-4411-8075-6b4a9d73de3a",
+        "servicePlanName": "EXCHANGESTANDARD_BASE",
+        "provisioningStatus": "Success",
+        "appliesTo": "User"
+      }
+    ]
+  },
+  {
+    "id": "0b856d4f-eb2b-4721-9b7c-30788168d4f6_078d2b04-f1bd-4111-bbd4-b4b1b354cef4",
+    "capabilityStatus": "Enabled",
+    "consumedUnits": 1,
+    "skuId": "078d2b04-f1bd-4111-bbd4-b4b1b354cef4",
+    "skuPartNumber": "AAD_PREMIUM",
+    "appliesTo": "User",
+    "prepaidUnits": {
+      "enabled": 3,
+      "suspended": 0,
+      "warning": 0,
+      "lockedOut": 0
+    },
+    "servicePlans": [
+      {
+        "servicePlanId": "6c8af484-361a-4dd8-a256-181c7a2c23ad",
+        "servicePlanName": "AAD_PREMIUM_BASE",
+        "provisioningStatus": "Success",
+        "appliesTo": "User"
+      }
+    ]
+  }
+]

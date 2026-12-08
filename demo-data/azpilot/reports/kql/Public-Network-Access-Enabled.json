@@ -1,0 +1,155 @@
+[
+  {
+    "subscriptionId": "52076f5a-975e-4668-8a0a-3bc2cc822bd8",
+    "resourceGroup": "cloud-shell-storage-westeurope",
+    "name": "cs210032002e4f1a7b9",
+    "type": "microsoft.storage/storageaccounts",
+    "location": "westeurope",
+    "pna": "Enabled",
+    "sku": "Standard_LRS"
+  },
+  {
+    "subscriptionId": "a60770d4-0ea5-487a-bf4d-9c9d9b3a7120",
+    "resourceGroup": "rg-crm-dev-weu-001",
+    "name": "stcrmdevweu001",
+    "type": "microsoft.storage/storageaccounts",
+    "location": "westeurope",
+    "pna": "Not set / default",
+    "sku": "Standard_GRS"
+  },
+  {
+    "subscriptionId": "a60770d4-0ea5-487a-bf4d-9c9d9b3a7120",
+    "resourceGroup": "rg-devops-shared-weu-001",
+    "name": "kv-devops-weu-01",
+    "type": "microsoft.keyvault/vaults",
+    "location": "westeurope",
+    "pna": "Enabled",
+    "sku": "standard"
+  },
+  {
+    "subscriptionId": "a60770d4-0ea5-487a-bf4d-9c9d9b3a7120",
+    "resourceGroup": "rg-devops-shared-weu-001",
+    "name": "stdevopsartifactsweu001",
+    "type": "microsoft.storage/storageaccounts",
+    "location": "westeurope",
+    "pna": "Enabled",
+    "sku": "Standard_LRS"
+  },
+  {
+    "subscriptionId": "a60770d4-0ea5-487a-bf4d-9c9d9b3a7120",
+    "resourceGroup": "rg-erp-test-weu-001",
+    "name": "kv-erp-test-weu-01",
+    "type": "microsoft.keyvault/vaults",
+    "location": "westeurope",
+    "pna": "Enabled",
+    "sku": "standard"
+  },
+  {
+    "subscriptionId": "a60770d4-0ea5-487a-bf4d-9c9d9b3a7120",
+    "resourceGroup": "rg-erp-test-weu-001",
+    "name": "sterptestweu001",
+    "type": "microsoft.storage/storageaccounts",
+    "location": "westeurope",
+    "pna": "Enabled",
+    "sku": "Standard_GRS"
+  },
+  {
+    "subscriptionId": "a60770d4-0ea5-487a-bf4d-9c9d9b3a7120",
+    "resourceGroup": "rg-integration-test-weu-001",
+    "name": "stintegrationtestweu001",
+    "type": "microsoft.storage/storageaccounts",
+    "location": "westeurope",
+    "pna": "Not set / default",
+    "sku": "Standard_RAGRS"
+  },
+  {
+    "subscriptionId": "52076f5a-975e-4668-8a0a-3bc2cc822bd8",
+    "resourceGroup": "rg-monitoring-prod-weu-001",
+    "name": "stdiagprodweu001",
+    "type": "microsoft.storage/storageaccounts",
+    "location": "westeurope",
+    "pna": "Enabled",
+    "sku": "Standard_LRS"
+  },
+  {
+    "subscriptionId": "52076f5a-975e-4668-8a0a-3bc2cc822bd8",
+    "resourceGroup": "rg-monitoring-prod-weu-001",
+    "name": "stmonlogsprodweu001",
+    "type": "microsoft.storage/storageaccounts",
+    "location": "westeurope",
+    "pna": "Not set / default",
+    "sku": "Standard_LRS"
+  },
+  {
+    "subscriptionId": "a60770d4-0ea5-487a-bf4d-9c9d9b3a7120",
+    "resourceGroup": "rg-poc-iot-neu-001",
+    "name": "kv-poc-iot-neu-01",
+    "type": "microsoft.keyvault/vaults",
+    "location": "northeurope",
+    "pna": "Not set / default",
+    "sku": "standard"
+  },
+  {
+    "subscriptionId": "a60770d4-0ea5-487a-bf4d-9c9d9b3a7120",
+    "resourceGroup": "rg-poc-iot-neu-001",
+    "name": "stiotpocneu001",
+    "type": "microsoft.storage/storageaccounts",
+    "location": "northeurope",
+    "pna": "Enabled",
+    "sku": "Standard_GRS"
+  },
+  {
+    "subscriptionId": "52076f5a-975e-4668-8a0a-3bc2cc822bd8",
+    "resourceGroup": "rg-security-prod-weu-001",
+    "name": "kv-shared-prod-weu-01",
+    "type": "microsoft.keyvault/vaults",
+    "location": "westeurope",
+    "pna": "Not set / default",
+    "sku": "standard"
+  },
+  {
+    "subscriptionId": "a60770d4-0ea5-487a-bf4d-9c9d9b3a7120",
+    "resourceGroup": "rg-temp-migration-test",
+    "name": "stmigtestweu001",
+    "type": "microsoft.storage/storageaccounts",
+    "location": "westeurope",
+    "pna": "Enabled",
+    "sku": "Standard_GRS"
+  },
+  {
+    "subscriptionId": "52076f5a-975e-4668-8a0a-3bc2cc822bd8",
+    "resourceGroup": "rg-webshop-prod-weu-001",
+    "name": "stlegacyexport001",
+    "type": "microsoft.storage/storageaccounts",
+    "location": "westeurope",
+    "pna": "Enabled",
+    "sku": "Standard_GRS"
+  },
+  {
+    "subscriptionId": "52076f5a-975e-4668-8a0a-3bc2cc822bd8",
+    "resourceGroup": "rg-webshop-prod-weu-001",
+    "name": "stwebshopcdnprodweu001",
+    "type": "microsoft.storage/storageaccounts",
+    "location": "westeurope",
+    "pna": "Enabled",
+    "sku": "Standard_RAGRS"
+  },
+  {
+    "subscriptionId": "52076f5a-975e-4668-8a0a-3bc2cc822bd8",
+    "resourceGroup": "rg-webshop-prod-weu-001",
+    "name": "stwebshopprodweu001",
+    "type": "microsoft.storage/storageaccounts",
+    "location": "westeurope",
+    "pna": "Enabled",
+    "sku": "Standard_RAGRS"
+  },
+  {
+    "subscriptionId": "a60770d4-0ea5-487a-bf4d-9c9d9b3a7120",
+    "resourceGroup": "rg-webshop-test-weu-001",
+    "name": "stwebshoptestweu001",
+    "type": "microsoft.storage/storageaccounts",
+    "location": "westeurope",
+    "pna": "Enabled",
+    "sku": "Standard_RAGRS"
+  }
+]

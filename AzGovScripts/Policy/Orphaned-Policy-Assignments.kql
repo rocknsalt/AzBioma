@@ -1,0 +1,29 @@
+# Description: Policy assignments whose policy or policy set definition no longer exists (the assignment does nothing)
+# Post: verify-definition-missing
+// Built-in definitions live at tenant level (ids starting /providers/Microsoft.Authorization/) and always exist,
+// so only assignments of custom definitions are candidates. That also keeps the joined side small.
+// Resource Graph only lists what the Service Principal can read, so each candidate is confirmed with Azure
+// afterwards (the verify-definition-missing step).
+policyresources
+| where type =~ 'microsoft.authorization/policyassignments'
+| extend defId = tolower(tostring(properties.policyDefinitionId))
+| where defId !startswith '/providers/microsoft.authorization/'
+| join kind=leftouter (
+    policyresources
+    | where type in~ ('microsoft.authorization/policydefinitions', 'microsoft.authorization/policysetdefinitions')
+    | where tostring(properties.policyType) =~ 'Custom'
+    | project defId = tolower(id), found = 1
+) on defId
+| where isnull(found)
+| extend Scope = tostring(properties.scope)
+| extend ScopeType = case(tolower(Scope) startswith '/providers/microsoft.management/managementgroups/', 'Management group',
+                          tolower(Scope) matches regex '^/subscriptions/[^/]+$', 'Subscription',
+                          tolower(Scope) contains '/resourcegroups/', 'Resource group', 'Other')
+| project AssignmentName = name,
+          DisplayName = tostring(properties.displayName),
+          ScopeType, Scope,
+          SubscriptionId = subscriptionId,
+          EnforcementMode = tostring(properties.enforcementMode),
+          MissingDefinitionId = tostring(properties.policyDefinitionId),
+          AssignmentId = id
+| order by ScopeType asc, DisplayName asc

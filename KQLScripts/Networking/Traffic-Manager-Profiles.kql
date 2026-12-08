@@ -1,0 +1,6 @@
+# Description: Traffic Manager without endpoints.
+resources
+| where type == "microsoft.network/trafficmanagerprofiles"
+| where properties.endpoints == "[]"
+| extend Details = pack_all()
+| project name, subscriptionId, Resource=id, resourceGroup, location, tags, Details

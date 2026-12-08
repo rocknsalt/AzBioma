@@ -1,0 +1,26 @@
+[
+  {
+    "id": "microsoft-all-application-permissions",
+    "deletedDateTime": null,
+    "displayName": "All application permissions",
+    "description": "Includes all application permissions (app roles), for all APIs.",
+    "excludes": [],
+    "includes": []
+  },
+  {
+    "id": "microsoft-user-default-low",
+    "deletedDateTime": null,
+    "displayName": "Microsoft User Default Low",
+    "description": "Allows users to consent to low-impact permissions from verified publishers.",
+    "excludes": [],
+    "includes": []
+  },
+  {
+    "id": "microsoft-user-default-legacy",
+    "deletedDateTime": null,
+    "displayName": "Microsoft User Default Legacy",
+    "description": "Allows users to consent to all permissions that do not require admin consent.",
+    "excludes": [],
+    "includes": []
+  }
+]

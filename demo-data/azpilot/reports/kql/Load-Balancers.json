@@ -1,0 +1,45 @@
+[
+  {
+    "name": "lb-legacy-test",
+    "subscriptionId": "a60770d4-0ea5-487a-bf4d-9c9d9b3a7120",
+    "Resource": "/subscriptions/a60770d4-0ea5-487a-bf4d-9c9d9b3a7120/resourceGroups/rg-erp-test-weu-001/providers/Microsoft.Network/loadBalancers/lb-legacy-test",
+    "resourceGroup": "rg-erp-test-weu-001",
+    "location": "westeurope",
+    "Type": "Standard",
+    "tags": {
+      "Environment": "Staging",
+      "Application": "ERP",
+      "CostCenter": "CC-1770",
+      "Owner": "mei.jensen@azpilot.onmicrosoft.com"
+    },
+    "Details": {
+      "id": "/subscriptions/a60770d4-0ea5-487a-bf4d-9c9d9b3a7120/resourceGroups/rg-erp-test-weu-001/providers/microsoft.network/loadbalancers/lb-legacy-test",
+      "name": "lb-legacy-test",
+      "type": "microsoft.network/loadbalancers",
+      "tenantId": "0b856d4f-eb2b-4721-9b7c-30788168d4f6",
+      "kind": "",
+      "location": "westeurope",
+      "resourceGroup": "rg-erp-test-weu-001",
+      "subscriptionId": "a60770d4-0ea5-487a-bf4d-9c9d9b3a7120",
+      "managedBy": "",
+      "sku": {
+        "name": "Standard",
+        "tier": "Regional"
+      },
+      "plan": null,
+      "properties": {
+        "backendAddressPools": [],
+        "inboundNatRules": []
+      },
+      "tags": {
+        "Environment": "Staging",
+        "Application": "ERP",
+        "CostCenter": "CC-1770",
+        "Owner": "mei.jensen@azpilot.onmicrosoft.com"
+      },
+      "identity": null,
+      "zones": null,
+      "extendedLocation": null
+    }
+  }
+]

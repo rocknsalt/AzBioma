@@ -1,0 +1,53 @@
+[
+  {
+    "DisplayName": "Aiden Santos (Verdant)",
+    "UserPrincipalName": "aiden.santos_verdantaudit.example#EXT#@azpilot.onmicrosoft.com",
+    "Mail": "aiden.santos@verdantaudit.example",
+    "AccountEnabled": true,
+    "InvitationState": "Accepted",
+    "LicenseCount": 1,
+    "Licenses": "Microsoft 365 E3",
+    "SkuPartNumbers": "SPE_E3",
+    "LastSignIn": "2025-06-14",
+    "DaysSinceSignIn": 506,
+    "CreatedDateTime": "2026-05-24",
+    "PriceKnown": true,
+    "MonthlyCostEUR": 34.9,
+    "AnnualCostEUR": 418.8,
+    "Status": "INACTIVE"
+  },
+  {
+    "DisplayName": "Stefan Demir (Brightline)",
+    "UserPrincipalName": "stefan.demir_brightline-consulting.example#EXT#@azpilot.onmicrosoft.com",
+    "Mail": "stefan.demir@brightline-consulting.example",
+    "AccountEnabled": true,
+    "InvitationState": "Accepted",
+    "LicenseCount": 1,
+    "Licenses": "Microsoft 365 E3",
+    "SkuPartNumbers": "SPE_E3",
+    "LastSignIn": "2025-09-06",
+    "DaysSinceSignIn": 422,
+    "CreatedDateTime": "2024-10-19",
+    "PriceKnown": true,
+    "MonthlyCostEUR": 34.9,
+    "AnnualCostEUR": 418.8,
+    "Status": "INACTIVE"
+  },
+  {
+    "DisplayName": "Tomasz Jankowski (Northwind)",
+    "UserPrincipalName": "tomasz.jankowski_nwlogistics-partner.example#EXT#@azpilot.onmicrosoft.com",
+    "Mail": "tomasz.jankowski@nwlogistics-partner.example",
+    "AccountEnabled": true,
+    "InvitationState": "Accepted",
+    "LicenseCount": 1,
+    "Licenses": "Microsoft 365 E3",
+    "SkuPartNumbers": "SPE_E3",
+    "LastSignIn": "2026-10-31",
+    "DaysSinceSignIn": 2,
+    "CreatedDateTime": "2024-09-16",
+    "PriceKnown": true,
+    "MonthlyCostEUR": 34.9,
+    "AnnualCostEUR": 418.8,
+    "Status": "OVER-PROVISIONED"
+  }
+]

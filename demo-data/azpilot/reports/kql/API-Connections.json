@@ -1,0 +1,252 @@
+[
+  {
+    "name": "office365-1",
+    "displayName": "svc-integration@azpilot.onmicrosoft.com",
+    "apiType": "office365",
+    "status": "Connected",
+    "subscriptionId": "52076f5a-975e-4668-8a0a-3bc2cc822bd8",
+    "Resource": "/subscriptions/52076f5a-975e-4668-8a0a-3bc2cc822bd8/resourceGroups/rg-integration-prod-weu-001/providers/Microsoft.Web/connections/office365-1",
+    "resourceGroup": "rg-integration-prod-weu-001",
+    "location": "westeurope",
+    "tags": {
+      "Environment": "Production",
+      "Application": "Integration",
+      "CostCenter": "CC-1653",
+      "Owner": "mei.jensen@azpilot.onmicrosoft.com"
+    },
+    "Details": {
+      "id": "/subscriptions/52076f5a-975e-4668-8a0a-3bc2cc822bd8/resourceGroups/rg-integration-prod-weu-001/providers/Microsoft.Web/connections/office365-1",
+      "name": "office365-1",
+      "type": "microsoft.web/connections",
+      "tenantId": "0b856d4f-eb2b-4721-9b7c-30788168d4f6",
+      "kind": "V1",
+      "location": "westeurope",
+      "resourceGroup": "rg-integration-prod-weu-001",
+      "subscriptionId": "52076f5a-975e-4668-8a0a-3bc2cc822bd8",
+      "managedBy": "",
+      "sku": null,
+      "plan": null,
+      "properties": {
+        "displayName": "svc-integration@azpilot.onmicrosoft.com",
+        "api": {
+          "name": "office365",
+          "displayName": "office365",
+          "type": "Microsoft.Web/locations/managedApis"
+        },
+        "statuses": [
+          {
+            "status": "Connected"
+          }
+        ],
+        "testLinks": []
+      },
+      "tags": {
+        "Environment": "Production",
+        "Application": "Integration",
+        "CostCenter": "CC-1653",
+        "Owner": "mei.jensen@azpilot.onmicrosoft.com"
+      },
+      "identity": null,
+      "zones": null,
+      "extendedLocation": null
+    }
+  },
+  {
+    "name": "sql-3",
+    "displayName": "sql-erp-prod-weu-01",
+    "apiType": "sql",
+    "status": "Connected",
+    "subscriptionId": "52076f5a-975e-4668-8a0a-3bc2cc822bd8",
+    "Resource": "/subscriptions/52076f5a-975e-4668-8a0a-3bc2cc822bd8/resourceGroups/rg-integration-prod-weu-001/providers/Microsoft.Web/connections/sql-3",
+    "resourceGroup": "rg-integration-prod-weu-001",
+    "location": "westeurope",
+    "tags": {
+      "Environment": "Production",
+      "Application": "Integration",
+      "CostCenter": "CC-1653",
+      "Owner": "mei.jensen@azpilot.onmicrosoft.com"
+    },
+    "Details": {
+      "id": "/subscriptions/52076f5a-975e-4668-8a0a-3bc2cc822bd8/resourceGroups/rg-integration-prod-weu-001/providers/Microsoft.Web/connections/sql-3",
+      "name": "sql-3",
+      "type": "microsoft.web/connections",
+      "tenantId": "0b856d4f-eb2b-4721-9b7c-30788168d4f6",
+      "kind": "V1",
+      "location": "westeurope",
+      "resourceGroup": "rg-integration-prod-weu-001",
+      "subscriptionId": "52076f5a-975e-4668-8a0a-3bc2cc822bd8",
+      "managedBy": "",
+      "sku": null,
+      "plan": null,
+      "properties": {
+        "displayName": "sql-erp-prod-weu-01",
+        "api": {
+          "name": "sql",
+          "displayName": "sql",
+          "type": "Microsoft.Web/locations/managedApis"
+        },
+        "statuses": [
+          {
+            "status": "Connected"
+          }
+        ],
+        "testLinks": []
+      },
+      "tags": {
+        "Environment": "Production",
+        "Application": "Integration",
+        "CostCenter": "CC-1653",
+        "Owner": "mei.jensen@azpilot.onmicrosoft.com"
+      },
+      "identity": null,
+      "zones": null,
+      "extendedLocation": null
+    }
+  },
+  {
+    "name": "azureblob-2",
+    "displayName": "sterpprodweu001",
+    "apiType": "azureblob",
+    "status": "Connected",
+    "subscriptionId": "52076f5a-975e-4668-8a0a-3bc2cc822bd8",
+    "Resource": "/subscriptions/52076f5a-975e-4668-8a0a-3bc2cc822bd8/resourceGroups/rg-erp-prod-weu-001/providers/Microsoft.Web/connections/azureblob-2",
+    "resourceGroup": "rg-erp-prod-weu-001",
+    "location": "westeurope",
+    "tags": {
+      "Environment": "Production",
+      "Application": "ERP",
+      "CostCenter": "CC-1770",
+      "Owner": "mei.jensen@azpilot.onmicrosoft.com"
+    },
+    "Details": {
+      "id": "/subscriptions/52076f5a-975e-4668-8a0a-3bc2cc822bd8/resourceGroups/rg-erp-prod-weu-001/providers/Microsoft.Web/connections/azureblob-2",
+      "name": "azureblob-2",
+      "type": "microsoft.web/connections",
+      "tenantId": "0b856d4f-eb2b-4721-9b7c-30788168d4f6",
+      "kind": "V1",
+      "location": "westeurope",
+      "resourceGroup": "rg-erp-prod-weu-001",
+      "subscriptionId": "52076f5a-975e-4668-8a0a-3bc2cc822bd8",
+      "managedBy": "",
+      "sku": null,
+      "plan": null,
+      "properties": {
+        "displayName": "sterpprodweu001",
+        "api": {
+          "name": "azureblob",
+          "displayName": "azureblob",
+          "type": "Microsoft.Web/locations/managedApis"
+        },
+        "statuses": [
+          {
+            "status": "Connected"
+          }
+        ],
+        "testLinks": []
+      },
+      "tags": {
+        "Environment": "Production",
+        "Application": "ERP",
+        "CostCenter": "CC-1770",
+        "Owner": "mei.jensen@azpilot.onmicrosoft.com"
+      },
+      "identity": null,
+      "zones": null,
+      "extendedLocation": null
+    }
+  },
+  {
+    "name": "twitter",
+    "displayName": "twitter-sentiment-poc",
+    "apiType": "twitter",
+    "status": "Error",
+    "subscriptionId": "d33771c9-5553-4270-b587-4c70fa888e64",
+    "Resource": "/subscriptions/d33771c9-5553-4270-b587-4c70fa888e64/resourceGroups/rg-test-1/providers/Microsoft.Web/connections/twitter",
+    "resourceGroup": "rg-test-1",
+    "location": "westeurope",
+    "tags": null,
+    "Details": {
+      "id": "/subscriptions/d33771c9-5553-4270-b587-4c70fa888e64/resourceGroups/rg-test-1/providers/Microsoft.Web/connections/twitter",
+      "name": "twitter",
+      "type": "microsoft.web/connections",
+      "tenantId": "0b856d4f-eb2b-4721-9b7c-30788168d4f6",
+      "kind": "V1",
+      "location": "westeurope",
+      "resourceGroup": "rg-test-1",
+      "subscriptionId": "d33771c9-5553-4270-b587-4c70fa888e64",
+      "managedBy": "",
+      "sku": null,
+      "plan": null,
+      "properties": {
+        "displayName": "twitter-sentiment-poc",
+        "api": {
+          "name": "twitter",
+          "displayName": "twitter",
+          "type": "Microsoft.Web/locations/managedApis"
+        },
+        "statuses": [
+          {
+            "status": "Error"
+          }
+        ],
+        "testLinks": []
+      },
+      "tags": null,
+      "identity": null,
+      "zones": null,
+      "extendedLocation": null
+    }
+  },
+  {
+    "name": "sharepointonline-2",
+    "displayName": "HR SharePoint site",
+    "apiType": "sharepointonline",
+    "status": "Connected",
+    "subscriptionId": "52076f5a-975e-4668-8a0a-3bc2cc822bd8",
+    "Resource": "/subscriptions/52076f5a-975e-4668-8a0a-3bc2cc822bd8/resourceGroups/rg-hr-portal-prod-weu-001/providers/Microsoft.Web/connections/sharepointonline-2",
+    "resourceGroup": "rg-hr-portal-prod-weu-001",
+    "location": "westeurope",
+    "tags": {
+      "Environment": "Production",
+      "Application": "HR Portal",
+      "CostCenter": "CC-3226",
+      "Owner": "julia.jensen@azpilot.onmicrosoft.com"
+    },
+    "Details": {
+      "id": "/subscriptions/52076f5a-975e-4668-8a0a-3bc2cc822bd8/resourceGroups/rg-hr-portal-prod-weu-001/providers/Microsoft.Web/connections/sharepointonline-2",
+      "name": "sharepointonline-2",
+      "type": "microsoft.web/connections",
+      "tenantId": "0b856d4f-eb2b-4721-9b7c-30788168d4f6",
+      "kind": "V1",
+      "location": "westeurope",
+      "resourceGroup": "rg-hr-portal-prod-weu-001",
+      "subscriptionId": "52076f5a-975e-4668-8a0a-3bc2cc822bd8",
+      "managedBy": "",
+      "sku": null,
+      "plan": null,
+      "properties": {
+        "displayName": "HR SharePoint site",
+        "api": {
+          "name": "sharepointonline",
+          "displayName": "sharepointonline",
+          "type": "Microsoft.Web/locations/managedApis"
+        },
+        "statuses": [
+          {
+            "status": "Connected"
+          }
+        ],
+        "testLinks": []
+      },
+      "tags": {
+        "Environment": "Production",
+        "Application": "HR Portal",
+        "CostCenter": "CC-3226",
+        "Owner": "julia.jensen@azpilot.onmicrosoft.com"
+      },
+      "identity": null,
+      "zones": null,
+      "extendedLocation": null
+    }
+  }
+]

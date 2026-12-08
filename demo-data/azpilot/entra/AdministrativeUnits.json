@@ -1,0 +1,71 @@
+[
+  {
+    "id": "769aec58-a05a-41db-acfc-f37f1d46791f",
+    "displayName": "Warehouse & Retail",
+    "description": "Frontline staff, managed by regional helpdesk",
+    "isMemberManagementRestricted": false,
+    "membershipType": "dynamic",
+    "membershipRule": "(user.department -eq \"Warehouse\") or (user.department -eq \"Retail Stores\")",
+    "Members": [
+      {
+        "id": "5ecf9911-ec54-413e-9a74-5ee9f835dbc1"
+      },
+      {
+        "id": "659bd78e-29df-42a0-b2dc-1dedcd8b6eb1"
+      },
+      {
+        "id": "bb4e8f66-aeaf-498b-8e02-3b5507948baa"
+      },
+      {
+        "id": "a0489679-6be3-4d25-8dee-55497efa5bcc"
+      },
+      {
+        "id": "1d950f55-2923-44bf-a7e8-52978e0e3fac"
+      },
+      {
+        "id": "eacb478c-cc9b-45e2-815b-61e817ad5409"
+      },
+      {
+        "id": "3991585b-652c-401b-9379-20828e09dd0f"
+      },
+      {
+        "id": "eb7428a4-5468-4097-bed3-5742137c5262"
+      },
+      {
+        "id": "922890f9-d061-4374-bed5-b754ef5e7405"
+      },
+      {
+        "id": "6d64d92a-ee70-4e77-a4f8-b9b577eb7ada"
+      },
+      {
+        "id": "bfdff868-03eb-41be-9c0e-309a6cb43fe4"
+      },
+      {
+        "id": "aed6b532-b885-448d-ac6c-6a467be6d925"
+      }
+    ],
+    "ScopedRoleMembers": [
+      {
+        "id": "a9ab1aeb-e6c3-4340-a9fb-b0684c5cce1d",
+        "roleId": "729827e3-9c14-49f7-bb1b-9608f156bbb8",
+        "roleMemberInfo": {
+          "id": "4747d219-c7ef-4d48-87dd-8fe8d5097239",
+          "userPrincipalName": "sofia.zielinski@azpilot.onmicrosoft.com",
+          "displayName": "Sofia Zielinski"
+        }
+      }
+    ],
+    "Extensions": []
+  },
+  {
+    "id": "ebc3dcde-3765-4cad-9c4f-a0dd002bc210",
+    "displayName": "Engineering",
+    "description": "",
+    "isMemberManagementRestricted": true,
+    "membershipType": null,
+    "membershipRule": null,
+    "Members": [],
+    "ScopedRoleMembers": [],
+    "Extensions": []
+  }
+]

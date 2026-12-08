@@ -1,0 +1,47 @@
+[
+  {
+    "DisplayName": "Viktor Brandt",
+    "UserPrincipalName": "viktor.brandt@azpilot.onmicrosoft.com",
+    "Department": "Operations",
+    "JobTitle": "Supply Chain Analyst",
+    "CreatedDateTime": "2025-07-02T00:00:00Z",
+    "AccountEnabled": true,
+    "LicenseCount": 0
+  },
+  {
+    "DisplayName": "Lars Lopez",
+    "UserPrincipalName": "lars.lopez@azpilot.onmicrosoft.com",
+    "Department": "Engineering",
+    "JobTitle": "DevOps Engineer",
+    "CreatedDateTime": "2023-05-16T00:00:00Z",
+    "AccountEnabled": true,
+    "LicenseCount": 0
+  },
+  {
+    "DisplayName": "Chiara Svensson",
+    "UserPrincipalName": "chiara.svensson@azpilot.onmicrosoft.com",
+    "Department": "Sales",
+    "JobTitle": "Solutions Consultant",
+    "CreatedDateTime": "2026-07-14T00:00:00Z",
+    "AccountEnabled": true,
+    "LicenseCount": 0
+  },
+  {
+    "DisplayName": "Nils Walker",
+    "UserPrincipalName": "nils.walker@azpilot.onmicrosoft.com",
+    "Department": "Sales",
+    "JobTitle": "Sales Manager",
+    "CreatedDateTime": "2023-12-22T00:00:00Z",
+    "AccountEnabled": true,
+    "LicenseCount": 0
+  },
+  {
+    "DisplayName": "Alicja Grabowski",
+    "UserPrincipalName": "alicja.grabowski@azpilot.onmicrosoft.com",
+    "Department": "Engineering",
+    "JobTitle": "Cloud Engineer",
+    "CreatedDateTime": "2022-12-08T00:00:00Z",
+    "AccountEnabled": true,
+    "LicenseCount": 0
+  }
+]

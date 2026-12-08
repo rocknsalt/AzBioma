@@ -1,0 +1,18 @@
+[
+  {
+    "RoleName": "Custom - Storage Key Reader",
+    "RoleGuid": "734c30db-5849-486f-9089-1a0cd02e8739",
+    "AssignableScopes": "/subscriptions/52076f5a-975e-4668-8a0a-3bc2cc822bd8",
+    "SubscriptionId": "52076f5a-975e-4668-8a0a-3bc2cc822bd8",
+    "Description": "List storage account keys.",
+    "RoleDefinitionId": "/subscriptions/52076f5a-975e-4668-8a0a-3bc2cc822bd8/providers/Microsoft.Authorization/roleDefinitions/6d92eb0e-ea56-475d-aca4-e6ca167e16bc"
+  },
+  {
+    "RoleName": "Custom - Webshop Deployer",
+    "RoleGuid": "538cf428-2fea-47ca-a5af-f8fb9f0a7b6d",
+    "AssignableScopes": "/subscriptions/52076f5a-975e-4668-8a0a-3bc2cc822bd8",
+    "SubscriptionId": "52076f5a-975e-4668-8a0a-3bc2cc822bd8",
+    "Description": "",
+    "RoleDefinitionId": "/subscriptions/52076f5a-975e-4668-8a0a-3bc2cc822bd8/providers/Microsoft.Authorization/roleDefinitions/4d02827d-5980-4e50-9e72-6a100ae491de"
+  }
+]

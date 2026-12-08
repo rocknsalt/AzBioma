@@ -1,0 +1,2926 @@
+{
+  "kql:Managed-Disks.kql": [
+    {
+      "runDate": "2026-09-14",
+      "rows": 7
+    },
+    {
+      "runDate": "2026-09-21",
+      "rows": 7
+    },
+    {
+      "runDate": "2026-09-28",
+      "rows": 6
+    },
+    {
+      "runDate": "2026-10-05",
+      "rows": 8
+    },
+    {
+      "runDate": "2026-10-12",
+      "rows": 8
+    },
+    {
+      "runDate": "2026-10-19",
+      "rows": 8
+    },
+    {
+      "runDate": "2026-10-26",
+      "rows": 8
+    },
+    {
+      "runDate": "2026-11-02",
+      "rows": 8
+    }
+  ],
+  "kql:Availability-Set.kql": [
+    {
+      "runDate": "2026-09-14",
+      "rows": 2
+    },
+    {
+      "runDate": "2026-09-21",
+      "rows": 2
+    },
+    {
+      "runDate": "2026-09-28",
+      "rows": 2
+    },
+    {
+      "runDate": "2026-10-05",
+      "rows": 2
+    },
+    {
+      "runDate": "2026-10-12",
+      "rows": 2
+    },
+    {
+      "runDate": "2026-10-19",
+      "rows": 2
+    },
+    {
+      "runDate": "2026-10-26",
+      "rows": 1
+    },
+    {
+      "runDate": "2026-11-02",
+      "rows": 1
+    }
+  ],
+  "kql:App-Service-Plans.kql": [
+    {
+      "runDate": "2026-09-14",
+      "rows": 4
+    },
+    {
+      "runDate": "2026-09-21",
+      "rows": 4
+    },
+    {
+      "runDate": "2026-09-28",
+      "rows": 4
+    },
+    {
+      "runDate": "2026-10-05",
+      "rows": 4
+    },
+    {
+      "runDate": "2026-10-12",
+      "rows": 4
+    },
+    {
+      "runDate": "2026-10-19",
+      "rows": 4
+    },
+    {
+      "runDate": "2026-10-26",
+      "rows": 4
+    },
+    {
+      "runDate": "2026-11-02",
+      "rows": 4
+    }
+  ],
+  "kql:API-Connections.kql": [
+    {
+      "runDate": "2026-09-14",
+      "rows": 7
+    },
+    {
+      "runDate": "2026-09-21",
+      "rows": 7
+    },
+    {
+      "runDate": "2026-09-28",
+      "rows": 7
+    },
+    {
+      "runDate": "2026-10-05",
+      "rows": 6
+    },
+    {
+      "runDate": "2026-10-12",
+      "rows": 6
+    },
+    {
+      "runDate": "2026-10-19",
+      "rows": 6
+    },
+    {
+      "runDate": "2026-10-26",
+      "rows": 6
+    },
+    {
+      "runDate": "2026-11-02",
+      "rows": 5
+    }
+  ],
+  "kql:Certificates.kql": [
+    {
+      "runDate": "2026-09-14",
+      "rows": 3
+    },
+    {
+      "runDate": "2026-09-21",
+      "rows": 3
+    },
+    {
+      "runDate": "2026-09-28",
+      "rows": 3
+    },
+    {
+      "runDate": "2026-10-05",
+      "rows": 3
+    },
+    {
+      "runDate": "2026-10-12",
+      "rows": 3
+    },
+    {
+      "runDate": "2026-10-19",
+      "rows": 3
+    },
+    {
+      "runDate": "2026-10-26",
+      "rows": 3
+    },
+    {
+      "runDate": "2026-11-02",
+      "rows": 3
+    }
+  ],
+  "kql:Public-Network-Access-Enabled.kql": [
+    {
+      "runDate": "2026-09-14",
+      "rows": 19
+    },
+    {
+      "runDate": "2026-09-21",
+      "rows": 19
+    },
+    {
+      "runDate": "2026-09-28",
+      "rows": 17
+    },
+    {
+      "runDate": "2026-10-05",
+      "rows": 17
+    },
+    {
+      "runDate": "2026-10-12",
+      "rows": 17
+    },
+    {
+      "runDate": "2026-10-19",
+      "rows": 15
+    },
+    {
+      "runDate": "2026-10-26",
+      "rows": 17
+    },
+    {
+      "runDate": "2026-11-02",
+      "rows": 17
+    }
+  ],
+  "kql:SQL-elastic-pool.kql": [
+    {
+      "runDate": "2026-09-14",
+      "rows": 2
+    },
+    {
+      "runDate": "2026-09-21",
+      "rows": 2
+    },
+    {
+      "runDate": "2026-09-28",
+      "rows": 2
+    },
+    {
+      "runDate": "2026-10-05",
+      "rows": 2
+    },
+    {
+      "runDate": "2026-10-12",
+      "rows": 2
+    },
+    {
+      "runDate": "2026-10-19",
+      "rows": 2
+    },
+    {
+      "runDate": "2026-10-26",
+      "rows": 2
+    },
+    {
+      "runDate": "2026-11-02",
+      "rows": 2
+    }
+  ],
+  "kql:Network-Security-Groups.kql": [
+    {
+      "runDate": "2026-09-14",
+      "rows": 4
+    },
+    {
+      "runDate": "2026-09-21",
+      "rows": 4
+    },
+    {
+      "runDate": "2026-09-28",
+      "rows": 4
+    },
+    {
+      "runDate": "2026-10-05",
+      "rows": 4
+    },
+    {
+      "runDate": "2026-10-12",
+      "rows": 4
+    },
+    {
+      "runDate": "2026-10-19",
+      "rows": 4
+    },
+    {
+      "runDate": "2026-10-26",
+      "rows": 3
+    },
+    {
+      "runDate": "2026-11-02",
+      "rows": 3
+    }
+  ],
+  "kql:Exposed-Internet-Ports.kql": [
+    {
+      "runDate": "2026-09-14",
+      "rows": 3
+    },
+    {
+      "runDate": "2026-09-21",
+      "rows": 3
+    },
+    {
+      "runDate": "2026-09-28",
+      "rows": 3
+    },
+    {
+      "runDate": "2026-10-05",
+      "rows": 3
+    },
+    {
+      "runDate": "2026-10-12",
+      "rows": 3
+    },
+    {
+      "runDate": "2026-10-19",
+      "rows": 3
+    },
+    {
+      "runDate": "2026-10-26",
+      "rows": 3
+    },
+    {
+      "runDate": "2026-11-02",
+      "rows": 3
+    }
+  ],
+  "kql:Network-Interfaces.kql": [
+    {
+      "runDate": "2026-09-14",
+      "rows": 4
+    },
+    {
+      "runDate": "2026-09-21",
+      "rows": 4
+    },
+    {
+      "runDate": "2026-09-28",
+      "rows": 3
+    },
+    {
+      "runDate": "2026-10-05",
+      "rows": 3
+    },
+    {
+      "runDate": "2026-10-12",
+      "rows": 3
+    },
+    {
+      "runDate": "2026-10-19",
+      "rows": 3
+    },
+    {
+      "runDate": "2026-10-26",
+      "rows": 2
+    },
+    {
+      "runDate": "2026-11-02",
+      "rows": 4
+    }
+  ],
+  "kql:Public-IPs.kql": [
+    {
+      "runDate": "2026-09-14",
+      "rows": 3
+    },
+    {
+      "runDate": "2026-09-21",
+      "rows": 3
+    },
+    {
+      "runDate": "2026-09-28",
+      "rows": 4
+    },
+    {
+      "runDate": "2026-10-05",
+      "rows": 4
+    },
+    {
+      "runDate": "2026-10-12",
+      "rows": 4
+    },
+    {
+      "runDate": "2026-10-19",
+      "rows": 4
+    },
+    {
+      "runDate": "2026-10-26",
+      "rows": 4
+    },
+    {
+      "runDate": "2026-11-02",
+      "rows": 4
+    }
+  ],
+  "kql:Public-IP-Info.kql": [
+    {
+      "runDate": "2026-09-14",
+      "rows": 2
+    },
+    {
+      "runDate": "2026-09-21",
+      "rows": 2
+    },
+    {
+      "runDate": "2026-09-28",
+      "rows": 2
+    },
+    {
+      "runDate": "2026-10-05",
+      "rows": 2
+    },
+    {
+      "runDate": "2026-10-12",
+      "rows": 2
+    },
+    {
+      "runDate": "2026-10-19",
+      "rows": 2
+    },
+    {
+      "runDate": "2026-10-26",
+      "rows": 2
+    },
+    {
+      "runDate": "2026-11-02",
+      "rows": 2
+    }
+  ],
+  "kql:Virtual-Network-Gateways.kql": [
+    {
+      "runDate": "2026-09-14",
+      "rows": 1
+    },
+    {
+      "runDate": "2026-09-21",
+      "rows": 1
+    },
+    {
+      "runDate": "2026-09-28",
+      "rows": 1
+    },
+    {
+      "runDate": "2026-10-05",
+      "rows": 1
+    },
+    {
+      "runDate": "2026-10-12",
+      "rows": 1
+    },
+    {
+      "runDate": "2026-10-19",
+      "rows": 1
+    },
+    {
+      "runDate": "2026-10-26",
+      "rows": 1
+    },
+    {
+      "runDate": "2026-11-02",
+      "rows": 1
+    }
+  ],
+  "kql:Application-Gateways.kql": [
+    {
+      "runDate": "2026-09-14",
+      "rows": 1
+    },
+    {
+      "runDate": "2026-09-21",
+      "rows": 1
+    },
+    {
+      "runDate": "2026-09-28",
+      "rows": 1
+    },
+    {
+      "runDate": "2026-10-05",
+      "rows": 1
+    },
+    {
+      "runDate": "2026-10-12",
+      "rows": 1
+    },
+    {
+      "runDate": "2026-10-19",
+      "rows": 1
+    },
+    {
+      "runDate": "2026-10-26",
+      "rows": 1
+    },
+    {
+      "runDate": "2026-11-02",
+      "rows": 1
+    }
+  ],
+  "kql:DDoS-Protections.kql": [
+    {
+      "runDate": "2026-09-14",
+      "rows": 1
+    },
+    {
+      "runDate": "2026-09-21",
+      "rows": 1
+    },
+    {
+      "runDate": "2026-09-28",
+      "rows": 1
+    },
+    {
+      "runDate": "2026-10-05",
+      "rows": 1
+    },
+    {
+      "runDate": "2026-10-12",
+      "rows": 1
+    },
+    {
+      "runDate": "2026-10-19",
+      "rows": 1
+    },
+    {
+      "runDate": "2026-10-26",
+      "rows": 1
+    },
+    {
+      "runDate": "2026-11-02",
+      "rows": 1
+    }
+  ],
+  "kql:Front-Door-WAF-Policy.kql": [
+    {
+      "runDate": "2026-09-14",
+      "rows": 0
+    },
+    {
+      "runDate": "2026-09-21",
+      "rows": 1
+    },
+    {
+      "runDate": "2026-09-28",
+      "rows": 1
+    },
+    {
+      "runDate": "2026-10-05",
+      "rows": 1
+    },
+    {
+      "runDate": "2026-10-12",
+      "rows": 1
+    },
+    {
+      "runDate": "2026-10-19",
+      "rows": 1
+    },
+    {
+      "runDate": "2026-10-26",
+      "rows": 1
+    },
+    {
+      "runDate": "2026-11-02",
+      "rows": 1
+    }
+  ],
+  "kql:IP-Groups.kql": [
+    {
+      "runDate": "2026-09-14",
+      "rows": 1
+    },
+    {
+      "runDate": "2026-09-21",
+      "rows": 1
+    },
+    {
+      "runDate": "2026-09-28",
+      "rows": 1
+    },
+    {
+      "runDate": "2026-10-05",
+      "rows": 1
+    },
+    {
+      "runDate": "2026-10-12",
+      "rows": 1
+    },
+    {
+      "runDate": "2026-10-19",
+      "rows": 1
+    },
+    {
+      "runDate": "2026-10-26",
+      "rows": 1
+    },
+    {
+      "runDate": "2026-11-02",
+      "rows": 1
+    }
+  ],
+  "kql:Load-Balancers.kql": [
+    {
+      "runDate": "2026-09-14",
+      "rows": 1
+    },
+    {
+      "runDate": "2026-09-21",
+      "rows": 1
+    },
+    {
+      "runDate": "2026-09-28",
+      "rows": 1
+    },
+    {
+      "runDate": "2026-10-05",
+      "rows": 1
+    },
+    {
+      "runDate": "2026-10-12",
+      "rows": 1
+    },
+    {
+      "runDate": "2026-10-19",
+      "rows": 1
+    },
+    {
+      "runDate": "2026-10-26",
+      "rows": 1
+    },
+    {
+      "runDate": "2026-11-02",
+      "rows": 1
+    }
+  ],
+  "kql:NAT-Gateways.kql": [
+    {
+      "runDate": "2026-09-14",
+      "rows": 1
+    },
+    {
+      "runDate": "2026-09-21",
+      "rows": 1
+    },
+    {
+      "runDate": "2026-09-28",
+      "rows": 1
+    },
+    {
+      "runDate": "2026-10-05",
+      "rows": 1
+    },
+    {
+      "runDate": "2026-10-12",
+      "rows": 1
+    },
+    {
+      "runDate": "2026-10-19",
+      "rows": 1
+    },
+    {
+      "runDate": "2026-10-26",
+      "rows": 1
+    },
+    {
+      "runDate": "2026-11-02",
+      "rows": 1
+    }
+  ],
+  "kql:Private-DNS-zones.kql": [
+    {
+      "runDate": "2026-09-14",
+      "rows": 3
+    },
+    {
+      "runDate": "2026-09-21",
+      "rows": 3
+    },
+    {
+      "runDate": "2026-09-28",
+      "rows": 3
+    },
+    {
+      "runDate": "2026-10-05",
+      "rows": 3
+    },
+    {
+      "runDate": "2026-10-12",
+      "rows": 3
+    },
+    {
+      "runDate": "2026-10-19",
+      "rows": 2
+    },
+    {
+      "runDate": "2026-10-26",
+      "rows": 2
+    },
+    {
+      "runDate": "2026-11-02",
+      "rows": 2
+    }
+  ],
+  "kql:Route-Tables.kql": [
+    {
+      "runDate": "2026-09-14",
+      "rows": 0
+    },
+    {
+      "runDate": "2026-09-21",
+      "rows": 1
+    },
+    {
+      "runDate": "2026-09-28",
+      "rows": 1
+    },
+    {
+      "runDate": "2026-10-05",
+      "rows": 1
+    },
+    {
+      "runDate": "2026-10-12",
+      "rows": 1
+    },
+    {
+      "runDate": "2026-10-19",
+      "rows": 1
+    },
+    {
+      "runDate": "2026-10-26",
+      "rows": 2
+    },
+    {
+      "runDate": "2026-11-02",
+      "rows": 2
+    }
+  ],
+  "kql:Traffic-Manager-Profiles.kql": [
+    {
+      "runDate": "2026-09-14",
+      "rows": 1
+    },
+    {
+      "runDate": "2026-09-21",
+      "rows": 1
+    },
+    {
+      "runDate": "2026-09-28",
+      "rows": 1
+    },
+    {
+      "runDate": "2026-10-05",
+      "rows": 1
+    },
+    {
+      "runDate": "2026-10-12",
+      "rows": 1
+    },
+    {
+      "runDate": "2026-10-19",
+      "rows": 1
+    },
+    {
+      "runDate": "2026-10-26",
+      "rows": 1
+    },
+    {
+      "runDate": "2026-11-02",
+      "rows": 1
+    }
+  ],
+  "kql:Virtual-Networks.kql": [
+    {
+      "runDate": "2026-09-14",
+      "rows": 1
+    },
+    {
+      "runDate": "2026-09-21",
+      "rows": 1
+    },
+    {
+      "runDate": "2026-09-28",
+      "rows": 1
+    },
+    {
+      "runDate": "2026-10-05",
+      "rows": 1
+    },
+    {
+      "runDate": "2026-10-12",
+      "rows": 1
+    },
+    {
+      "runDate": "2026-10-19",
+      "rows": 1
+    },
+    {
+      "runDate": "2026-10-26",
+      "rows": 1
+    },
+    {
+      "runDate": "2026-11-02",
+      "rows": 1
+    }
+  ],
+  "kql:Private-Endpoints.kql": [
+    {
+      "runDate": "2026-09-14",
+      "rows": 2
+    },
+    {
+      "runDate": "2026-09-21",
+      "rows": 3
+    },
+    {
+      "runDate": "2026-09-28",
+      "rows": 3
+    },
+    {
+      "runDate": "2026-10-05",
+      "rows": 3
+    },
+    {
+      "runDate": "2026-10-12",
+      "rows": 3
+    },
+    {
+      "runDate": "2026-10-19",
+      "rows": 3
+    },
+    {
+      "runDate": "2026-10-26",
+      "rows": 3
+    },
+    {
+      "runDate": "2026-11-02",
+      "rows": 2
+    }
+  ],
+  "kql:Subnets.kql": [
+    {
+      "runDate": "2026-09-14",
+      "rows": 5
+    },
+    {
+      "runDate": "2026-09-21",
+      "rows": 5
+    },
+    {
+      "runDate": "2026-09-28",
+      "rows": 5
+    },
+    {
+      "runDate": "2026-10-05",
+      "rows": 5
+    },
+    {
+      "runDate": "2026-10-12",
+      "rows": 4
+    },
+    {
+      "runDate": "2026-10-19",
+      "rows": 4
+    },
+    {
+      "runDate": "2026-10-26",
+      "rows": 4
+    },
+    {
+      "runDate": "2026-11-02",
+      "rows": 3
+    }
+  ],
+  "kql:RGs-no-TAGs-no-Ownership.kql": [
+    {
+      "runDate": "2026-09-14",
+      "rows": 6
+    },
+    {
+      "runDate": "2026-09-21",
+      "rows": 6
+    },
+    {
+      "runDate": "2026-09-28",
+      "rows": 6
+    },
+    {
+      "runDate": "2026-10-05",
+      "rows": 6
+    },
+    {
+      "runDate": "2026-10-12",
+      "rows": 5
+    },
+    {
+      "runDate": "2026-10-19",
+      "rows": 4
+    },
+    {
+      "runDate": "2026-10-26",
+      "rows": 4
+    },
+    {
+      "runDate": "2026-11-02",
+      "rows": 3
+    }
+  ],
+  "kql:Resource-Groups.kql": [
+    {
+      "runDate": "2026-09-14",
+      "rows": 2
+    },
+    {
+      "runDate": "2026-09-21",
+      "rows": 2
+    },
+    {
+      "runDate": "2026-09-28",
+      "rows": 2
+    },
+    {
+      "runDate": "2026-10-05",
+      "rows": 2
+    },
+    {
+      "runDate": "2026-10-12",
+      "rows": 2
+    },
+    {
+      "runDate": "2026-10-19",
+      "rows": 2
+    },
+    {
+      "runDate": "2026-10-26",
+      "rows": 2
+    },
+    {
+      "runDate": "2026-11-02",
+      "rows": 2
+    }
+  ],
+  "az:Az-Report-VM.ps1": [
+    {
+      "runDate": "2026-09-14",
+      "rows": 30
+    },
+    {
+      "runDate": "2026-09-21",
+      "rows": 30
+    },
+    {
+      "runDate": "2026-09-28",
+      "rows": 30
+    },
+    {
+      "runDate": "2026-10-05",
+      "rows": 30
+    },
+    {
+      "runDate": "2026-10-12",
+      "rows": 30
+    },
+    {
+      "runDate": "2026-10-19",
+      "rows": 30
+    },
+    {
+      "runDate": "2026-10-26",
+      "rows": 30
+    },
+    {
+      "runDate": "2026-11-02",
+      "rows": 30
+    }
+  ],
+  "az:Az-Report-Snapshots.ps1": [
+    {
+      "runDate": "2026-09-14",
+      "rows": 10
+    },
+    {
+      "runDate": "2026-09-21",
+      "rows": 10
+    },
+    {
+      "runDate": "2026-09-28",
+      "rows": 10
+    },
+    {
+      "runDate": "2026-10-05",
+      "rows": 10
+    },
+    {
+      "runDate": "2026-10-12",
+      "rows": 10
+    },
+    {
+      "runDate": "2026-10-19",
+      "rows": 11
+    },
+    {
+      "runDate": "2026-10-26",
+      "rows": 11
+    },
+    {
+      "runDate": "2026-11-02",
+      "rows": 14
+    }
+  ],
+  "az:Az-Report-AVD.ps1": [
+    {
+      "runDate": "2026-09-14",
+      "rows": 18
+    },
+    {
+      "runDate": "2026-09-21",
+      "rows": 22
+    },
+    {
+      "runDate": "2026-09-28",
+      "rows": 31
+    },
+    {
+      "runDate": "2026-10-05",
+      "rows": 27
+    },
+    {
+      "runDate": "2026-10-12",
+      "rows": 16
+    },
+    {
+      "runDate": "2026-10-19",
+      "rows": 24
+    },
+    {
+      "runDate": "2026-10-26",
+      "rows": 27
+    },
+    {
+      "runDate": "2026-11-02",
+      "rows": 21
+    }
+  ],
+  "az:Az-Report-AppServicePlan.ps1": [
+    {
+      "runDate": "2026-09-14",
+      "rows": 13
+    },
+    {
+      "runDate": "2026-09-21",
+      "rows": 13
+    },
+    {
+      "runDate": "2026-09-28",
+      "rows": 13
+    },
+    {
+      "runDate": "2026-10-05",
+      "rows": 13
+    },
+    {
+      "runDate": "2026-10-12",
+      "rows": 13
+    },
+    {
+      "runDate": "2026-10-19",
+      "rows": 13
+    },
+    {
+      "runDate": "2026-10-26",
+      "rows": 13
+    },
+    {
+      "runDate": "2026-11-02",
+      "rows": 13
+    }
+  ],
+  "az:Az-Report-WebAppServ.ps1": [
+    {
+      "runDate": "2026-09-14",
+      "rows": 15
+    },
+    {
+      "runDate": "2026-09-21",
+      "rows": 15
+    },
+    {
+      "runDate": "2026-09-28",
+      "rows": 15
+    },
+    {
+      "runDate": "2026-10-05",
+      "rows": 15
+    },
+    {
+      "runDate": "2026-10-12",
+      "rows": 15
+    },
+    {
+      "runDate": "2026-10-19",
+      "rows": 15
+    },
+    {
+      "runDate": "2026-10-26",
+      "rows": 15
+    },
+    {
+      "runDate": "2026-11-02",
+      "rows": 15
+    }
+  ],
+  "az:Az-Report-Functions.ps1": [
+    {
+      "runDate": "2026-09-14",
+      "rows": 8
+    },
+    {
+      "runDate": "2026-09-21",
+      "rows": 8
+    },
+    {
+      "runDate": "2026-09-28",
+      "rows": 8
+    },
+    {
+      "runDate": "2026-10-05",
+      "rows": 8
+    },
+    {
+      "runDate": "2026-10-12",
+      "rows": 8
+    },
+    {
+      "runDate": "2026-10-19",
+      "rows": 8
+    },
+    {
+      "runDate": "2026-10-26",
+      "rows": 8
+    },
+    {
+      "runDate": "2026-11-02",
+      "rows": 8
+    }
+  ],
+  "az:Az-Report-LogicApps.ps1": [
+    {
+      "runDate": "2026-09-14",
+      "rows": 8
+    },
+    {
+      "runDate": "2026-09-21",
+      "rows": 8
+    },
+    {
+      "runDate": "2026-09-28",
+      "rows": 8
+    },
+    {
+      "runDate": "2026-10-05",
+      "rows": 8
+    },
+    {
+      "runDate": "2026-10-12",
+      "rows": 8
+    },
+    {
+      "runDate": "2026-10-19",
+      "rows": 8
+    },
+    {
+      "runDate": "2026-10-26",
+      "rows": 8
+    },
+    {
+      "runDate": "2026-11-02",
+      "rows": 8
+    }
+  ],
+  "az:Az-Report-WebJob.ps1": [
+    {
+      "runDate": "2026-09-14",
+      "rows": 7
+    },
+    {
+      "runDate": "2026-09-21",
+      "rows": 7
+    },
+    {
+      "runDate": "2026-09-28",
+      "rows": 7
+    },
+    {
+      "runDate": "2026-10-05",
+      "rows": 7
+    },
+    {
+      "runDate": "2026-10-12",
+      "rows": 7
+    },
+    {
+      "runDate": "2026-10-19",
+      "rows": 7
+    },
+    {
+      "runDate": "2026-10-26",
+      "rows": 7
+    },
+    {
+      "runDate": "2026-11-02",
+      "rows": 7
+    }
+  ],
+  "az:Az-Report-StorageAccs.ps1": [
+    {
+      "runDate": "2026-09-14",
+      "rows": 24
+    },
+    {
+      "runDate": "2026-09-21",
+      "rows": 24
+    },
+    {
+      "runDate": "2026-09-28",
+      "rows": 24
+    },
+    {
+      "runDate": "2026-10-05",
+      "rows": 24
+    },
+    {
+      "runDate": "2026-10-12",
+      "rows": 24
+    },
+    {
+      "runDate": "2026-10-19",
+      "rows": 24
+    },
+    {
+      "runDate": "2026-10-26",
+      "rows": 24
+    },
+    {
+      "runDate": "2026-11-02",
+      "rows": 24
+    }
+  ],
+  "az:Az-Report-StorageRedundancy.ps1": [
+    {
+      "runDate": "2026-09-14",
+      "rows": 24
+    },
+    {
+      "runDate": "2026-09-21",
+      "rows": 24
+    },
+    {
+      "runDate": "2026-09-28",
+      "rows": 24
+    },
+    {
+      "runDate": "2026-10-05",
+      "rows": 24
+    },
+    {
+      "runDate": "2026-10-12",
+      "rows": 24
+    },
+    {
+      "runDate": "2026-10-19",
+      "rows": 24
+    },
+    {
+      "runDate": "2026-10-26",
+      "rows": 24
+    },
+    {
+      "runDate": "2026-11-02",
+      "rows": 24
+    }
+  ],
+  "az:Az-Report-KeyVault.ps1": [
+    {
+      "runDate": "2026-09-14",
+      "rows": 10
+    },
+    {
+      "runDate": "2026-09-21",
+      "rows": 10
+    },
+    {
+      "runDate": "2026-09-28",
+      "rows": 10
+    },
+    {
+      "runDate": "2026-10-05",
+      "rows": 10
+    },
+    {
+      "runDate": "2026-10-12",
+      "rows": 10
+    },
+    {
+      "runDate": "2026-10-19",
+      "rows": 10
+    },
+    {
+      "runDate": "2026-10-26",
+      "rows": 10
+    },
+    {
+      "runDate": "2026-11-02",
+      "rows": 10
+    }
+  ],
+  "az:Az-Report-SQLDatabase.ps1": [
+    {
+      "runDate": "2026-09-14",
+      "rows": 12
+    },
+    {
+      "runDate": "2026-09-21",
+      "rows": 12
+    },
+    {
+      "runDate": "2026-09-28",
+      "rows": 12
+    },
+    {
+      "runDate": "2026-10-05",
+      "rows": 12
+    },
+    {
+      "runDate": "2026-10-12",
+      "rows": 12
+    },
+    {
+      "runDate": "2026-10-19",
+      "rows": 12
+    },
+    {
+      "runDate": "2026-10-26",
+      "rows": 12
+    },
+    {
+      "runDate": "2026-11-02",
+      "rows": 12
+    }
+  ],
+  "az:Az-Report-MySQL.ps1": [
+    {
+      "runDate": "2026-09-14",
+      "rows": 3
+    },
+    {
+      "runDate": "2026-09-21",
+      "rows": 3
+    },
+    {
+      "runDate": "2026-09-28",
+      "rows": 3
+    },
+    {
+      "runDate": "2026-10-05",
+      "rows": 3
+    },
+    {
+      "runDate": "2026-10-12",
+      "rows": 3
+    },
+    {
+      "runDate": "2026-10-19",
+      "rows": 3
+    },
+    {
+      "runDate": "2026-10-26",
+      "rows": 3
+    },
+    {
+      "runDate": "2026-11-02",
+      "rows": 3
+    }
+  ],
+  "az:Az-Report-CosmosDB.ps1": [
+    {
+      "runDate": "2026-09-14",
+      "rows": 4
+    },
+    {
+      "runDate": "2026-09-21",
+      "rows": 4
+    },
+    {
+      "runDate": "2026-09-28",
+      "rows": 4
+    },
+    {
+      "runDate": "2026-10-05",
+      "rows": 4
+    },
+    {
+      "runDate": "2026-10-12",
+      "rows": 4
+    },
+    {
+      "runDate": "2026-10-19",
+      "rows": 4
+    },
+    {
+      "runDate": "2026-10-26",
+      "rows": 4
+    },
+    {
+      "runDate": "2026-11-02",
+      "rows": 4
+    }
+  ],
+  "az:Az-Report-NSG.ps1": [
+    {
+      "runDate": "2026-09-14",
+      "rows": 19
+    },
+    {
+      "runDate": "2026-09-21",
+      "rows": 19
+    },
+    {
+      "runDate": "2026-09-28",
+      "rows": 19
+    },
+    {
+      "runDate": "2026-10-05",
+      "rows": 19
+    },
+    {
+      "runDate": "2026-10-12",
+      "rows": 19
+    },
+    {
+      "runDate": "2026-10-19",
+      "rows": 19
+    },
+    {
+      "runDate": "2026-10-26",
+      "rows": 18
+    },
+    {
+      "runDate": "2026-11-02",
+      "rows": 18
+    }
+  ],
+  "az:Az-Report-NICnPublicIP.ps1": [
+    {
+      "runDate": "2026-09-14",
+      "rows": 45
+    },
+    {
+      "runDate": "2026-09-21",
+      "rows": 45
+    },
+    {
+      "runDate": "2026-09-28",
+      "rows": 45
+    },
+    {
+      "runDate": "2026-10-05",
+      "rows": 45
+    },
+    {
+      "runDate": "2026-10-12",
+      "rows": 45
+    },
+    {
+      "runDate": "2026-10-19",
+      "rows": 45
+    },
+    {
+      "runDate": "2026-10-26",
+      "rows": 44
+    },
+    {
+      "runDate": "2026-11-02",
+      "rows": 46
+    }
+  ],
+  "az:Az-Report-VPNGateway.ps1": [
+    {
+      "runDate": "2026-09-14",
+      "rows": 2
+    },
+    {
+      "runDate": "2026-09-21",
+      "rows": 2
+    },
+    {
+      "runDate": "2026-09-28",
+      "rows": 2
+    },
+    {
+      "runDate": "2026-10-05",
+      "rows": 2
+    },
+    {
+      "runDate": "2026-10-12",
+      "rows": 2
+    },
+    {
+      "runDate": "2026-10-19",
+      "rows": 2
+    },
+    {
+      "runDate": "2026-10-26",
+      "rows": 2
+    },
+    {
+      "runDate": "2026-11-02",
+      "rows": 2
+    }
+  ],
+  "az:Az-Report-LogAnalytics.ps1": [
+    {
+      "runDate": "2026-09-14",
+      "rows": 5
+    },
+    {
+      "runDate": "2026-09-21",
+      "rows": 5
+    },
+    {
+      "runDate": "2026-09-28",
+      "rows": 5
+    },
+    {
+      "runDate": "2026-10-05",
+      "rows": 5
+    },
+    {
+      "runDate": "2026-10-12",
+      "rows": 5
+    },
+    {
+      "runDate": "2026-10-19",
+      "rows": 5
+    },
+    {
+      "runDate": "2026-10-26",
+      "rows": 5
+    },
+    {
+      "runDate": "2026-11-02",
+      "rows": 5
+    }
+  ],
+  "az:Az-Report-AutomationAccount.ps1": [
+    {
+      "runDate": "2026-09-14",
+      "rows": 14
+    },
+    {
+      "runDate": "2026-09-21",
+      "rows": 14
+    },
+    {
+      "runDate": "2026-09-28",
+      "rows": 14
+    },
+    {
+      "runDate": "2026-10-05",
+      "rows": 14
+    },
+    {
+      "runDate": "2026-10-12",
+      "rows": 14
+    },
+    {
+      "runDate": "2026-10-19",
+      "rows": 14
+    },
+    {
+      "runDate": "2026-10-26",
+      "rows": 14
+    },
+    {
+      "runDate": "2026-11-02",
+      "rows": 14
+    }
+  ],
+  "az:Az-Report-BackupVaultsNItems.ps1": [
+    {
+      "runDate": "2026-09-14",
+      "rows": 17
+    },
+    {
+      "runDate": "2026-09-21",
+      "rows": 17
+    },
+    {
+      "runDate": "2026-09-28",
+      "rows": 17
+    },
+    {
+      "runDate": "2026-10-05",
+      "rows": 17
+    },
+    {
+      "runDate": "2026-10-12",
+      "rows": 17
+    },
+    {
+      "runDate": "2026-10-19",
+      "rows": 17
+    },
+    {
+      "runDate": "2026-10-26",
+      "rows": 17
+    },
+    {
+      "runDate": "2026-11-02",
+      "rows": 17
+    }
+  ],
+  "az:Az-Report-EventGrid.ps1": [
+    {
+      "runDate": "2026-09-14",
+      "rows": 6
+    },
+    {
+      "runDate": "2026-09-21",
+      "rows": 6
+    },
+    {
+      "runDate": "2026-09-28",
+      "rows": 6
+    },
+    {
+      "runDate": "2026-10-05",
+      "rows": 6
+    },
+    {
+      "runDate": "2026-10-12",
+      "rows": 6
+    },
+    {
+      "runDate": "2026-10-19",
+      "rows": 6
+    },
+    {
+      "runDate": "2026-10-26",
+      "rows": 6
+    },
+    {
+      "runDate": "2026-11-02",
+      "rows": 6
+    }
+  ],
+  "az:Az-Report-ServiceBus.ps1": [
+    {
+      "runDate": "2026-09-14",
+      "rows": 3
+    },
+    {
+      "runDate": "2026-09-21",
+      "rows": 3
+    },
+    {
+      "runDate": "2026-09-28",
+      "rows": 3
+    },
+    {
+      "runDate": "2026-10-05",
+      "rows": 3
+    },
+    {
+      "runDate": "2026-10-12",
+      "rows": 3
+    },
+    {
+      "runDate": "2026-10-19",
+      "rows": 3
+    },
+    {
+      "runDate": "2026-10-26",
+      "rows": 3
+    },
+    {
+      "runDate": "2026-11-02",
+      "rows": 3
+    }
+  ],
+  "az:Az-Report-SignalRActivity.ps1": [
+    {
+      "runDate": "2026-09-14",
+      "rows": 2
+    },
+    {
+      "runDate": "2026-09-21",
+      "rows": 2
+    },
+    {
+      "runDate": "2026-09-28",
+      "rows": 2
+    },
+    {
+      "runDate": "2026-10-05",
+      "rows": 2
+    },
+    {
+      "runDate": "2026-10-12",
+      "rows": 2
+    },
+    {
+      "runDate": "2026-10-19",
+      "rows": 2
+    },
+    {
+      "runDate": "2026-10-26",
+      "rows": 2
+    },
+    {
+      "runDate": "2026-11-02",
+      "rows": 2
+    }
+  ],
+  "m365:MailboxReport.ps1": [
+    {
+      "runDate": "2026-09-14",
+      "rows": 127
+    },
+    {
+      "runDate": "2026-09-21",
+      "rows": 129
+    },
+    {
+      "runDate": "2026-09-28",
+      "rows": 129
+    },
+    {
+      "runDate": "2026-10-05",
+      "rows": 129
+    },
+    {
+      "runDate": "2026-10-12",
+      "rows": 128
+    },
+    {
+      "runDate": "2026-10-19",
+      "rows": 128
+    },
+    {
+      "runDate": "2026-10-26",
+      "rows": 128
+    },
+    {
+      "runDate": "2026-11-02",
+      "rows": 128
+    }
+  ],
+  "m365:SharedMailboxes.ps1": [
+    {
+      "runDate": "2026-09-14",
+      "rows": 11
+    },
+    {
+      "runDate": "2026-09-21",
+      "rows": 11
+    },
+    {
+      "runDate": "2026-09-28",
+      "rows": 11
+    },
+    {
+      "runDate": "2026-10-05",
+      "rows": 11
+    },
+    {
+      "runDate": "2026-10-12",
+      "rows": 11
+    },
+    {
+      "runDate": "2026-10-19",
+      "rows": 11
+    },
+    {
+      "runDate": "2026-10-26",
+      "rows": 11
+    },
+    {
+      "runDate": "2026-11-02",
+      "rows": 11
+    }
+  ],
+  "m365:Disabled-Licensed-Users.ps1": [
+    {
+      "runDate": "2026-09-14",
+      "rows": 3
+    },
+    {
+      "runDate": "2026-09-21",
+      "rows": 3
+    },
+    {
+      "runDate": "2026-09-28",
+      "rows": 3
+    },
+    {
+      "runDate": "2026-10-05",
+      "rows": 3
+    },
+    {
+      "runDate": "2026-10-12",
+      "rows": 4
+    },
+    {
+      "runDate": "2026-10-19",
+      "rows": 4
+    },
+    {
+      "runDate": "2026-10-26",
+      "rows": 4
+    },
+    {
+      "runDate": "2026-11-02",
+      "rows": 4
+    }
+  ],
+  "m365:Duplicate-License-Assignments.ps1": [
+    {
+      "runDate": "2026-09-14",
+      "rows": 5
+    },
+    {
+      "runDate": "2026-09-21",
+      "rows": 5
+    },
+    {
+      "runDate": "2026-09-28",
+      "rows": 5
+    },
+    {
+      "runDate": "2026-10-05",
+      "rows": 5
+    },
+    {
+      "runDate": "2026-10-12",
+      "rows": 5
+    },
+    {
+      "runDate": "2026-10-19",
+      "rows": 5
+    },
+    {
+      "runDate": "2026-10-26",
+      "rows": 5
+    },
+    {
+      "runDate": "2026-11-02",
+      "rows": 5
+    }
+  ],
+  "m365:Guest-Licensed-Users.ps1": [
+    {
+      "runDate": "2026-09-14",
+      "rows": 3
+    },
+    {
+      "runDate": "2026-09-21",
+      "rows": 3
+    },
+    {
+      "runDate": "2026-09-28",
+      "rows": 3
+    },
+    {
+      "runDate": "2026-10-05",
+      "rows": 3
+    },
+    {
+      "runDate": "2026-10-12",
+      "rows": 3
+    },
+    {
+      "runDate": "2026-10-19",
+      "rows": 3
+    },
+    {
+      "runDate": "2026-10-26",
+      "rows": 3
+    },
+    {
+      "runDate": "2026-11-02",
+      "rows": 3
+    }
+  ],
+  "m365:Inactive-Copilot-Users.ps1": [
+    {
+      "runDate": "2026-09-14",
+      "rows": 3
+    },
+    {
+      "runDate": "2026-09-21",
+      "rows": 3
+    },
+    {
+      "runDate": "2026-09-28",
+      "rows": 3
+    },
+    {
+      "runDate": "2026-10-05",
+      "rows": 3
+    },
+    {
+      "runDate": "2026-10-12",
+      "rows": 3
+    },
+    {
+      "runDate": "2026-10-19",
+      "rows": 3
+    },
+    {
+      "runDate": "2026-10-26",
+      "rows": 3
+    },
+    {
+      "runDate": "2026-11-02",
+      "rows": 4
+    }
+  ],
+  "m365:Inactive-Licensed-Users.ps1": [
+    {
+      "runDate": "2026-09-14",
+      "rows": 14
+    },
+    {
+      "runDate": "2026-09-21",
+      "rows": 14
+    },
+    {
+      "runDate": "2026-09-28",
+      "rows": 15
+    },
+    {
+      "runDate": "2026-10-05",
+      "rows": 15
+    },
+    {
+      "runDate": "2026-10-12",
+      "rows": 16
+    },
+    {
+      "runDate": "2026-10-19",
+      "rows": 17
+    },
+    {
+      "runDate": "2026-10-26",
+      "rows": 17
+    },
+    {
+      "runDate": "2026-11-02",
+      "rows": 17
+    }
+  ],
+  "m365:Inactive-Teams-Users.ps1": [
+    {
+      "runDate": "2026-09-14",
+      "rows": 22
+    },
+    {
+      "runDate": "2026-09-21",
+      "rows": 24
+    },
+    {
+      "runDate": "2026-09-28",
+      "rows": 24
+    },
+    {
+      "runDate": "2026-10-05",
+      "rows": 20
+    },
+    {
+      "runDate": "2026-10-12",
+      "rows": 23
+    },
+    {
+      "runDate": "2026-10-19",
+      "rows": 25
+    },
+    {
+      "runDate": "2026-10-26",
+      "rows": 30
+    },
+    {
+      "runDate": "2026-11-02",
+      "rows": 24
+    }
+  ],
+  "m365:Licensed-Shared-Mailboxes.ps1": [
+    {
+      "runDate": "2026-09-14",
+      "rows": 3
+    },
+    {
+      "runDate": "2026-09-21",
+      "rows": 3
+    },
+    {
+      "runDate": "2026-09-28",
+      "rows": 3
+    },
+    {
+      "runDate": "2026-10-05",
+      "rows": 3
+    },
+    {
+      "runDate": "2026-10-12",
+      "rows": 3
+    },
+    {
+      "runDate": "2026-10-19",
+      "rows": 3
+    },
+    {
+      "runDate": "2026-10-26",
+      "rows": 3
+    },
+    {
+      "runDate": "2026-11-02",
+      "rows": 3
+    }
+  ],
+  "m365:Licenses-Report.ps1": [
+    {
+      "runDate": "2026-09-14",
+      "rows": 11
+    },
+    {
+      "runDate": "2026-09-21",
+      "rows": 11
+    },
+    {
+      "runDate": "2026-09-28",
+      "rows": 11
+    },
+    {
+      "runDate": "2026-10-05",
+      "rows": 11
+    },
+    {
+      "runDate": "2026-10-12",
+      "rows": 11
+    },
+    {
+      "runDate": "2026-10-19",
+      "rows": 11
+    },
+    {
+      "runDate": "2026-10-26",
+      "rows": 11
+    },
+    {
+      "runDate": "2026-11-02",
+      "rows": 11
+    }
+  ],
+  "m365:Underutilized-Licensed-Users.ps1": [
+    {
+      "runDate": "2026-09-14",
+      "rows": 11
+    },
+    {
+      "runDate": "2026-09-21",
+      "rows": 11
+    },
+    {
+      "runDate": "2026-09-28",
+      "rows": 11
+    },
+    {
+      "runDate": "2026-10-05",
+      "rows": 11
+    },
+    {
+      "runDate": "2026-10-12",
+      "rows": 11
+    },
+    {
+      "runDate": "2026-10-19",
+      "rows": 11
+    },
+    {
+      "runDate": "2026-10-26",
+      "rows": 11
+    },
+    {
+      "runDate": "2026-11-02",
+      "rows": 11
+    }
+  ],
+  "m365:Empty-Distribution-Groups.ps1": [
+    {
+      "runDate": "2026-09-14",
+      "rows": 6
+    },
+    {
+      "runDate": "2026-09-21",
+      "rows": 6
+    },
+    {
+      "runDate": "2026-09-28",
+      "rows": 6
+    },
+    {
+      "runDate": "2026-10-05",
+      "rows": 6
+    },
+    {
+      "runDate": "2026-10-12",
+      "rows": 6
+    },
+    {
+      "runDate": "2026-10-19",
+      "rows": 6
+    },
+    {
+      "runDate": "2026-10-26",
+      "rows": 6
+    },
+    {
+      "runDate": "2026-11-02",
+      "rows": 6
+    }
+  ],
+  "m365:Enterprise-Apps-Audit.ps1": [
+    {
+      "runDate": "2026-09-14",
+      "rows": 30
+    },
+    {
+      "runDate": "2026-09-21",
+      "rows": 30
+    },
+    {
+      "runDate": "2026-09-28",
+      "rows": 30
+    },
+    {
+      "runDate": "2026-10-05",
+      "rows": 30
+    },
+    {
+      "runDate": "2026-10-12",
+      "rows": 30
+    },
+    {
+      "runDate": "2026-10-19",
+      "rows": 30
+    },
+    {
+      "runDate": "2026-10-26",
+      "rows": 30
+    },
+    {
+      "runDate": "2026-11-02",
+      "rows": 30
+    }
+  ],
+  "m365:Enterprise-Apps-Inactive.ps1": [
+    {
+      "runDate": "2026-09-14",
+      "rows": 6
+    },
+    {
+      "runDate": "2026-09-21",
+      "rows": 6
+    },
+    {
+      "runDate": "2026-09-28",
+      "rows": 6
+    },
+    {
+      "runDate": "2026-10-05",
+      "rows": 7
+    },
+    {
+      "runDate": "2026-10-12",
+      "rows": 8
+    },
+    {
+      "runDate": "2026-10-19",
+      "rows": 8
+    },
+    {
+      "runDate": "2026-10-26",
+      "rows": 8
+    },
+    {
+      "runDate": "2026-11-02",
+      "rows": 9
+    }
+  ],
+  "m365:Groups-Without-Owner.ps1": [
+    {
+      "runDate": "2026-09-14",
+      "rows": 5
+    },
+    {
+      "runDate": "2026-09-21",
+      "rows": 5
+    },
+    {
+      "runDate": "2026-09-28",
+      "rows": 5
+    },
+    {
+      "runDate": "2026-10-05",
+      "rows": 5
+    },
+    {
+      "runDate": "2026-10-12",
+      "rows": 5
+    },
+    {
+      "runDate": "2026-10-19",
+      "rows": 5
+    },
+    {
+      "runDate": "2026-10-26",
+      "rows": 5
+    },
+    {
+      "runDate": "2026-11-02",
+      "rows": 5
+    }
+  ],
+  "m365:Guest-User-Audit.ps1": [
+    {
+      "runDate": "2026-09-14",
+      "rows": 22
+    },
+    {
+      "runDate": "2026-09-21",
+      "rows": 22
+    },
+    {
+      "runDate": "2026-09-28",
+      "rows": 22
+    },
+    {
+      "runDate": "2026-10-05",
+      "rows": 22
+    },
+    {
+      "runDate": "2026-10-12",
+      "rows": 22
+    },
+    {
+      "runDate": "2026-10-19",
+      "rows": 22
+    },
+    {
+      "runDate": "2026-10-26",
+      "rows": 22
+    },
+    {
+      "runDate": "2026-11-02",
+      "rows": 22
+    }
+  ],
+  "m365:Inactive-Shared-Mailboxes.ps1": [
+    {
+      "runDate": "2026-09-14",
+      "rows": 3
+    },
+    {
+      "runDate": "2026-09-21",
+      "rows": 3
+    },
+    {
+      "runDate": "2026-09-28",
+      "rows": 3
+    },
+    {
+      "runDate": "2026-10-05",
+      "rows": 3
+    },
+    {
+      "runDate": "2026-10-12",
+      "rows": 3
+    },
+    {
+      "runDate": "2026-10-19",
+      "rows": 3
+    },
+    {
+      "runDate": "2026-10-26",
+      "rows": 3
+    },
+    {
+      "runDate": "2026-11-02",
+      "rows": 3
+    }
+  ],
+  "m365:Inactive-Users.ps1": [
+    {
+      "runDate": "2026-09-14",
+      "rows": 16
+    },
+    {
+      "runDate": "2026-09-21",
+      "rows": 16
+    },
+    {
+      "runDate": "2026-09-28",
+      "rows": 17
+    },
+    {
+      "runDate": "2026-10-05",
+      "rows": 17
+    },
+    {
+      "runDate": "2026-10-12",
+      "rows": 18
+    },
+    {
+      "runDate": "2026-10-19",
+      "rows": 19
+    },
+    {
+      "runDate": "2026-10-26",
+      "rows": 19
+    },
+    {
+      "runDate": "2026-11-02",
+      "rows": 19
+    }
+  ],
+  "m365:Non-Admin-Privileged-Users.ps1": [
+    {
+      "runDate": "2026-09-14",
+      "rows": 6
+    },
+    {
+      "runDate": "2026-09-21",
+      "rows": 6
+    },
+    {
+      "runDate": "2026-09-28",
+      "rows": 6
+    },
+    {
+      "runDate": "2026-10-05",
+      "rows": 6
+    },
+    {
+      "runDate": "2026-10-12",
+      "rows": 6
+    },
+    {
+      "runDate": "2026-10-19",
+      "rows": 6
+    },
+    {
+      "runDate": "2026-10-26",
+      "rows": 6
+    },
+    {
+      "runDate": "2026-11-02",
+      "rows": 6
+    }
+  ],
+  "m365:Shared-Mailboxes-Without-Delegates.ps1": [
+    {
+      "runDate": "2026-09-14",
+      "rows": 3
+    },
+    {
+      "runDate": "2026-09-21",
+      "rows": 3
+    },
+    {
+      "runDate": "2026-09-28",
+      "rows": 3
+    },
+    {
+      "runDate": "2026-10-05",
+      "rows": 3
+    },
+    {
+      "runDate": "2026-10-12",
+      "rows": 3
+    },
+    {
+      "runDate": "2026-10-19",
+      "rows": 3
+    },
+    {
+      "runDate": "2026-10-26",
+      "rows": 3
+    },
+    {
+      "runDate": "2026-11-02",
+      "rows": 3
+    }
+  ],
+  "m365:Unlicensed-Users.ps1": [
+    {
+      "runDate": "2026-09-14",
+      "rows": 5
+    },
+    {
+      "runDate": "2026-09-21",
+      "rows": 5
+    },
+    {
+      "runDate": "2026-09-28",
+      "rows": 5
+    },
+    {
+      "runDate": "2026-10-05",
+      "rows": 5
+    },
+    {
+      "runDate": "2026-10-12",
+      "rows": 5
+    },
+    {
+      "runDate": "2026-10-19",
+      "rows": 5
+    },
+    {
+      "runDate": "2026-10-26",
+      "rows": 5
+    },
+    {
+      "runDate": "2026-11-02",
+      "rows": 5
+    }
+  ],
+  "m365:App-Registration-Audit.ps1": [
+    {
+      "runDate": "2026-09-14",
+      "rows": 29
+    },
+    {
+      "runDate": "2026-09-21",
+      "rows": 29
+    },
+    {
+      "runDate": "2026-09-28",
+      "rows": 29
+    },
+    {
+      "runDate": "2026-10-05",
+      "rows": 29
+    },
+    {
+      "runDate": "2026-10-12",
+      "rows": 29
+    },
+    {
+      "runDate": "2026-10-19",
+      "rows": 29
+    },
+    {
+      "runDate": "2026-10-26",
+      "rows": 29
+    },
+    {
+      "runDate": "2026-11-02",
+      "rows": 29
+    }
+  ],
+  "m365:App-Registration-Permissions.ps1": [
+    {
+      "runDate": "2026-09-14",
+      "rows": 22
+    },
+    {
+      "runDate": "2026-09-21",
+      "rows": 22
+    },
+    {
+      "runDate": "2026-09-28",
+      "rows": 22
+    },
+    {
+      "runDate": "2026-10-05",
+      "rows": 22
+    },
+    {
+      "runDate": "2026-10-12",
+      "rows": 22
+    },
+    {
+      "runDate": "2026-10-19",
+      "rows": 22
+    },
+    {
+      "runDate": "2026-10-26",
+      "rows": 22
+    },
+    {
+      "runDate": "2026-11-02",
+      "rows": 22
+    }
+  ],
+  "m365:Enabled-Shared-Mailboxes.ps1": [
+    {
+      "runDate": "2026-09-14",
+      "rows": 3
+    },
+    {
+      "runDate": "2026-09-21",
+      "rows": 3
+    },
+    {
+      "runDate": "2026-09-28",
+      "rows": 3
+    },
+    {
+      "runDate": "2026-10-05",
+      "rows": 3
+    },
+    {
+      "runDate": "2026-10-12",
+      "rows": 3
+    },
+    {
+      "runDate": "2026-10-19",
+      "rows": 3
+    },
+    {
+      "runDate": "2026-10-26",
+      "rows": 3
+    },
+    {
+      "runDate": "2026-11-02",
+      "rows": 3
+    }
+  ],
+  "m365:Exchange-Service-Principals.ps1": [
+    {
+      "runDate": "2026-09-14",
+      "rows": 4
+    },
+    {
+      "runDate": "2026-09-21",
+      "rows": 4
+    },
+    {
+      "runDate": "2026-09-28",
+      "rows": 4
+    },
+    {
+      "runDate": "2026-10-05",
+      "rows": 4
+    },
+    {
+      "runDate": "2026-10-12",
+      "rows": 4
+    },
+    {
+      "runDate": "2026-10-19",
+      "rows": 4
+    },
+    {
+      "runDate": "2026-10-26",
+      "rows": 4
+    },
+    {
+      "runDate": "2026-11-02",
+      "rows": 4
+    }
+  ],
+  "m365:Risky-Sign-Ins.ps1": [
+    {
+      "runDate": "2026-09-14",
+      "rows": 2
+    },
+    {
+      "runDate": "2026-09-21",
+      "rows": 3
+    },
+    {
+      "runDate": "2026-09-28",
+      "rows": 4
+    },
+    {
+      "runDate": "2026-10-05",
+      "rows": 2
+    },
+    {
+      "runDate": "2026-10-12",
+      "rows": 3
+    },
+    {
+      "runDate": "2026-10-19",
+      "rows": 3
+    },
+    {
+      "runDate": "2026-10-26",
+      "rows": 4
+    },
+    {
+      "runDate": "2026-11-02",
+      "rows": 3
+    }
+  ],
+  "azgov:Orphaned-Custom-Policy-Definitions.kql": [
+    {
+      "runDate": "2026-09-14",
+      "rows": 5
+    },
+    {
+      "runDate": "2026-09-21",
+      "rows": 5
+    },
+    {
+      "runDate": "2026-09-28",
+      "rows": 4
+    },
+    {
+      "runDate": "2026-10-05",
+      "rows": 4
+    },
+    {
+      "runDate": "2026-10-12",
+      "rows": 4
+    },
+    {
+      "runDate": "2026-10-19",
+      "rows": 4
+    },
+    {
+      "runDate": "2026-10-26",
+      "rows": 3
+    },
+    {
+      "runDate": "2026-11-02",
+      "rows": 3
+    }
+  ],
+  "azgov:Orphaned-Custom-Policy-Set-Definitions.kql": [
+    {
+      "runDate": "2026-09-14",
+      "rows": 2
+    },
+    {
+      "runDate": "2026-09-21",
+      "rows": 2
+    },
+    {
+      "runDate": "2026-09-28",
+      "rows": 2
+    },
+    {
+      "runDate": "2026-10-05",
+      "rows": 2
+    },
+    {
+      "runDate": "2026-10-12",
+      "rows": 2
+    },
+    {
+      "runDate": "2026-10-19",
+      "rows": 2
+    },
+    {
+      "runDate": "2026-10-26",
+      "rows": 2
+    },
+    {
+      "runDate": "2026-11-02",
+      "rows": 2
+    }
+  ],
+  "azgov:Orphaned-Policy-Assignments.kql": [
+    {
+      "runDate": "2026-09-14",
+      "rows": 3
+    },
+    {
+      "runDate": "2026-09-21",
+      "rows": 3
+    },
+    {
+      "runDate": "2026-09-28",
+      "rows": 3
+    },
+    {
+      "runDate": "2026-10-05",
+      "rows": 3
+    },
+    {
+      "runDate": "2026-10-12",
+      "rows": 3
+    },
+    {
+      "runDate": "2026-10-19",
+      "rows": 3
+    },
+    {
+      "runDate": "2026-10-26",
+      "rows": 3
+    },
+    {
+      "runDate": "2026-11-02",
+      "rows": 3
+    }
+  ],
+  "azgov:Guest-Users-With-High-Permissions.kql": [
+    {
+      "runDate": "2026-09-14",
+      "rows": 4
+    },
+    {
+      "runDate": "2026-09-21",
+      "rows": 4
+    },
+    {
+      "runDate": "2026-09-28",
+      "rows": 4
+    },
+    {
+      "runDate": "2026-10-05",
+      "rows": 4
+    },
+    {
+      "runDate": "2026-10-12",
+      "rows": 4
+    },
+    {
+      "runDate": "2026-10-19",
+      "rows": 3
+    },
+    {
+      "runDate": "2026-10-26",
+      "rows": 3
+    },
+    {
+      "runDate": "2026-11-02",
+      "rows": 3
+    }
+  ],
+  "azgov:Orphaned-Custom-Role-Definitions.kql": [
+    {
+      "runDate": "2026-09-14",
+      "rows": 3
+    },
+    {
+      "runDate": "2026-09-21",
+      "rows": 3
+    },
+    {
+      "runDate": "2026-09-28",
+      "rows": 3
+    },
+    {
+      "runDate": "2026-10-05",
+      "rows": 3
+    },
+    {
+      "runDate": "2026-10-12",
+      "rows": 3
+    },
+    {
+      "runDate": "2026-10-19",
+      "rows": 2
+    },
+    {
+      "runDate": "2026-10-26",
+      "rows": 2
+    },
+    {
+      "runDate": "2026-11-02",
+      "rows": 2
+    }
+  ],
+  "azgov:Orphaned-Role-Assignments.kql": [
+    {
+      "runDate": "2026-09-14",
+      "rows": 8
+    },
+    {
+      "runDate": "2026-09-21",
+      "rows": 9
+    },
+    {
+      "runDate": "2026-09-28",
+      "rows": 9
+    },
+    {
+      "runDate": "2026-10-05",
+      "rows": 8
+    },
+    {
+      "runDate": "2026-10-12",
+      "rows": 6
+    },
+    {
+      "runDate": "2026-10-19",
+      "rows": 6
+    },
+    {
+      "runDate": "2026-10-26",
+      "rows": 5
+    },
+    {
+      "runDate": "2026-11-02",
+      "rows": 5
+    }
+  ],
+  "azgov:Owner-Assignments-To-Non-Groups.kql": [
+    {
+      "runDate": "2026-09-14",
+      "rows": 9
+    },
+    {
+      "runDate": "2026-09-21",
+      "rows": 9
+    },
+    {
+      "runDate": "2026-09-28",
+      "rows": 10
+    },
+    {
+      "runDate": "2026-10-05",
+      "rows": 10
+    },
+    {
+      "runDate": "2026-10-12",
+      "rows": 10
+    },
+    {
+      "runDate": "2026-10-19",
+      "rows": 11
+    },
+    {
+      "runDate": "2026-10-26",
+      "rows": 10
+    },
+    {
+      "runDate": "2026-11-02",
+      "rows": 9
+    }
+  ],
+  "azgov:Owner-Assignments-To-Service-Principals.kql": [
+    {
+      "runDate": "2026-09-14",
+      "rows": 3
+    },
+    {
+      "runDate": "2026-09-21",
+      "rows": 3
+    },
+    {
+      "runDate": "2026-09-28",
+      "rows": 4
+    },
+    {
+      "runDate": "2026-10-05",
+      "rows": 4
+    },
+    {
+      "runDate": "2026-10-12",
+      "rows": 4
+    },
+    {
+      "runDate": "2026-10-19",
+      "rows": 4
+    },
+    {
+      "runDate": "2026-10-26",
+      "rows": 4
+    },
+    {
+      "runDate": "2026-11-02",
+      "rows": 4
+    }
+  ],
+  "azgov:UserAccessAdministrator-Assignments-To-Non-Groups.kql": [
+    {
+      "runDate": "2026-09-14",
+      "rows": 3
+    },
+    {
+      "runDate": "2026-09-21",
+      "rows": 3
+    },
+    {
+      "runDate": "2026-09-28",
+      "rows": 3
+    },
+    {
+      "runDate": "2026-10-05",
+      "rows": 3
+    },
+    {
+      "runDate": "2026-10-12",
+      "rows": 2
+    },
+    {
+      "runDate": "2026-10-19",
+      "rows": 2
+    },
+    {
+      "runDate": "2026-10-26",
+      "rows": 2
+    },
+    {
+      "runDate": "2026-11-02",
+      "rows": 2
+    }
+  ],
+  "governance:Governance-ResourceGroups": [
+    {
+      "runDate": "2026-09-14",
+      "rows": 33
+    },
+    {
+      "runDate": "2026-09-21",
+      "rows": 33
+    },
+    {
+      "runDate": "2026-09-28",
+      "rows": 33
+    },
+    {
+      "runDate": "2026-10-05",
+      "rows": 33
+    },
+    {
+      "runDate": "2026-10-12",
+      "rows": 33
+    },
+    {
+      "runDate": "2026-10-19",
+      "rows": 33
+    },
+    {
+      "runDate": "2026-10-26",
+      "rows": 33
+    },
+    {
+      "runDate": "2026-11-02",
+      "rows": 33
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+[
+  {
+    "DisplayName": "Project Phoenix",
+    "GroupId": "da6e648d-bf17-40db-8f76-4475b0bbdc9b",
+    "Mail": "projectphoenix@azpilot.onmicrosoft.com",
+    "GroupTypes": "Unified",
+    "CreatedDateTime": "2023-06-12T00:00:00Z",
+    "OwnerCount": 0,
+    "Risk": "No owner - governance risk"
+  },
+  {
+    "DisplayName": "Hackathon Q3",
+    "GroupId": "869b3774-639d-41d1-8d7c-00ce5ecd1eed",
+    "Mail": "hackathonq3@azpilot.onmicrosoft.com",
+    "GroupTypes": "Unified",
+    "CreatedDateTime": "2024-01-21T00:00:00Z",
+    "OwnerCount": 0,
+    "Risk": "No owner - governance risk"
+  },
+  {
+    "DisplayName": "Old Marketing Events",
+    "GroupId": "21b84174-249a-46ff-8902-d4ba5be342cf",
+    "Mail": "oldmarketingevents@azpilot.onmicrosoft.com",
+    "GroupTypes": "",
+    "CreatedDateTime": "2023-09-23T00:00:00Z",
+    "OwnerCount": 0,
+    "Risk": "No owner - governance risk"
+  },
+  {
+    "DisplayName": "Intranet Editors",
+    "GroupId": "e19f7ca8-e102-4e35-80ee-2b05a9bc2743",
+    "Mail": "intraneteditors@azpilot.onmicrosoft.com",
+    "GroupTypes": "Unified",
+    "CreatedDateTime": "2024-02-22T00:00:00Z",
+    "OwnerCount": 0,
+    "Risk": "No owner - governance risk"
+  },
+  {
+    "DisplayName": "Partner Collaboration",
+    "GroupId": "a36a4efa-fe37-44d3-983e-47ee2206ee05",
+    "Mail": "partnercollaboration@azpilot.onmicrosoft.com",
+    "GroupTypes": "Unified",
+    "CreatedDateTime": "2024-01-19T00:00:00Z",
+    "OwnerCount": 0,
+    "Risk": "No owner - governance risk"
+  }
+]

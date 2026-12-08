@@ -1,0 +1,208 @@
+[
+  {
+    "name": "nic-vm-crm-web-03-01",
+    "subscriptionId": "52076f5a-975e-4668-8a0a-3bc2cc822bd8",
+    "Resource": "/subscriptions/52076f5a-975e-4668-8a0a-3bc2cc822bd8/resourceGroups/rg-crm-prod-weu-001/providers/Microsoft.Network/networkInterfaces/nic-vm-crm-web-03-01",
+    "resourceGroup": "rg-crm-prod-weu-001",
+    "location": "westeurope",
+    "kind": null,
+    "tags": {
+      "Environment": "Production",
+      "Application": "CRM",
+      "CostCenter": "CC-4174",
+      "Owner": "pavel.keller@azpilot.onmicrosoft.com"
+    },
+    "Details": {
+      "id": "/subscriptions/52076f5a-975e-4668-8a0a-3bc2cc822bd8/resourceGroups/rg-crm-prod-weu-001/providers/microsoft.network/networkinterfaces/nic-vm-crm-web-03-01",
+      "name": "nic-vm-crm-web-03-01",
+      "type": "microsoft.network/networkinterfaces",
+      "tenantId": "0b856d4f-eb2b-4721-9b7c-30788168d4f6",
+      "kind": "",
+      "location": "westeurope",
+      "resourceGroup": "rg-crm-prod-weu-001",
+      "subscriptionId": "52076f5a-975e-4668-8a0a-3bc2cc822bd8",
+      "managedBy": "",
+      "sku": null,
+      "plan": null,
+      "properties": {
+        "provisioningState": "Succeeded",
+        "hostedWorkloads": [],
+        "ipConfigurations": [
+          {
+            "name": "ipconfig1",
+            "properties": {
+              "privateIPAllocationMethod": "Dynamic",
+              "primary": true
+            }
+          }
+        ],
+        "enableAcceleratedNetworking": false,
+        "nicType": "Standard"
+      },
+      "tags": {
+        "Environment": "Production",
+        "Application": "CRM",
+        "CostCenter": "CC-4174",
+        "Owner": "pavel.keller@azpilot.onmicrosoft.com"
+      },
+      "identity": null,
+      "zones": null,
+      "extendedLocation": null
+    }
+  },
+  {
+    "name": "nic-vm-old-web-01-01",
+    "subscriptionId": "52076f5a-975e-4668-8a0a-3bc2cc822bd8",
+    "Resource": "/subscriptions/52076f5a-975e-4668-8a0a-3bc2cc822bd8/resourceGroups/rg-webshop-prod-weu-001/providers/Microsoft.Network/networkInterfaces/nic-vm-old-web-01-01",
+    "resourceGroup": "rg-webshop-prod-weu-001",
+    "location": "westeurope",
+    "kind": null,
+    "tags": {
+      "Environment": "Production",
+      "Application": "Webshop",
+      "CostCenter": "CC-3811",
+      "Owner": "camille.albrecht@azpilot.onmicrosoft.com"
+    },
+    "Details": {
+      "id": "/subscriptions/52076f5a-975e-4668-8a0a-3bc2cc822bd8/resourceGroups/rg-webshop-prod-weu-001/providers/microsoft.network/networkinterfaces/nic-vm-old-web-01-01",
+      "name": "nic-vm-old-web-01-01",
+      "type": "microsoft.network/networkinterfaces",
+      "tenantId": "0b856d4f-eb2b-4721-9b7c-30788168d4f6",
+      "kind": "",
+      "location": "westeurope",
+      "resourceGroup": "rg-webshop-prod-weu-001",
+      "subscriptionId": "52076f5a-975e-4668-8a0a-3bc2cc822bd8",
+      "managedBy": "",
+      "sku": null,
+      "plan": null,
+      "properties": {
+        "provisioningState": "Succeeded",
+        "hostedWorkloads": [],
+        "ipConfigurations": [
+          {
+            "name": "ipconfig1",
+            "properties": {
+              "privateIPAllocationMethod": "Dynamic",
+              "primary": true
+            }
+          }
+        ],
+        "enableAcceleratedNetworking": false,
+        "nicType": "Standard"
+      },
+      "tags": {
+        "Environment": "Production",
+        "Application": "Webshop",
+        "CostCenter": "CC-3811",
+        "Owner": "camille.albrecht@azpilot.onmicrosoft.com"
+      },
+      "identity": null,
+      "zones": null,
+      "extendedLocation": null
+    }
+  },
+  {
+    "name": "nic-vm-old-web-02-01",
+    "subscriptionId": "52076f5a-975e-4668-8a0a-3bc2cc822bd8",
+    "Resource": "/subscriptions/52076f5a-975e-4668-8a0a-3bc2cc822bd8/resourceGroups/rg-webshop-prod-weu-001/providers/Microsoft.Network/networkInterfaces/nic-vm-old-web-02-01",
+    "resourceGroup": "rg-webshop-prod-weu-001",
+    "location": "westeurope",
+    "kind": null,
+    "tags": {
+      "Environment": "Production",
+      "Application": "Webshop",
+      "CostCenter": "CC-3811",
+      "Owner": "camille.albrecht@azpilot.onmicrosoft.com"
+    },
+    "Details": {
+      "id": "/subscriptions/52076f5a-975e-4668-8a0a-3bc2cc822bd8/resourceGroups/rg-webshop-prod-weu-001/providers/microsoft.network/networkinterfaces/nic-vm-old-web-02-01",
+      "name": "nic-vm-old-web-02-01",
+      "type": "microsoft.network/networkinterfaces",
+      "tenantId": "0b856d4f-eb2b-4721-9b7c-30788168d4f6",
+      "kind": "",
+      "location": "westeurope",
+      "resourceGroup": "rg-webshop-prod-weu-001",
+      "subscriptionId": "52076f5a-975e-4668-8a0a-3bc2cc822bd8",
+      "managedBy": "",
+      "sku": null,
+      "plan": null,
+      "properties": {
+        "provisioningState": "Succeeded",
+        "hostedWorkloads": [],
+        "ipConfigurations": [
+          {
+            "name": "ipconfig1",
+            "properties": {
+              "privateIPAllocationMethod": "Dynamic",
+              "primary": true
+            }
+          }
+        ],
+        "enableAcceleratedNetworking": false,
+        "nicType": "Standard"
+      },
+      "tags": {
+        "Environment": "Production",
+        "Application": "Webshop",
+        "CostCenter": "CC-3811",
+        "Owner": "camille.albrecht@azpilot.onmicrosoft.com"
+      },
+      "identity": null,
+      "zones": null,
+      "extendedLocation": null
+    }
+  },
+  {
+    "name": "nic-hackathon-gpu-01",
+    "subscriptionId": "d33771c9-5553-4270-b587-4c70fa888e64",
+    "Resource": "/subscriptions/d33771c9-5553-4270-b587-4c70fa888e64/resourceGroups/rg-hackathon-q3-weu-001/providers/Microsoft.Network/networkInterfaces/nic-hackathon-gpu-01",
+    "resourceGroup": "rg-hackathon-q3-weu-001",
+    "location": "westeurope",
+    "kind": null,
+    "tags": {
+      "Environment": "Sandbox",
+      "Application": "Hackathon",
+      "CostCenter": "CC-2788",
+      "Owner": "mei.jensen@azpilot.onmicrosoft.com",
+      "Expiration": "2026-10-21"
+    },
+    "Details": {
+      "id": "/subscriptions/d33771c9-5553-4270-b587-4c70fa888e64/resourceGroups/rg-hackathon-q3-weu-001/providers/microsoft.network/networkinterfaces/nic-hackathon-gpu-01",
+      "name": "nic-hackathon-gpu-01",
+      "type": "microsoft.network/networkinterfaces",
+      "tenantId": "0b856d4f-eb2b-4721-9b7c-30788168d4f6",
+      "kind": "",
+      "location": "westeurope",
+      "resourceGroup": "rg-hackathon-q3-weu-001",
+      "subscriptionId": "d33771c9-5553-4270-b587-4c70fa888e64",
+      "managedBy": "",
+      "sku": null,
+      "plan": null,
+      "properties": {
+        "provisioningState": "Succeeded",
+        "hostedWorkloads": [],
+        "ipConfigurations": [
+          {
+            "name": "ipconfig1",
+            "properties": {
+              "privateIPAllocationMethod": "Dynamic",
+              "primary": true
+            }
+          }
+        ],
+        "enableAcceleratedNetworking": false,
+        "nicType": "Standard"
+      },
+      "tags": {
+        "Environment": "Sandbox",
+        "Application": "Hackathon",
+        "CostCenter": "CC-2788",
+        "Owner": "mei.jensen@azpilot.onmicrosoft.com",
+        "Expiration": "2026-10-21"
+      },
+      "identity": null,
+      "zones": null,
+      "extendedLocation": null
+    }
+  }
+]

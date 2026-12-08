@@ -1,0 +1,21 @@
+# Description: API Connections that not related to any Logic App.
+resources
+| where type =~ 'Microsoft.Web/connections'
+| extend displayName = tostring(properties.displayName),
+    apiType = tostring(properties.api.name),
+    status = tostring(properties.statuses[0].status)
+| project subscriptionId, Resource = id, apiName = name, displayName, apiType, status, resourceGroup, tags, location
+| join kind = leftouter (
+    resources
+    | where type == 'microsoft.logic/workflows'
+    | extend resourceGroup, location, subscriptionId, properties
+    | extend var_json = properties["parameters"]["$connections"]["value"]
+	| mvexpand var_connection = var_json
+    | where notnull(var_connection)
+    | extend connectionId = extract("connectionId\":\"(.*?)\"", 1, tostring(var_connection))
+    | project connectionId, name
+    )
+    on $left.Resource == $right.connectionId
+| where connectionId == ""
+| extend Details = pack_all()
+| project name = apiName, displayName, apiType, status, subscriptionId, Resource, resourceGroup, location, tags, Details

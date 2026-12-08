@@ -1,0 +1,32 @@
+[
+  {
+    "AssignmentName": "a1b2c3d4e5f6",
+    "DisplayName": "Allowed locations (2023)",
+    "ScopeType": "Resource group",
+    "Scope": "/subscriptions/d33771c9-5553-4270-b587-4c70fa888e64/resourceGroups/rg-test-1",
+    "SubscriptionId": "d33771c9-5553-4270-b587-4c70fa888e64",
+    "EnforcementMode": "Default",
+    "MissingDefinitionId": "/subscriptions/d33771c9-5553-4270-b587-4c70fa888e64/providers/Microsoft.Authorization/policyDefinitions/azpilot-allowed-locations-2023-old",
+    "AssignmentId": "/subscriptions/d33771c9-5553-4270-b587-4c70fa888e64/resourceGroups/rg-test-1/providers/Microsoft.Authorization/policyAssignments/a1b2c3d4e5f6"
+  },
+  {
+    "AssignmentName": "b7c8d9e0f1a2",
+    "DisplayName": "Require tag Owner on resource groups (retired)",
+    "ScopeType": "Resource group",
+    "Scope": "/subscriptions/a60770d4-0ea5-487a-bf4d-9c9d9b3a7120/resourceGroups/rg-temp-migration-test",
+    "SubscriptionId": "a60770d4-0ea5-487a-bf4d-9c9d9b3a7120",
+    "EnforcementMode": "Default",
+    "MissingDefinitionId": "/subscriptions/a60770d4-0ea5-487a-bf4d-9c9d9b3a7120/providers/Microsoft.Authorization/policyDefinitions/azpilot-require-owner-tag-v1",
+    "AssignmentId": "/subscriptions/a60770d4-0ea5-487a-bf4d-9c9d9b3a7120/resourceGroups/rg-temp-migration-test/providers/Microsoft.Authorization/policyAssignments/b7c8d9e0f1a2"
+  },
+  {
+    "AssignmentName": "c3d4e5f6a7b8",
+    "DisplayName": "Audit VM SKUs (legacy)",
+    "ScopeType": "Subscription",
+    "Scope": "/subscriptions/d33771c9-5553-4270-b587-4c70fa888e64",
+    "SubscriptionId": "d33771c9-5553-4270-b587-4c70fa888e64",
+    "EnforcementMode": "Default",
+    "MissingDefinitionId": "/subscriptions/d33771c9-5553-4270-b587-4c70fa888e64/providers/Microsoft.Authorization/policyDefinitions/azpilot-vm-sku-audit",
+    "AssignmentId": "/subscriptions/d33771c9-5553-4270-b587-4c70fa888e64/providers/Microsoft.Authorization/policyAssignments/c3d4e5f6a7b8"
+  }
+]

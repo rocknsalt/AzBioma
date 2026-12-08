@@ -1,0 +1,88 @@
+[
+  {
+    "name": "pe-sqlerp-test-weu",
+    "subscriptionId": "a60770d4-0ea5-487a-bf4d-9c9d9b3a7120",
+    "Resource": "/subscriptions/a60770d4-0ea5-487a-bf4d-9c9d9b3a7120/resourceGroups/rg-erp-test-weu-001/providers/Microsoft.Network/privateEndpoints/pe-sqlerp-test-weu",
+    "resourceGroup": "rg-erp-test-weu-001",
+    "location": "westeurope",
+    "serviceName": "sql-erp-test-weu-01",
+    "serviceTypeEnum": "microsoft.sql/servers",
+    "groupIds": "sqlServer",
+    "vnetId": "/subscriptions/a60770d4-0ea5-487a-bf4d-9c9d9b3a7120/resourceGroups/rg-erp-test-weu-001/providers/Microsoft.Network/virtualNetworks/vnet-spoke-erp-nonprod-weu",
+    "vnetName": "vnet-spoke-erp-nonprod-weu",
+    "subnetId": "/subscriptions/a60770d4-0ea5-487a-bf4d-9c9d9b3a7120/resourceGroups/rg-erp-test-weu-001/providers/Microsoft.Network/virtualNetworks/vnet-spoke-erp-nonprod-weu/subnets/snet-private-endpoints",
+    "subnetName": "snet-private-endpoints",
+    "tags": {
+      "Environment": "Staging",
+      "Application": "ERP",
+      "CostCenter": "CC-1770",
+      "Owner": "mei.jensen@azpilot.onmicrosoft.com"
+    },
+    "Details": {
+      "id": "/subscriptions/a60770d4-0ea5-487a-bf4d-9c9d9b3a7120/resourceGroups/rg-erp-test-weu-001/providers/microsoft.network/privateendpoints/pe-sqlerp-test-weu",
+      "name": "pe-sqlerp-test-weu",
+      "type": "microsoft.network/privateendpoints",
+      "tenantId": "0b856d4f-eb2b-4721-9b7c-30788168d4f6",
+      "kind": "",
+      "location": "westeurope",
+      "resourceGroup": "rg-erp-test-weu-001",
+      "subscriptionId": "a60770d4-0ea5-487a-bf4d-9c9d9b3a7120",
+      "managedBy": "",
+      "sku": null,
+      "plan": null,
+      "properties": {},
+      "tags": {
+        "Environment": "Staging",
+        "Application": "ERP",
+        "CostCenter": "CC-1770",
+        "Owner": "mei.jensen@azpilot.onmicrosoft.com"
+      },
+      "identity": null,
+      "zones": null,
+      "extendedLocation": null
+    }
+  },
+  {
+    "name": "pe-stdpdev-blob-weu",
+    "subscriptionId": "a60770d4-0ea5-487a-bf4d-9c9d9b3a7120",
+    "Resource": "/subscriptions/a60770d4-0ea5-487a-bf4d-9c9d9b3a7120/resourceGroups/rg-data-platform-dev-weu-001/providers/Microsoft.Network/privateEndpoints/pe-stdpdev-blob-weu",
+    "resourceGroup": "rg-data-platform-dev-weu-001",
+    "location": "westeurope",
+    "serviceName": "stdpdevoldweu001",
+    "serviceTypeEnum": "microsoft.storage/storageaccounts",
+    "groupIds": "blob",
+    "vnetId": "/subscriptions/a60770d4-0ea5-487a-bf4d-9c9d9b3a7120/resourceGroups/rg-data-platform-dev-weu-001/providers/Microsoft.Network/virtualNetworks/vnet-spoke-dp-nonprod-weu",
+    "vnetName": "vnet-spoke-dp-nonprod-weu",
+    "subnetId": "/subscriptions/a60770d4-0ea5-487a-bf4d-9c9d9b3a7120/resourceGroups/rg-data-platform-dev-weu-001/providers/Microsoft.Network/virtualNetworks/vnet-spoke-dp-nonprod-weu/subnets/snet-private-endpoints",
+    "subnetName": "snet-private-endpoints",
+    "tags": {
+      "Environment": "Development",
+      "Application": "Data Platform",
+      "CostCenter": "CC-1478",
+      "Owner": "farah.svensson@azpilot.onmicrosoft.com"
+    },
+    "Details": {
+      "id": "/subscriptions/a60770d4-0ea5-487a-bf4d-9c9d9b3a7120/resourceGroups/rg-data-platform-dev-weu-001/providers/microsoft.network/privateendpoints/pe-stdpdev-blob-weu",
+      "name": "pe-stdpdev-blob-weu",
+      "type": "microsoft.network/privateendpoints",
+      "tenantId": "0b856d4f-eb2b-4721-9b7c-30788168d4f6",
+      "kind": "",
+      "location": "westeurope",
+      "resourceGroup": "rg-data-platform-dev-weu-001",
+      "subscriptionId": "a60770d4-0ea5-487a-bf4d-9c9d9b3a7120",
+      "managedBy": "",
+      "sku": null,
+      "plan": null,
+      "properties": {},
+      "tags": {
+        "Environment": "Development",
+        "Application": "Data Platform",
+        "CostCenter": "CC-1478",
+        "Owner": "farah.svensson@azpilot.onmicrosoft.com"
+      },
+      "identity": null,
+      "zones": null,
+      "extendedLocation": null
+    }
+  }
+]

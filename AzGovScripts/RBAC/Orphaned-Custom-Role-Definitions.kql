@@ -1,0 +1,18 @@
+# Description: Custom role definitions that have no role assignment anywhere — tenant wide
+// Matched by role GUID: an assignment may reference the role through any of its assignable scopes.
+authorizationresources
+| where type =~ 'microsoft.authorization/roledefinitions'
+| where tostring(properties.type) =~ 'CustomRole'
+| extend roleGuid = tolower(name)
+| join kind=leftouter (
+    authorizationresources
+    | where type =~ 'microsoft.authorization/roleassignments'
+    | summarize assignments = count() by roleGuid = tolower(tostring(split(tostring(properties.roleDefinitionId), '/')[-1]))
+) on roleGuid
+| where isnull(assignments)
+| summarize AssignableScopes = strcat_array(make_set(tostring(properties.assignableScopes)), '; '),
+            SubscriptionId = any(subscriptionId),
+            Description = any(tostring(properties.description)),
+            RoleDefinitionId = any(id)
+          by RoleName = tostring(properties.roleName), RoleGuid = roleGuid
+| order by RoleName asc

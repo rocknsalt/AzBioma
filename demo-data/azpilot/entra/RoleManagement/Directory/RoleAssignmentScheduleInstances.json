@@ -1,0 +1,146 @@
+[
+  {
+    "id": "cc832163-2fae-4a6b-82f4-35c1cb7b5bf9_62e90394-69f5-4237-9190-012177145e10_e076eb",
+    "principalId": "cc832163-2fae-4a6b-82f4-35c1cb7b5bf9",
+    "roleDefinitionId": "62e90394-69f5-4237-9190-012177145e10",
+    "directoryScopeId": "/",
+    "appScopeId": null,
+    "startDateTime": "2025-09-28T00:00:00Z",
+    "endDateTime": null,
+    "memberType": "Direct",
+    "assignmentType": "Assigned",
+    "principal": {
+      "@odata.type": "#microsoft.graph.user",
+      "id": "cc832163-2fae-4a6b-82f4-35c1cb7b5bf9",
+      "displayName": "Julia Jensen",
+      "userPrincipalName": "julia.jensen@azpilot.onmicrosoft.com",
+      "accountEnabled": true
+    }
+  },
+  {
+    "id": "c6a5c3ef-6cce-4e55-85a7-051224b01d3c_62e90394-69f5-4237-9190-012177145e10_a9d434",
+    "principalId": "c6a5c3ef-6cce-4e55-85a7-051224b01d3c",
+    "roleDefinitionId": "62e90394-69f5-4237-9190-012177145e10",
+    "directoryScopeId": "/",
+    "appScopeId": null,
+    "startDateTime": "2025-09-28T00:00:00Z",
+    "endDateTime": null,
+    "memberType": "Direct",
+    "assignmentType": "Assigned",
+    "principal": {
+      "@odata.type": "#microsoft.graph.user",
+      "id": "c6a5c3ef-6cce-4e55-85a7-051224b01d3c",
+      "displayName": "Camille Albrecht",
+      "userPrincipalName": "camille.albrecht@azpilot.onmicrosoft.com",
+      "accountEnabled": true
+    }
+  },
+  {
+    "id": "cb1d4c71-1cd9-45b3-9e69-83e19391b259_fe930be7-5e62-47db-91af-98c3a49a38b1_cdc9fd",
+    "principalId": "cb1d4c71-1cd9-45b3-9e69-83e19391b259",
+    "roleDefinitionId": "fe930be7-5e62-47db-91af-98c3a49a38b1",
+    "directoryScopeId": "/",
+    "appScopeId": null,
+    "startDateTime": "2025-09-28T00:00:00Z",
+    "endDateTime": null,
+    "memberType": "Direct",
+    "assignmentType": "Assigned",
+    "principal": {
+      "@odata.type": "#microsoft.graph.user",
+      "id": "cb1d4c71-1cd9-45b3-9e69-83e19391b259",
+      "displayName": "Farah Svensson",
+      "userPrincipalName": "farah.svensson@azpilot.onmicrosoft.com",
+      "accountEnabled": true
+    }
+  },
+  {
+    "id": "69832856-f4e9-4073-8db0-f8aabd29a9a8_fe930be7-5e62-47db-91af-98c3a49a38b1_6aa47b",
+    "principalId": "69832856-f4e9-4073-8db0-f8aabd29a9a8",
+    "roleDefinitionId": "fe930be7-5e62-47db-91af-98c3a49a38b1",
+    "directoryScopeId": "/",
+    "appScopeId": null,
+    "startDateTime": "2025-09-28T00:00:00Z",
+    "endDateTime": null,
+    "memberType": "Direct",
+    "assignmentType": "Assigned",
+    "principal": {
+      "@odata.type": "#microsoft.graph.user",
+      "id": "69832856-f4e9-4073-8db0-f8aabd29a9a8",
+      "displayName": "Mei Jensen",
+      "userPrincipalName": "mei.jensen@azpilot.onmicrosoft.com",
+      "accountEnabled": true
+    }
+  },
+  {
+    "id": "cd86e8d1-3e99-4a04-8430-699660eb6c12_62e90394-69f5-4237-9190-012177145e10_190f61",
+    "principalId": "cd86e8d1-3e99-4a04-8430-699660eb6c12",
+    "roleDefinitionId": "62e90394-69f5-4237-9190-012177145e10",
+    "directoryScopeId": "/",
+    "appScopeId": null,
+    "startDateTime": "2025-09-28T00:00:00Z",
+    "endDateTime": null,
+    "memberType": "Direct",
+    "assignmentType": "Assigned",
+    "principal": {
+      "@odata.type": "#microsoft.graph.user",
+      "id": "cd86e8d1-3e99-4a04-8430-699660eb6c12",
+      "displayName": "Laila Bianchi",
+      "userPrincipalName": "laila.bianchi@azpilot.onmicrosoft.com",
+      "accountEnabled": true
+    }
+  },
+  {
+    "id": "c3896838-4538-442c-9463-a0dbcc1435f1_729827e3-9c14-49f7-bb1b-9608f156bbb8_0bb1e6",
+    "principalId": "c3896838-4538-442c-9463-a0dbcc1435f1",
+    "roleDefinitionId": "729827e3-9c14-49f7-bb1b-9608f156bbb8",
+    "directoryScopeId": "/",
+    "appScopeId": null,
+    "startDateTime": "2025-09-28T00:00:00Z",
+    "endDateTime": null,
+    "memberType": "Direct",
+    "assignmentType": "Assigned",
+    "principal": {
+      "@odata.type": "#microsoft.graph.user",
+      "id": "c3896838-4538-442c-9463-a0dbcc1435f1",
+      "displayName": "Alicja Grabowski",
+      "userPrincipalName": "alicja.grabowski@azpilot.onmicrosoft.com",
+      "accountEnabled": true
+    }
+  },
+  {
+    "id": "4747d219-c7ef-4d48-87dd-8fe8d5097239_f28a1f50-f6e7-4571-818b-6a12f2af6b6c_f5b7c0",
+    "principalId": "4747d219-c7ef-4d48-87dd-8fe8d5097239",
+    "roleDefinitionId": "f28a1f50-f6e7-4571-818b-6a12f2af6b6c",
+    "directoryScopeId": "/",
+    "appScopeId": null,
+    "startDateTime": "2025-09-28T00:00:00Z",
+    "endDateTime": null,
+    "memberType": "Direct",
+    "assignmentType": "Assigned",
+    "principal": {
+      "@odata.type": "#microsoft.graph.user",
+      "id": "4747d219-c7ef-4d48-87dd-8fe8d5097239",
+      "displayName": "Sofia Zielinski",
+      "userPrincipalName": "sofia.zielinski@azpilot.onmicrosoft.com",
+      "accountEnabled": true
+    }
+  },
+  {
+    "id": "283bb7a8-cb9b-4369-b0a9-589727c62b8c_194ae4cb-b126-40b2-bd5b-6091b380977d_649696",
+    "principalId": "283bb7a8-cb9b-4369-b0a9-589727c62b8c",
+    "roleDefinitionId": "194ae4cb-b126-40b2-bd5b-6091b380977d",
+    "directoryScopeId": "/",
+    "appScopeId": null,
+    "startDateTime": "2025-09-28T00:00:00Z",
+    "endDateTime": null,
+    "memberType": "Direct",
+    "assignmentType": "Assigned",
+    "principal": {
+      "@odata.type": "#microsoft.graph.user",
+      "id": "283bb7a8-cb9b-4369-b0a9-589727c62b8c",
+      "displayName": "Mateusz Demir",
+      "userPrincipalName": "mateusz.demir@azpilot.onmicrosoft.com",
+      "accountEnabled": true
+    }
+  }
+]

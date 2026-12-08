@@ -1,0 +1,35 @@
+[
+  {
+    "name": "vnet-test-1",
+    "subscriptionId": "d33771c9-5553-4270-b587-4c70fa888e64",
+    "Resource": "/subscriptions/d33771c9-5553-4270-b587-4c70fa888e64/resourceGroups/rg-test-1/providers/Microsoft.Network/virtualNetworks/vnet-test-1",
+    "resourceGroup": "rg-test-1",
+    "location": "westeurope",
+    "tags": null,
+    "Details": {
+      "id": "/subscriptions/d33771c9-5553-4270-b587-4c70fa888e64/resourceGroups/rg-test-1/providers/microsoft.network/virtualnetworks/vnet-test-1",
+      "name": "vnet-test-1",
+      "type": "microsoft.network/virtualnetworks",
+      "tenantId": "0b856d4f-eb2b-4721-9b7c-30788168d4f6",
+      "kind": "",
+      "location": "westeurope",
+      "resourceGroup": "rg-test-1",
+      "subscriptionId": "d33771c9-5553-4270-b587-4c70fa888e64",
+      "managedBy": "",
+      "sku": null,
+      "plan": null,
+      "properties": {
+        "addressSpace": {
+          "addressPrefixes": [
+            "10.99.0.0/16"
+          ]
+        },
+        "subnets": []
+      },
+      "tags": null,
+      "identity": null,
+      "zones": null,
+      "extendedLocation": null
+    }
+  }
+]

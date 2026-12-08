@@ -1,0 +1,58 @@
+[
+  {
+    "RoleName": "Owner",
+    "PrincipalId": "34aef1de-0bf3-4451-8147-7f1bd42c0cfb",
+    "PrincipalType": "ServicePrincipal",
+    "PrincipalName": "azpilot-backup-agent",
+    "PrincipalUPN": "",
+    "PrincipalAppId": "6d567431-2427-4915-bf1f-553a4eeb2b15",
+    "UserType": "",
+    "ScopeType": "Resource group",
+    "Scope": "/subscriptions/52076f5a-975e-4668-8a0a-3bc2cc822bd8/resourceGroups/rg-backup-prod-weu-001",
+    "SubscriptionId": "52076f5a-975e-4668-8a0a-3bc2cc822bd8",
+    "CreatedOn": "2025-08-13T00:00:00.0000000Z",
+    "AssignmentId": "/subscriptions/52076f5a-975e-4668-8a0a-3bc2cc822bd8/resourceGroups/rg-backup-prod-weu-001/providers/Microsoft.Authorization/roleAssignments/0e648a5a-495a-4494-a876-8eb46f93e041"
+  },
+  {
+    "RoleName": "Owner",
+    "PrincipalId": "c4cbf646-d220-4695-b369-c85627719895",
+    "PrincipalType": "ServicePrincipal",
+    "PrincipalName": "azpilot-graph-automation",
+    "PrincipalUPN": "",
+    "PrincipalAppId": "6282a447-2d1c-4f02-af0f-5753e7522d00",
+    "UserType": "",
+    "ScopeType": "Resource group",
+    "Scope": "/subscriptions/52076f5a-975e-4668-8a0a-3bc2cc822bd8/resourceGroups/rg-monitoring-prod-weu-001",
+    "SubscriptionId": "52076f5a-975e-4668-8a0a-3bc2cc822bd8",
+    "CreatedOn": "2026-07-18T00:00:00.0000000Z",
+    "AssignmentId": "/subscriptions/52076f5a-975e-4668-8a0a-3bc2cc822bd8/resourceGroups/rg-monitoring-prod-weu-001/providers/Microsoft.Authorization/roleAssignments/aaa1b10e-c1d8-4fbe-b953-62f38eb33f0e"
+  },
+  {
+    "RoleName": "Owner",
+    "PrincipalId": "6f896b82-ee64-4c74-ba1e-c563a5937aaf",
+    "PrincipalType": "ServicePrincipal",
+    "PrincipalName": "azpilot-devops-pipeline",
+    "PrincipalUPN": "",
+    "PrincipalAppId": "8d081efb-4289-4553-816e-5fc6330b0c3d",
+    "UserType": "",
+    "ScopeType": "Resource group",
+    "Scope": "/subscriptions/a60770d4-0ea5-487a-bf4d-9c9d9b3a7120/resourceGroups/rg-devops-shared-weu-001",
+    "SubscriptionId": "a60770d4-0ea5-487a-bf4d-9c9d9b3a7120",
+    "CreatedOn": "2026-01-25T00:00:00.0000000Z",
+    "AssignmentId": "/subscriptions/a60770d4-0ea5-487a-bf4d-9c9d9b3a7120/resourceGroups/rg-devops-shared-weu-001/providers/Microsoft.Authorization/roleAssignments/357f7747-93a9-4a95-82d2-b146ac7fe12e"
+  },
+  {
+    "RoleName": "Owner",
+    "PrincipalId": "7c274e6e-4085-43a8-b82d-51afd2790a67",
+    "PrincipalType": "ServicePrincipal",
+    "PrincipalName": "azpilot-terraform-sp",
+    "PrincipalUPN": "",
+    "PrincipalAppId": "b789cc77-8933-4dc5-8fd1-13f55d80abf4",
+    "UserType": "",
+    "ScopeType": "Subscription",
+    "Scope": "/subscriptions/a60770d4-0ea5-487a-bf4d-9c9d9b3a7120",
+    "SubscriptionId": "a60770d4-0ea5-487a-bf4d-9c9d9b3a7120",
+    "CreatedOn": "2026-04-15T00:00:00.0000000Z",
+    "AssignmentId": "/subscriptions/a60770d4-0ea5-487a-bf4d-9c9d9b3a7120/providers/Microsoft.Authorization/roleAssignments/88b133f8-3b7c-4ae6-9c42-1cb5604172b9"
+  }
+]

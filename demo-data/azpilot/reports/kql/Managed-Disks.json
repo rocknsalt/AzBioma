@@ -1,0 +1,410 @@
+[
+  {
+    "name": "vm-erp-app-old-01_OsDisk_1_c41d9e0a2b7f4f1c8d3a6b5e9f0c1d2e",
+    "subscriptionId": "52076f5a-975e-4668-8a0a-3bc2cc822bd8",
+    "Resource": "/subscriptions/52076f5a-975e-4668-8a0a-3bc2cc822bd8/resourceGroups/rg-erp-prod-weu-001/providers/Microsoft.Compute/disks/vm-erp-app-old-01_OsDisk_1_c41d9e0a2b7f4f1c8d3a6b5e9f0c1d2e",
+    "resourceGroup": "rg-erp-prod-weu-001",
+    "location": "westeurope",
+    "diskType": "Premium_LRS",
+    "diskSizeGB": 127,
+    "timeCreated": "2025-11-14T00:00:00.0000000Z",
+    "tags": {
+      "Environment": "Production",
+      "Application": "ERP",
+      "CostCenter": "CC-1770",
+      "Owner": "mei.jensen@azpilot.onmicrosoft.com"
+    },
+    "Details": {
+      "id": "/subscriptions/52076f5a-975e-4668-8a0a-3bc2cc822bd8/resourceGroups/rg-erp-prod-weu-001/providers/microsoft.compute/disks/vm-erp-app-old-01_OsDisk_1_c41d9e0a2b7f4f1c8d3a6b5e9f0c1d2e",
+      "name": "vm-erp-app-old-01_OsDisk_1_c41d9e0a2b7f4f1c8d3a6b5e9f0c1d2e",
+      "type": "microsoft.compute/disks",
+      "tenantId": "0b856d4f-eb2b-4721-9b7c-30788168d4f6",
+      "kind": "",
+      "location": "westeurope",
+      "resourceGroup": "rg-erp-prod-weu-001",
+      "subscriptionId": "52076f5a-975e-4668-8a0a-3bc2cc822bd8",
+      "managedBy": "",
+      "sku": {
+        "name": "Premium_LRS",
+        "tier": "Premium"
+      },
+      "plan": null,
+      "properties": {
+        "diskSizeGB": 127,
+        "diskState": "Unattached",
+        "timeCreated": "2025-11-14T00:00:00.0000000Z",
+        "osType": "Windows",
+        "encryption": {
+          "type": "EncryptionAtRestWithPlatformKey"
+        },
+        "networkAccessPolicy": "AllowAll",
+        "provisioningState": "Succeeded"
+      },
+      "tags": {
+        "Environment": "Production",
+        "Application": "ERP",
+        "CostCenter": "CC-1770",
+        "Owner": "mei.jensen@azpilot.onmicrosoft.com"
+      },
+      "identity": null,
+      "zones": null,
+      "extendedLocation": null
+    }
+  },
+  {
+    "name": "vm-erp-app-old-01_DataDisk_0",
+    "subscriptionId": "52076f5a-975e-4668-8a0a-3bc2cc822bd8",
+    "Resource": "/subscriptions/52076f5a-975e-4668-8a0a-3bc2cc822bd8/resourceGroups/rg-erp-prod-weu-001/providers/Microsoft.Compute/disks/vm-erp-app-old-01_DataDisk_0",
+    "resourceGroup": "rg-erp-prod-weu-001",
+    "location": "westeurope",
+    "diskType": "Premium_LRS",
+    "diskSizeGB": 512,
+    "timeCreated": "2025-07-16T00:00:00.0000000Z",
+    "tags": {
+      "Environment": "Production",
+      "Application": "ERP",
+      "CostCenter": "CC-1770",
+      "Owner": "mei.jensen@azpilot.onmicrosoft.com"
+    },
+    "Details": {
+      "id": "/subscriptions/52076f5a-975e-4668-8a0a-3bc2cc822bd8/resourceGroups/rg-erp-prod-weu-001/providers/microsoft.compute/disks/vm-erp-app-old-01_DataDisk_0",
+      "name": "vm-erp-app-old-01_DataDisk_0",
+      "type": "microsoft.compute/disks",
+      "tenantId": "0b856d4f-eb2b-4721-9b7c-30788168d4f6",
+      "kind": "",
+      "location": "westeurope",
+      "resourceGroup": "rg-erp-prod-weu-001",
+      "subscriptionId": "52076f5a-975e-4668-8a0a-3bc2cc822bd8",
+      "managedBy": "",
+      "sku": {
+        "name": "Premium_LRS",
+        "tier": "Premium"
+      },
+      "plan": null,
+      "properties": {
+        "diskSizeGB": 512,
+        "diskState": "Unattached",
+        "timeCreated": "2025-07-16T00:00:00.0000000Z",
+        "encryption": {
+          "type": "EncryptionAtRestWithPlatformKey"
+        },
+        "networkAccessPolicy": "AllowAll",
+        "provisioningState": "Succeeded"
+      },
+      "tags": {
+        "Environment": "Production",
+        "Application": "ERP",
+        "CostCenter": "CC-1770",
+        "Owner": "mei.jensen@azpilot.onmicrosoft.com"
+      },
+      "identity": null,
+      "zones": null,
+      "extendedLocation": null
+    }
+  },
+  {
+    "name": "disk-sql-restore-temp-01",
+    "subscriptionId": "a60770d4-0ea5-487a-bf4d-9c9d9b3a7120",
+    "Resource": "/subscriptions/a60770d4-0ea5-487a-bf4d-9c9d9b3a7120/resourceGroups/rg-erp-test-weu-001/providers/Microsoft.Compute/disks/disk-sql-restore-temp-01",
+    "resourceGroup": "rg-erp-test-weu-001",
+    "location": "westeurope",
+    "diskType": "StandardSSD_LRS",
+    "diskSizeGB": 1024,
+    "timeCreated": "2026-04-05T00:00:00.0000000Z",
+    "tags": {
+      "Environment": "Staging",
+      "Application": "ERP",
+      "CostCenter": "CC-1770",
+      "Owner": "mei.jensen@azpilot.onmicrosoft.com"
+    },
+    "Details": {
+      "id": "/subscriptions/a60770d4-0ea5-487a-bf4d-9c9d9b3a7120/resourceGroups/rg-erp-test-weu-001/providers/microsoft.compute/disks/disk-sql-restore-temp-01",
+      "name": "disk-sql-restore-temp-01",
+      "type": "microsoft.compute/disks",
+      "tenantId": "0b856d4f-eb2b-4721-9b7c-30788168d4f6",
+      "kind": "",
+      "location": "westeurope",
+      "resourceGroup": "rg-erp-test-weu-001",
+      "subscriptionId": "a60770d4-0ea5-487a-bf4d-9c9d9b3a7120",
+      "managedBy": "",
+      "sku": {
+        "name": "StandardSSD_LRS",
+        "tier": "Standard"
+      },
+      "plan": null,
+      "properties": {
+        "diskSizeGB": 1024,
+        "diskState": "Unattached",
+        "timeCreated": "2026-04-05T00:00:00.0000000Z",
+        "encryption": {
+          "type": "EncryptionAtRestWithPlatformKey"
+        },
+        "networkAccessPolicy": "AllowAll",
+        "provisioningState": "Succeeded"
+      },
+      "tags": {
+        "Environment": "Staging",
+        "Application": "ERP",
+        "CostCenter": "CC-1770",
+        "Owner": "mei.jensen@azpilot.onmicrosoft.com"
+      },
+      "identity": null,
+      "zones": null,
+      "extendedLocation": null
+    }
+  },
+  {
+    "name": "vm-crm-web-03_OsDisk_1_7a02f1c9e4d84b3a9c5e6d7f8a9b0c1d",
+    "subscriptionId": "52076f5a-975e-4668-8a0a-3bc2cc822bd8",
+    "Resource": "/subscriptions/52076f5a-975e-4668-8a0a-3bc2cc822bd8/resourceGroups/rg-crm-prod-weu-001/providers/Microsoft.Compute/disks/vm-crm-web-03_OsDisk_1_7a02f1c9e4d84b3a9c5e6d7f8a9b0c1d",
+    "resourceGroup": "rg-crm-prod-weu-001",
+    "location": "westeurope",
+    "diskType": "StandardSSD_LRS",
+    "diskSizeGB": 64,
+    "timeCreated": "2025-12-16T00:00:00.0000000Z",
+    "tags": {
+      "Environment": "Production",
+      "Application": "CRM",
+      "CostCenter": "CC-4174",
+      "Owner": "pavel.keller@azpilot.onmicrosoft.com"
+    },
+    "Details": {
+      "id": "/subscriptions/52076f5a-975e-4668-8a0a-3bc2cc822bd8/resourceGroups/rg-crm-prod-weu-001/providers/microsoft.compute/disks/vm-crm-web-03_OsDisk_1_7a02f1c9e4d84b3a9c5e6d7f8a9b0c1d",
+      "name": "vm-crm-web-03_OsDisk_1_7a02f1c9e4d84b3a9c5e6d7f8a9b0c1d",
+      "type": "microsoft.compute/disks",
+      "tenantId": "0b856d4f-eb2b-4721-9b7c-30788168d4f6",
+      "kind": "",
+      "location": "westeurope",
+      "resourceGroup": "rg-crm-prod-weu-001",
+      "subscriptionId": "52076f5a-975e-4668-8a0a-3bc2cc822bd8",
+      "managedBy": "",
+      "sku": {
+        "name": "StandardSSD_LRS",
+        "tier": "Standard"
+      },
+      "plan": null,
+      "properties": {
+        "diskSizeGB": 64,
+        "diskState": "Unattached",
+        "timeCreated": "2025-12-16T00:00:00.0000000Z",
+        "osType": "Windows",
+        "encryption": {
+          "type": "EncryptionAtRestWithPlatformKey"
+        },
+        "networkAccessPolicy": "AllowAll",
+        "provisioningState": "Succeeded"
+      },
+      "tags": {
+        "Environment": "Production",
+        "Application": "CRM",
+        "CostCenter": "CC-4174",
+        "Owner": "pavel.keller@azpilot.onmicrosoft.com"
+      },
+      "identity": null,
+      "zones": null,
+      "extendedLocation": null
+    }
+  },
+  {
+    "name": "datadisk-dp-staging-old",
+    "subscriptionId": "52076f5a-975e-4668-8a0a-3bc2cc822bd8",
+    "Resource": "/subscriptions/52076f5a-975e-4668-8a0a-3bc2cc822bd8/resourceGroups/rg-data-platform-prod-weu-001/providers/Microsoft.Compute/disks/datadisk-dp-staging-old",
+    "resourceGroup": "rg-data-platform-prod-weu-001",
+    "location": "westeurope",
+    "diskType": "Premium_LRS",
+    "diskSizeGB": 2048,
+    "timeCreated": "2025-12-22T00:00:00.0000000Z",
+    "tags": {
+      "Environment": "Production",
+      "Application": "Data Platform",
+      "CostCenter": "CC-1478",
+      "Owner": "julia.jensen@azpilot.onmicrosoft.com"
+    },
+    "Details": {
+      "id": "/subscriptions/52076f5a-975e-4668-8a0a-3bc2cc822bd8/resourceGroups/rg-data-platform-prod-weu-001/providers/microsoft.compute/disks/datadisk-dp-staging-old",
+      "name": "datadisk-dp-staging-old",
+      "type": "microsoft.compute/disks",
+      "tenantId": "0b856d4f-eb2b-4721-9b7c-30788168d4f6",
+      "kind": "",
+      "location": "westeurope",
+      "resourceGroup": "rg-data-platform-prod-weu-001",
+      "subscriptionId": "52076f5a-975e-4668-8a0a-3bc2cc822bd8",
+      "managedBy": "",
+      "sku": {
+        "name": "Premium_LRS",
+        "tier": "Premium"
+      },
+      "plan": null,
+      "properties": {
+        "diskSizeGB": 2048,
+        "diskState": "Unattached",
+        "timeCreated": "2025-12-22T00:00:00.0000000Z",
+        "encryption": {
+          "type": "EncryptionAtRestWithPlatformKey"
+        },
+        "networkAccessPolicy": "AllowAll",
+        "provisioningState": "Succeeded"
+      },
+      "tags": {
+        "Environment": "Production",
+        "Application": "Data Platform",
+        "CostCenter": "CC-1478",
+        "Owner": "julia.jensen@azpilot.onmicrosoft.com"
+      },
+      "identity": null,
+      "zones": null,
+      "extendedLocation": null
+    }
+  },
+  {
+    "name": "vm-dp-poc-01_OsDisk_1_90be1c2d3e4f4a5b8c6d7e8f9a0b1c2d",
+    "subscriptionId": "a60770d4-0ea5-487a-bf4d-9c9d9b3a7120",
+    "Resource": "/subscriptions/a60770d4-0ea5-487a-bf4d-9c9d9b3a7120/resourceGroups/rg-data-platform-dev-weu-001/providers/Microsoft.Compute/disks/vm-dp-poc-01_OsDisk_1_90be1c2d3e4f4a5b8c6d7e8f9a0b1c2d",
+    "resourceGroup": "rg-data-platform-dev-weu-001",
+    "location": "westeurope",
+    "diskType": "Standard_LRS",
+    "diskSizeGB": 128,
+    "timeCreated": "2026-04-03T00:00:00.0000000Z",
+    "tags": {
+      "Environment": "Development",
+      "Application": "Data Platform",
+      "CostCenter": "CC-1478",
+      "Owner": "farah.svensson@azpilot.onmicrosoft.com"
+    },
+    "Details": {
+      "id": "/subscriptions/a60770d4-0ea5-487a-bf4d-9c9d9b3a7120/resourceGroups/rg-data-platform-dev-weu-001/providers/microsoft.compute/disks/vm-dp-poc-01_OsDisk_1_90be1c2d3e4f4a5b8c6d7e8f9a0b1c2d",
+      "name": "vm-dp-poc-01_OsDisk_1_90be1c2d3e4f4a5b8c6d7e8f9a0b1c2d",
+      "type": "microsoft.compute/disks",
+      "tenantId": "0b856d4f-eb2b-4721-9b7c-30788168d4f6",
+      "kind": "",
+      "location": "westeurope",
+      "resourceGroup": "rg-data-platform-dev-weu-001",
+      "subscriptionId": "a60770d4-0ea5-487a-bf4d-9c9d9b3a7120",
+      "managedBy": "",
+      "sku": {
+        "name": "Standard_LRS",
+        "tier": "Standard"
+      },
+      "plan": null,
+      "properties": {
+        "diskSizeGB": 128,
+        "diskState": "Unattached",
+        "timeCreated": "2026-04-03T00:00:00.0000000Z",
+        "osType": "Windows",
+        "encryption": {
+          "type": "EncryptionAtRestWithPlatformKey"
+        },
+        "networkAccessPolicy": "AllowAll",
+        "provisioningState": "Succeeded"
+      },
+      "tags": {
+        "Environment": "Development",
+        "Application": "Data Platform",
+        "CostCenter": "CC-1478",
+        "Owner": "farah.svensson@azpilot.onmicrosoft.com"
+      },
+      "identity": null,
+      "zones": null,
+      "extendedLocation": null
+    }
+  },
+  {
+    "name": "vm-sbx-old-01_OsDisk_1_1f2e3d4c5b6a47889a0b1c2d3e4f5a6b",
+    "subscriptionId": "d33771c9-5553-4270-b587-4c70fa888e64",
+    "Resource": "/subscriptions/d33771c9-5553-4270-b587-4c70fa888e64/resourceGroups/rg-sandbox-bruno-001/providers/Microsoft.Compute/disks/vm-sbx-old-01_OsDisk_1_1f2e3d4c5b6a47889a0b1c2d3e4f5a6b",
+    "resourceGroup": "rg-sandbox-bruno-001",
+    "location": "westeurope",
+    "diskType": "StandardSSD_LRS",
+    "diskSizeGB": 128,
+    "timeCreated": "2026-02-14T00:00:00.0000000Z",
+    "tags": {
+      "Environment": "Sandbox",
+      "Application": "Sandbox",
+      "CostCenter": "CC-0000",
+      "Owner": "bruno.santos@azpilot.onmicrosoft.com",
+      "Expiration": "2026-11-14"
+    },
+    "Details": {
+      "id": "/subscriptions/d33771c9-5553-4270-b587-4c70fa888e64/resourceGroups/rg-sandbox-bruno-001/providers/microsoft.compute/disks/vm-sbx-old-01_OsDisk_1_1f2e3d4c5b6a47889a0b1c2d3e4f5a6b",
+      "name": "vm-sbx-old-01_OsDisk_1_1f2e3d4c5b6a47889a0b1c2d3e4f5a6b",
+      "type": "microsoft.compute/disks",
+      "tenantId": "0b856d4f-eb2b-4721-9b7c-30788168d4f6",
+      "kind": "",
+      "location": "westeurope",
+      "resourceGroup": "rg-sandbox-bruno-001",
+      "subscriptionId": "d33771c9-5553-4270-b587-4c70fa888e64",
+      "managedBy": "",
+      "sku": {
+        "name": "StandardSSD_LRS",
+        "tier": "Standard"
+      },
+      "plan": null,
+      "properties": {
+        "diskSizeGB": 128,
+        "diskState": "Unattached",
+        "timeCreated": "2026-02-14T00:00:00.0000000Z",
+        "osType": "Windows",
+        "encryption": {
+          "type": "EncryptionAtRestWithPlatformKey"
+        },
+        "networkAccessPolicy": "AllowAll",
+        "provisioningState": "Succeeded"
+      },
+      "tags": {
+        "Environment": "Sandbox",
+        "Application": "Sandbox",
+        "CostCenter": "CC-0000",
+        "Owner": "bruno.santos@azpilot.onmicrosoft.com",
+        "Expiration": "2026-11-14"
+      },
+      "identity": null,
+      "zones": null,
+      "extendedLocation": null
+    }
+  },
+  {
+    "name": "disk-migration-staging-01",
+    "subscriptionId": "a60770d4-0ea5-487a-bf4d-9c9d9b3a7120",
+    "Resource": "/subscriptions/a60770d4-0ea5-487a-bf4d-9c9d9b3a7120/resourceGroups/rg-temp-migration-test/providers/Microsoft.Compute/disks/disk-migration-staging-01",
+    "resourceGroup": "rg-temp-migration-test",
+    "location": "westeurope",
+    "diskType": "Premium_LRS",
+    "diskSizeGB": 256,
+    "timeCreated": "2026-05-18T00:00:00.0000000Z",
+    "tags": {
+      "Environment": "Development"
+    },
+    "Details": {
+      "id": "/subscriptions/a60770d4-0ea5-487a-bf4d-9c9d9b3a7120/resourceGroups/rg-temp-migration-test/providers/microsoft.compute/disks/disk-migration-staging-01",
+      "name": "disk-migration-staging-01",
+      "type": "microsoft.compute/disks",
+      "tenantId": "0b856d4f-eb2b-4721-9b7c-30788168d4f6",
+      "kind": "",
+      "location": "westeurope",
+      "resourceGroup": "rg-temp-migration-test",
+      "subscriptionId": "a60770d4-0ea5-487a-bf4d-9c9d9b3a7120",
+      "managedBy": "",
+      "sku": {
+        "name": "Premium_LRS",
+        "tier": "Premium"
+      },
+      "plan": null,
+      "properties": {
+        "diskSizeGB": 256,
+        "diskState": "Unattached",
+        "timeCreated": "2026-05-18T00:00:00.0000000Z",
+        "encryption": {
+          "type": "EncryptionAtRestWithPlatformKey"
+        },
+        "networkAccessPolicy": "AllowAll",
+        "provisioningState": "Succeeded"
+      },
+      "tags": {
+        "Environment": "Development"
+      },
+      "identity": null,
+      "zones": null,
+      "extendedLocation": null
+    }
+  }
+]

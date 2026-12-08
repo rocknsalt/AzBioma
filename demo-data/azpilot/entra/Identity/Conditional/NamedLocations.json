@@ -1,0 +1,55 @@
+[
+  {
+    "@odata.type": "#microsoft.graph.ipNamedLocation",
+    "id": "e700a189-47a3-4c15-be0d-e55411942b67",
+    "displayName": "Corporate offices",
+    "createdDateTime": "2025-01-31T00:00:00Z",
+    "modifiedDateTime": "2026-10-19T00:00:00Z",
+    "isTrusted": true,
+    "ipRanges": [
+      {
+        "@odata.type": "#microsoft.graph.iPv4CidrRange",
+        "cidrAddress": "203.0.113.0/27"
+      },
+      {
+        "@odata.type": "#microsoft.graph.iPv4CidrRange",
+        "cidrAddress": "198.51.100.64/28"
+      },
+      {
+        "@odata.type": "#microsoft.graph.iPv4CidrRange",
+        "cidrAddress": "192.0.2.128/28"
+      }
+    ]
+  },
+  {
+    "@odata.type": "#microsoft.graph.countryNamedLocation",
+    "id": "87e21745-fee6-4d3c-9a52-90fcf87b32d8",
+    "displayName": "Allowed countries",
+    "createdDateTime": "2025-03-02T00:00:00Z",
+    "modifiedDateTime": "2025-03-02T00:00:00Z",
+    "countriesAndRegions": [
+      "NL",
+      "PL",
+      "DE",
+      "BE",
+      "CZ",
+      "SE"
+    ],
+    "includeUnknownCountriesAndRegions": false,
+    "countryLookupMethod": "clientIpAddress"
+  },
+  {
+    "@odata.type": "#microsoft.graph.ipNamedLocation",
+    "id": "de55a0cf-58b1-4de6-a464-2e17c7644ef4",
+    "displayName": "Azure DevOps hosted agents",
+    "createdDateTime": "2026-03-17T00:00:00Z",
+    "modifiedDateTime": "2026-03-17T00:00:00Z",
+    "isTrusted": false,
+    "ipRanges": [
+      {
+        "@odata.type": "#microsoft.graph.iPv4CidrRange",
+        "cidrAddress": "20.50.64.0/24"
+      }
+    ]
+  }
+]

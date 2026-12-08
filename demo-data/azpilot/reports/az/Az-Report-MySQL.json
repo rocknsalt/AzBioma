@@ -1,0 +1,47 @@
+[
+  {
+    "SubscriptionName": "AzPilot-Prod",
+    "SubscriptionId": "52076f5a-975e-4668-8a0a-3bc2cc822bd8",
+    "Name": "mysql-webshop-prod-weu-01",
+    "ResourceGroup": "rg-webshop-prod-weu-001",
+    "TotalConns": 784068,
+    "AbortedConns": 7057,
+    "Queries": 47758589,
+    "AvgCpuPct": 28,
+    "AvgMemPct": 28.8,
+    "StoragePct": 51.5,
+    "IngressMB": 530.7,
+    "EgressMB": 2653.3,
+    "Status": "ACTIVE"
+  },
+  {
+    "SubscriptionName": "AzPilot-Prod",
+    "SubscriptionId": "52076f5a-975e-4668-8a0a-3bc2cc822bd8",
+    "Name": "mysql-crm-prod-weu-01",
+    "ResourceGroup": "rg-crm-prod-weu-001",
+    "TotalConns": 355,
+    "AbortedConns": 5,
+    "Queries": 21667,
+    "AvgCpuPct": 2.1,
+    "AvgMemPct": 56.7,
+    "StoragePct": 38.1,
+    "IngressMB": 0.2,
+    "EgressMB": 1.2,
+    "Status": "ACTIVE"
+  },
+  {
+    "SubscriptionName": "AzPilot-Prod",
+    "SubscriptionId": "52076f5a-975e-4668-8a0a-3bc2cc822bd8",
+    "Name": "mysql-wp-intranet-weu-01",
+    "ResourceGroup": "rg-hr-portal-prod-weu-001",
+    "TotalConns": 0,
+    "AbortedConns": 0,
+    "Queries": 0,
+    "AvgCpuPct": 0.4,
+    "AvgMemPct": 48.1,
+    "StoragePct": 52,
+    "IngressMB": 0,
+    "EgressMB": 0,
+    "Status": "INACTIVE"
+  }
+]

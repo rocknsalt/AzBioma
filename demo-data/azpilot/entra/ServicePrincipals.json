@@ -1,0 +1,3015 @@
+[
+  {
+    "id": "42371f1b-7fb7-45f2-9bcc-55eb2dee397d",
+    "deletedDateTime": null,
+    "accountEnabled": true,
+    "appId": "00000003-0000-0000-c000-000000000000",
+    "appDisplayName": "Microsoft Graph",
+    "appDescription": null,
+    "appOwnerOrganizationId": "f8cdef31-a31e-4b4a-93e4-5f571e91255a",
+    "appRoleAssignmentRequired": false,
+    "displayName": "Microsoft Graph",
+    "servicePrincipalNames": [
+      "00000003-0000-0000-c000-000000000000"
+    ],
+    "servicePrincipalType": "Application",
+    "signInAudience": "AzureADMultipleOrgs",
+    "tags": [],
+    "replyUrls": [],
+    "loginUrl": null,
+    "logoutUrl": null,
+    "notificationEmailAddresses": [],
+    "preferredSingleSignOnMode": null,
+    "AppRoleAssignments": [],
+    "AppRoleAssignedTo": [
+      {
+        "id": "778164e24d56b9288834c485",
+        "principalDisplayName": "azpilot-erp-api",
+        "principalId": "8b40e991-8516-4948-9e43-87ff07b0a257",
+        "principalType": "ServicePrincipal",
+        "resourceDisplayName": "Microsoft Graph",
+        "appRoleId": "c145c4fd-0497-46be-83bb-b98ff82641a4"
+      },
+      {
+        "id": "637ca8174646dfc12766194a",
+        "principalDisplayName": "azpilot-webshop-checkout-api",
+        "principalId": "1919c143-d863-4877-a771-59f315f24d6d",
+        "principalType": "ServicePrincipal",
+        "resourceDisplayName": "Microsoft Graph",
+        "appRoleId": "aa824929-d6d9-4b41-8391-fe72b73b5d52"
+      },
+      {
+        "id": "9374be9c2f786aa67d25f1eb",
+        "principalDisplayName": "azpilot-crm-connector",
+        "principalId": "b070b8f6-490c-4493-9a1d-baf18c6da38f",
+        "principalType": "ServicePrincipal",
+        "resourceDisplayName": "Microsoft Graph",
+        "appRoleId": "8660c4be-c84b-464f-a180-2da5c72e729f"
+      },
+      {
+        "id": "b261850cd724b7b08f97a25d",
+        "principalDisplayName": "azpilot-data-ingest",
+        "principalId": "82ac0097-1b0d-46d8-ab74-317ff991070c",
+        "principalType": "ServicePrincipal",
+        "resourceDisplayName": "Microsoft Graph",
+        "appRoleId": "8660c4be-c84b-464f-a180-2da5c72e729f"
+      },
+      {
+        "id": "f840cf245490036bcce2a6cf",
+        "principalDisplayName": "azpilot-devops-pipeline",
+        "principalId": "6f896b82-ee64-4c74-ba1e-c563a5937aaf",
+        "principalType": "ServicePrincipal",
+        "resourceDisplayName": "Microsoft Graph",
+        "appRoleId": "257613ea-bfde-4305-9016-c8d423e88566"
+      },
+      {
+        "id": "dddc1f9cb66410d8c68f4c82",
+        "principalDisplayName": "azpilot-terraform-sp",
+        "principalId": "7c274e6e-4085-43a8-b82d-51afd2790a67",
+        "principalType": "ServicePrincipal",
+        "resourceDisplayName": "Microsoft Graph",
+        "appRoleId": "c145c4fd-0497-46be-83bb-b98ff82641a4"
+      },
+      {
+        "id": "d87fea640d94de7e9a711888",
+        "principalDisplayName": "azpilot-backup-agent",
+        "principalId": "34aef1de-0bf3-4451-8147-7f1bd42c0cfb",
+        "principalType": "ServicePrincipal",
+        "resourceDisplayName": "Microsoft Graph",
+        "appRoleId": "7924383d-9721-462e-9e47-af65384a554c"
+      },
+      {
+        "id": "9b3ad6925f34c5596d9fdd72",
+        "principalDisplayName": "azpilot-monitoring-exporter",
+        "principalId": "ce1479ff-4d13-4c9f-819b-72c51066f467",
+        "principalType": "ServicePrincipal",
+        "resourceDisplayName": "Microsoft Graph",
+        "appRoleId": "c145c4fd-0497-46be-83bb-b98ff82641a4"
+      },
+      {
+        "id": "5872a66bd55ec1bdfbe9aba2",
+        "principalDisplayName": "azpilot-powerbi-gateway",
+        "principalId": "9654ae7b-c157-492d-a455-75a3a73b2c5e",
+        "principalType": "ServicePrincipal",
+        "resourceDisplayName": "Microsoft Graph",
+        "appRoleId": "257613ea-bfde-4305-9016-c8d423e88566"
+      },
+      {
+        "id": "93b9a774169fc6ba1daac827",
+        "principalDisplayName": "azpilot-graph-automation",
+        "principalId": "c4cbf646-d220-4695-b369-c85627719895",
+        "principalType": "ServicePrincipal",
+        "resourceDisplayName": "Microsoft Graph",
+        "appRoleId": "0ae10993-c6ba-4864-b3a3-dd9401fba47f"
+      },
+      {
+        "id": "406b119546d8ebd424deed0a",
+        "principalDisplayName": "azpilot-legacy-reporting",
+        "principalId": "62f620a1-ef03-4425-94ef-6f11126c65ad",
+        "principalType": "ServicePrincipal",
+        "resourceDisplayName": "Microsoft Graph",
+        "appRoleId": "c145c4fd-0497-46be-83bb-b98ff82641a4"
+      }
+    ],
+    "Oauth2PermissionGrants": [],
+    "DelegatedPermissionClassifications": [],
+    "Owners": [],
+    "ClaimsMappingPolicies": [],
+    "HomeRealmDiscoveryPolicies": [],
+    "TokenIssuancePolicies": [],
+    "TokenLifetimePolicies": [],
+    "AppManagementPolicies": []
+  },
+  {
+    "id": "723964f3-7c43-4133-b5e0-b7d44503df16",
+    "deletedDateTime": null,
+    "accountEnabled": true,
+    "appId": "00000002-0000-0ff1-ce00-000000000000",
+    "appDisplayName": "Office 365 Exchange Online",
+    "appDescription": null,
+    "appOwnerOrganizationId": "f8cdef31-a31e-4b4a-93e4-5f571e91255a",
+    "appRoleAssignmentRequired": false,
+    "displayName": "Office 365 Exchange Online",
+    "servicePrincipalNames": [
+      "00000002-0000-0ff1-ce00-000000000000"
+    ],
+    "servicePrincipalType": "Application",
+    "signInAudience": "AzureADMultipleOrgs",
+    "tags": [],
+    "replyUrls": [],
+    "loginUrl": null,
+    "logoutUrl": null,
+    "notificationEmailAddresses": [],
+    "preferredSingleSignOnMode": null,
+    "AppRoleAssignments": [],
+    "AppRoleAssignedTo": [],
+    "Oauth2PermissionGrants": [],
+    "DelegatedPermissionClassifications": [],
+    "Owners": [],
+    "ClaimsMappingPolicies": [],
+    "HomeRealmDiscoveryPolicies": [],
+    "TokenIssuancePolicies": [],
+    "TokenLifetimePolicies": [],
+    "AppManagementPolicies": []
+  },
+  {
+    "id": "4d206d56-fbf9-4d76-ae3f-a6a545453e7c",
+    "deletedDateTime": null,
+    "accountEnabled": true,
+    "appId": "00000003-0000-0ff1-ce00-000000000000",
+    "appDisplayName": "Office 365 SharePoint Online",
+    "appDescription": null,
+    "appOwnerOrganizationId": "f8cdef31-a31e-4b4a-93e4-5f571e91255a",
+    "appRoleAssignmentRequired": false,
+    "displayName": "Office 365 SharePoint Online",
+    "servicePrincipalNames": [
+      "00000003-0000-0ff1-ce00-000000000000"
+    ],
+    "servicePrincipalType": "Application",
+    "signInAudience": "AzureADMultipleOrgs",
+    "tags": [],
+    "replyUrls": [],
+    "loginUrl": null,
+    "logoutUrl": null,
+    "notificationEmailAddresses": [],
+    "preferredSingleSignOnMode": null,
+    "AppRoleAssignments": [],
+    "AppRoleAssignedTo": [],
+    "Oauth2PermissionGrants": [],
+    "DelegatedPermissionClassifications": [],
+    "Owners": [],
+    "ClaimsMappingPolicies": [],
+    "HomeRealmDiscoveryPolicies": [],
+    "TokenIssuancePolicies": [],
+    "TokenLifetimePolicies": [],
+    "AppManagementPolicies": []
+  },
+  {
+    "id": "22ff271c-8856-47c6-be70-4c07a69b848b",
+    "deletedDateTime": null,
+    "accountEnabled": true,
+    "appId": "cc15fd57-2c6c-4117-a88c-83b1d56b4bbe",
+    "appDisplayName": "Microsoft Teams",
+    "appDescription": null,
+    "appOwnerOrganizationId": "f8cdef31-a31e-4b4a-93e4-5f571e91255a",
+    "appRoleAssignmentRequired": false,
+    "displayName": "Microsoft Teams",
+    "servicePrincipalNames": [
+      "cc15fd57-2c6c-4117-a88c-83b1d56b4bbe"
+    ],
+    "servicePrincipalType": "Application",
+    "signInAudience": "AzureADMultipleOrgs",
+    "tags": [],
+    "replyUrls": [],
+    "loginUrl": null,
+    "logoutUrl": null,
+    "notificationEmailAddresses": [],
+    "preferredSingleSignOnMode": null,
+    "AppRoleAssignments": [],
+    "AppRoleAssignedTo": [],
+    "Oauth2PermissionGrants": [],
+    "DelegatedPermissionClassifications": {
+      "_error": "Resource does not exist or one of its queried reference-property objects are not present."
+    },
+    "Owners": [],
+    "ClaimsMappingPolicies": [],
+    "HomeRealmDiscoveryPolicies": [],
+    "TokenIssuancePolicies": [],
+    "TokenLifetimePolicies": [],
+    "AppManagementPolicies": []
+  },
+  {
+    "id": "3d31a03a-1c69-4542-bc82-2bbe1ac691e1",
+    "deletedDateTime": null,
+    "accountEnabled": true,
+    "appId": "c44b4083-3bb0-49c1-b47d-974e53cbdf3c",
+    "appDisplayName": "Azure Portal",
+    "appDescription": null,
+    "appOwnerOrganizationId": "f8cdef31-a31e-4b4a-93e4-5f571e91255a",
+    "appRoleAssignmentRequired": false,
+    "displayName": "Azure Portal",
+    "servicePrincipalNames": [
+      "c44b4083-3bb0-49c1-b47d-974e53cbdf3c"
+    ],
+    "servicePrincipalType": "Application",
+    "signInAudience": "AzureADMultipleOrgs",
+    "tags": [],
+    "replyUrls": [],
+    "loginUrl": null,
+    "logoutUrl": null,
+    "notificationEmailAddresses": [],
+    "preferredSingleSignOnMode": null,
+    "AppRoleAssignments": [],
+    "AppRoleAssignedTo": [],
+    "Oauth2PermissionGrants": [],
+    "DelegatedPermissionClassifications": [],
+    "Owners": [],
+    "ClaimsMappingPolicies": [],
+    "HomeRealmDiscoveryPolicies": [],
+    "TokenIssuancePolicies": [],
+    "TokenLifetimePolicies": [],
+    "AppManagementPolicies": []
+  },
+  {
+    "id": "66be4655-2dad-4e78-8ec7-5e66efa63381",
+    "deletedDateTime": null,
+    "accountEnabled": true,
+    "appId": "00000002-0000-0000-c000-000000000000",
+    "appDisplayName": "Windows Azure Active Directory",
+    "appDescription": null,
+    "appOwnerOrganizationId": "f8cdef31-a31e-4b4a-93e4-5f571e91255a",
+    "appRoleAssignmentRequired": false,
+    "displayName": "Windows Azure Active Directory",
+    "servicePrincipalNames": [
+      "00000002-0000-0000-c000-000000000000"
+    ],
+    "servicePrincipalType": "Application",
+    "signInAudience": "AzureADMultipleOrgs",
+    "tags": [],
+    "replyUrls": [],
+    "loginUrl": null,
+    "logoutUrl": null,
+    "notificationEmailAddresses": [],
+    "preferredSingleSignOnMode": null,
+    "AppRoleAssignments": [],
+    "AppRoleAssignedTo": [],
+    "Oauth2PermissionGrants": [],
+    "DelegatedPermissionClassifications": [],
+    "Owners": [],
+    "ClaimsMappingPolicies": [],
+    "HomeRealmDiscoveryPolicies": [],
+    "TokenIssuancePolicies": [],
+    "TokenLifetimePolicies": [],
+    "AppManagementPolicies": []
+  },
+  {
+    "id": "2931a22f-6714-48b1-b2ac-a43e42fd6cc8",
+    "deletedDateTime": null,
+    "accountEnabled": true,
+    "appId": "797f4846-ba00-4fd7-ba43-dac1f8f63013",
+    "appDisplayName": "Azure Resource Manager",
+    "appDescription": null,
+    "appOwnerOrganizationId": "f8cdef31-a31e-4b4a-93e4-5f571e91255a",
+    "appRoleAssignmentRequired": false,
+    "displayName": "Azure Resource Manager",
+    "servicePrincipalNames": [
+      "797f4846-ba00-4fd7-ba43-dac1f8f63013"
+    ],
+    "servicePrincipalType": "Application",
+    "signInAudience": "AzureADMultipleOrgs",
+    "tags": [],
+    "replyUrls": [],
+    "loginUrl": null,
+    "logoutUrl": null,
+    "notificationEmailAddresses": [],
+    "preferredSingleSignOnMode": null,
+    "AppRoleAssignments": [],
+    "AppRoleAssignedTo": [],
+    "Oauth2PermissionGrants": [],
+    "DelegatedPermissionClassifications": [],
+    "Owners": [],
+    "ClaimsMappingPolicies": [],
+    "HomeRealmDiscoveryPolicies": [],
+    "TokenIssuancePolicies": [],
+    "TokenLifetimePolicies": [],
+    "AppManagementPolicies": []
+  },
+  {
+    "id": "f8ee6571-1c49-4578-877b-83c8d59ba706",
+    "deletedDateTime": null,
+    "accountEnabled": true,
+    "appId": "0000000a-0000-0000-c000-000000000000",
+    "appDisplayName": "Microsoft Intune",
+    "appDescription": null,
+    "appOwnerOrganizationId": "f8cdef31-a31e-4b4a-93e4-5f571e91255a",
+    "appRoleAssignmentRequired": false,
+    "displayName": "Microsoft Intune",
+    "servicePrincipalNames": [
+      "0000000a-0000-0000-c000-000000000000"
+    ],
+    "servicePrincipalType": "Application",
+    "signInAudience": "AzureADMultipleOrgs",
+    "tags": [],
+    "replyUrls": [],
+    "loginUrl": null,
+    "logoutUrl": null,
+    "notificationEmailAddresses": [],
+    "preferredSingleSignOnMode": null,
+    "AppRoleAssignments": [],
+    "AppRoleAssignedTo": [],
+    "Oauth2PermissionGrants": [],
+    "DelegatedPermissionClassifications": [],
+    "Owners": [],
+    "ClaimsMappingPolicies": [],
+    "HomeRealmDiscoveryPolicies": [],
+    "TokenIssuancePolicies": [],
+    "TokenLifetimePolicies": [],
+    "AppManagementPolicies": []
+  },
+  {
+    "id": "4e8c773b-074d-47e2-8159-c463a9dcde53",
+    "deletedDateTime": null,
+    "accountEnabled": true,
+    "appId": "9cdead84-a844-4324-93f2-b2e6bb768d07",
+    "appDisplayName": "Azure Virtual Desktop",
+    "appDescription": null,
+    "appOwnerOrganizationId": "f8cdef31-a31e-4b4a-93e4-5f571e91255a",
+    "appRoleAssignmentRequired": false,
+    "displayName": "Azure Virtual Desktop",
+    "servicePrincipalNames": [
+      "9cdead84-a844-4324-93f2-b2e6bb768d07"
+    ],
+    "servicePrincipalType": "Application",
+    "signInAudience": "AzureADMultipleOrgs",
+    "tags": [],
+    "replyUrls": [],
+    "loginUrl": null,
+    "logoutUrl": null,
+    "notificationEmailAddresses": [],
+    "preferredSingleSignOnMode": null,
+    "AppRoleAssignments": [],
+    "AppRoleAssignedTo": [],
+    "Oauth2PermissionGrants": [],
+    "DelegatedPermissionClassifications": [],
+    "Owners": [],
+    "ClaimsMappingPolicies": [],
+    "HomeRealmDiscoveryPolicies": [],
+    "TokenIssuancePolicies": [],
+    "TokenLifetimePolicies": [],
+    "AppManagementPolicies": []
+  },
+  {
+    "id": "6c0789a6-6092-45e2-84de-363a64ad8094",
+    "deletedDateTime": null,
+    "accountEnabled": true,
+    "appId": "00000006-0000-0ff1-ce00-000000000000",
+    "appDisplayName": "Microsoft Office 365 Portal",
+    "appDescription": null,
+    "appOwnerOrganizationId": "f8cdef31-a31e-4b4a-93e4-5f571e91255a",
+    "appRoleAssignmentRequired": false,
+    "displayName": "Microsoft Office 365 Portal",
+    "servicePrincipalNames": [
+      "00000006-0000-0ff1-ce00-000000000000"
+    ],
+    "servicePrincipalType": "Application",
+    "signInAudience": "AzureADMultipleOrgs",
+    "tags": [],
+    "replyUrls": [],
+    "loginUrl": null,
+    "logoutUrl": null,
+    "notificationEmailAddresses": [],
+    "preferredSingleSignOnMode": null,
+    "AppRoleAssignments": [],
+    "AppRoleAssignedTo": [],
+    "Oauth2PermissionGrants": [],
+    "DelegatedPermissionClassifications": {
+      "_error": "Resource does not exist or one of its queried reference-property objects are not present."
+    },
+    "Owners": [],
+    "ClaimsMappingPolicies": [],
+    "HomeRealmDiscoveryPolicies": [],
+    "TokenIssuancePolicies": [],
+    "TokenLifetimePolicies": [],
+    "AppManagementPolicies": []
+  },
+  {
+    "id": "2a619405-3e3a-42f1-af35-84bdeea8f3ac",
+    "deletedDateTime": null,
+    "accountEnabled": true,
+    "appId": "00000009-0000-0000-c000-000000000000",
+    "appDisplayName": "Power BI Service",
+    "appDescription": null,
+    "appOwnerOrganizationId": "f8cdef31-a31e-4b4a-93e4-5f571e91255a",
+    "appRoleAssignmentRequired": false,
+    "displayName": "Power BI Service",
+    "servicePrincipalNames": [
+      "00000009-0000-0000-c000-000000000000"
+    ],
+    "servicePrincipalType": "Application",
+    "signInAudience": "AzureADMultipleOrgs",
+    "tags": [],
+    "replyUrls": [],
+    "loginUrl": null,
+    "logoutUrl": null,
+    "notificationEmailAddresses": [],
+    "preferredSingleSignOnMode": null,
+    "AppRoleAssignments": [],
+    "AppRoleAssignedTo": [],
+    "Oauth2PermissionGrants": [],
+    "DelegatedPermissionClassifications": [],
+    "Owners": [],
+    "ClaimsMappingPolicies": [],
+    "HomeRealmDiscoveryPolicies": [],
+    "TokenIssuancePolicies": [],
+    "TokenLifetimePolicies": [],
+    "AppManagementPolicies": []
+  },
+  {
+    "id": "04ae495e-5280-4ab5-8b81-a29412731f45",
+    "deletedDateTime": null,
+    "accountEnabled": true,
+    "appId": "8ba0c6a7-8a4f-4f69-9b8a-1f6d2d9a1b0e",
+    "appDisplayName": "Microsoft Defender for Cloud",
+    "appDescription": null,
+    "appOwnerOrganizationId": "f8cdef31-a31e-4b4a-93e4-5f571e91255a",
+    "appRoleAssignmentRequired": false,
+    "displayName": "Microsoft Defender for Cloud",
+    "servicePrincipalNames": [
+      "8ba0c6a7-8a4f-4f69-9b8a-1f6d2d9a1b0e"
+    ],
+    "servicePrincipalType": "Application",
+    "signInAudience": "AzureADMultipleOrgs",
+    "tags": [],
+    "replyUrls": [],
+    "loginUrl": null,
+    "logoutUrl": null,
+    "notificationEmailAddresses": [],
+    "preferredSingleSignOnMode": null,
+    "AppRoleAssignments": [],
+    "AppRoleAssignedTo": [],
+    "Oauth2PermissionGrants": [],
+    "DelegatedPermissionClassifications": [],
+    "Owners": [],
+    "ClaimsMappingPolicies": [],
+    "HomeRealmDiscoveryPolicies": [],
+    "TokenIssuancePolicies": [],
+    "TokenLifetimePolicies": [],
+    "AppManagementPolicies": []
+  },
+  {
+    "id": "8b40e991-8516-4948-9e43-87ff07b0a257",
+    "deletedDateTime": null,
+    "accountEnabled": true,
+    "appId": "6c2af2fc-52b0-4197-a878-726c41dd78e5",
+    "appDisplayName": "azpilot-erp-api",
+    "appDescription": null,
+    "appOwnerOrganizationId": "0b856d4f-eb2b-4721-9b7c-30788168d4f6",
+    "appRoleAssignmentRequired": false,
+    "displayName": "azpilot-erp-api",
+    "servicePrincipalNames": [
+      "6c2af2fc-52b0-4197-a878-726c41dd78e5"
+    ],
+    "servicePrincipalType": "Application",
+    "signInAudience": "AzureADMultipleOrgs",
+    "tags": [
+      "WindowsAzureActiveDirectoryIntegratedApp"
+    ],
+    "replyUrls": [],
+    "loginUrl": null,
+    "logoutUrl": null,
+    "notificationEmailAddresses": [],
+    "preferredSingleSignOnMode": null,
+    "AppRoleAssignments": [
+      {
+        "id": "7147f0e6c5b3dc025b25c917",
+        "appRoleId": "c145c4fd-0497-46be-83bb-b98ff82641a4",
+        "principalDisplayName": "azpilot-erp-api",
+        "principalId": "8b40e991-8516-4948-9e43-87ff07b0a257",
+        "principalType": "ServicePrincipal",
+        "resourceDisplayName": "Microsoft Graph",
+        "resourceId": "42371f1b-7fb7-45f2-9bcc-55eb2dee397d"
+      },
+      {
+        "id": "5e6e12e5255c93dc536a9b36",
+        "appRoleId": "aa824929-d6d9-4b41-8391-fe72b73b5d52",
+        "principalDisplayName": "azpilot-erp-api",
+        "principalId": "8b40e991-8516-4948-9e43-87ff07b0a257",
+        "principalType": "ServicePrincipal",
+        "resourceDisplayName": "Microsoft Graph",
+        "resourceId": "42371f1b-7fb7-45f2-9bcc-55eb2dee397d"
+      }
+    ],
+    "AppRoleAssignedTo": [],
+    "Oauth2PermissionGrants": [],
+    "DelegatedPermissionClassifications": [],
+    "Owners": [
+      {
+        "id": "b2b3677d-5f0d-456c-8e92-fd24d8ac5e3e",
+        "userPrincipalName": "gabriel.cieslak@azpilot.onmicrosoft.com",
+        "displayName": "Gabriel Cieslak"
+      }
+    ],
+    "ClaimsMappingPolicies": [],
+    "HomeRealmDiscoveryPolicies": [],
+    "TokenIssuancePolicies": [],
+    "TokenLifetimePolicies": [],
+    "AppManagementPolicies": []
+  },
+  {
+    "id": "e9e1b767-4162-49e7-8280-7e5395209cc3",
+    "deletedDateTime": null,
+    "accountEnabled": true,
+    "appId": "15e3d933-64c1-4c48-a7cf-ae65861f94a2",
+    "appDisplayName": "azpilot-erp-portal",
+    "appDescription": null,
+    "appOwnerOrganizationId": "0b856d4f-eb2b-4721-9b7c-30788168d4f6",
+    "appRoleAssignmentRequired": false,
+    "displayName": "azpilot-erp-portal",
+    "servicePrincipalNames": [
+      "15e3d933-64c1-4c48-a7cf-ae65861f94a2"
+    ],
+    "servicePrincipalType": "Application",
+    "signInAudience": "AzureADMultipleOrgs",
+    "tags": [
+      "WindowsAzureActiveDirectoryIntegratedApp"
+    ],
+    "replyUrls": [],
+    "loginUrl": null,
+    "logoutUrl": null,
+    "notificationEmailAddresses": [],
+    "preferredSingleSignOnMode": null,
+    "AppRoleAssignments": [],
+    "AppRoleAssignedTo": [],
+    "Oauth2PermissionGrants": [],
+    "DelegatedPermissionClassifications": [],
+    "Owners": [
+      {
+        "id": "b2b3677d-5f0d-456c-8e92-fd24d8ac5e3e",
+        "userPrincipalName": "gabriel.cieslak@azpilot.onmicrosoft.com",
+        "displayName": "Gabriel Cieslak"
+      }
+    ],
+    "ClaimsMappingPolicies": [],
+    "HomeRealmDiscoveryPolicies": [],
+    "TokenIssuancePolicies": [],
+    "TokenLifetimePolicies": [],
+    "AppManagementPolicies": []
+  },
+  {
+    "id": "2a200369-6b32-49a3-b4cc-6a09644f0a10",
+    "deletedDateTime": null,
+    "accountEnabled": true,
+    "appId": "5038ed8a-96b1-409c-8e19-010ffcdb780d",
+    "appDisplayName": "azpilot-webshop-frontend",
+    "appDescription": null,
+    "appOwnerOrganizationId": "0b856d4f-eb2b-4721-9b7c-30788168d4f6",
+    "appRoleAssignmentRequired": false,
+    "displayName": "azpilot-webshop-frontend",
+    "servicePrincipalNames": [
+      "5038ed8a-96b1-409c-8e19-010ffcdb780d"
+    ],
+    "servicePrincipalType": "Application",
+    "signInAudience": "AzureADMultipleOrgs",
+    "tags": [
+      "WindowsAzureActiveDirectoryIntegratedApp"
+    ],
+    "replyUrls": [],
+    "loginUrl": null,
+    "logoutUrl": null,
+    "notificationEmailAddresses": [],
+    "preferredSingleSignOnMode": null,
+    "AppRoleAssignments": [],
+    "AppRoleAssignedTo": [],
+    "Oauth2PermissionGrants": [],
+    "DelegatedPermissionClassifications": [],
+    "Owners": [
+      {
+        "id": "149ae964-818b-4f35-a0a5-473a937a6821",
+        "userPrincipalName": "pavel.keller@azpilot.onmicrosoft.com",
+        "displayName": "Pavel Keller"
+      },
+      {
+        "id": "cc832163-2fae-4a6b-82f4-35c1cb7b5bf9",
+        "userPrincipalName": "julia.jensen@azpilot.onmicrosoft.com",
+        "displayName": "Julia Jensen"
+      }
+    ],
+    "ClaimsMappingPolicies": [],
+    "HomeRealmDiscoveryPolicies": [],
+    "TokenIssuancePolicies": [],
+    "TokenLifetimePolicies": [],
+    "AppManagementPolicies": []
+  },
+  {
+    "id": "1919c143-d863-4877-a771-59f315f24d6d",
+    "deletedDateTime": null,
+    "accountEnabled": true,
+    "appId": "cd5b8efe-866c-4568-bd0b-8b41fd4003c2",
+    "appDisplayName": "azpilot-webshop-checkout-api",
+    "appDescription": null,
+    "appOwnerOrganizationId": "0b856d4f-eb2b-4721-9b7c-30788168d4f6",
+    "appRoleAssignmentRequired": false,
+    "displayName": "azpilot-webshop-checkout-api",
+    "servicePrincipalNames": [
+      "cd5b8efe-866c-4568-bd0b-8b41fd4003c2"
+    ],
+    "servicePrincipalType": "Application",
+    "signInAudience": "AzureADMultipleOrgs",
+    "tags": [
+      "WindowsAzureActiveDirectoryIntegratedApp"
+    ],
+    "replyUrls": [],
+    "loginUrl": null,
+    "logoutUrl": null,
+    "notificationEmailAddresses": [],
+    "preferredSingleSignOnMode": null,
+    "AppRoleAssignments": [
+      {
+        "id": "e3d5464735dddd67df9011bd",
+        "appRoleId": "aa824929-d6d9-4b41-8391-fe72b73b5d52",
+        "principalDisplayName": "azpilot-webshop-checkout-api",
+        "principalId": "1919c143-d863-4877-a771-59f315f24d6d",
+        "principalType": "ServicePrincipal",
+        "resourceDisplayName": "Microsoft Graph",
+        "resourceId": "42371f1b-7fb7-45f2-9bcc-55eb2dee397d"
+      }
+    ],
+    "AppRoleAssignedTo": [],
+    "Oauth2PermissionGrants": [],
+    "DelegatedPermissionClassifications": [],
+    "Owners": [
+      {
+        "id": "69832856-f4e9-4073-8db0-f8aabd29a9a8",
+        "userPrincipalName": "mei.jensen@azpilot.onmicrosoft.com",
+        "displayName": "Mei Jensen"
+      }
+    ],
+    "ClaimsMappingPolicies": [],
+    "HomeRealmDiscoveryPolicies": [],
+    "TokenIssuancePolicies": [],
+    "TokenLifetimePolicies": [],
+    "AppManagementPolicies": []
+  },
+  {
+    "id": "b070b8f6-490c-4493-9a1d-baf18c6da38f",
+    "deletedDateTime": null,
+    "accountEnabled": true,
+    "appId": "7dd06e2a-2625-4af6-8d4d-95f6c3c7f337",
+    "appDisplayName": "azpilot-crm-connector",
+    "appDescription": null,
+    "appOwnerOrganizationId": "0b856d4f-eb2b-4721-9b7c-30788168d4f6",
+    "appRoleAssignmentRequired": false,
+    "displayName": "azpilot-crm-connector",
+    "servicePrincipalNames": [
+      "7dd06e2a-2625-4af6-8d4d-95f6c3c7f337"
+    ],
+    "servicePrincipalType": "Application",
+    "signInAudience": "AzureADMultipleOrgs",
+    "tags": [
+      "WindowsAzureActiveDirectoryIntegratedApp"
+    ],
+    "replyUrls": [],
+    "loginUrl": null,
+    "logoutUrl": null,
+    "notificationEmailAddresses": [],
+    "preferredSingleSignOnMode": null,
+    "AppRoleAssignments": [
+      {
+        "id": "5f4ebb3140c1f5c3531a368a",
+        "appRoleId": "8660c4be-c84b-464f-a180-2da5c72e729f",
+        "principalDisplayName": "azpilot-crm-connector",
+        "principalId": "b070b8f6-490c-4493-9a1d-baf18c6da38f",
+        "principalType": "ServicePrincipal",
+        "resourceDisplayName": "Microsoft Graph",
+        "resourceId": "42371f1b-7fb7-45f2-9bcc-55eb2dee397d"
+      },
+      {
+        "id": "b558e97a4817e1538d554640",
+        "appRoleId": "857a8a25-25a1-4c19-a206-195c84ffd3cc",
+        "principalDisplayName": "azpilot-crm-connector",
+        "principalId": "b070b8f6-490c-4493-9a1d-baf18c6da38f",
+        "principalType": "ServicePrincipal",
+        "resourceDisplayName": "Microsoft Graph",
+        "resourceId": "42371f1b-7fb7-45f2-9bcc-55eb2dee397d"
+      },
+      {
+        "id": "32915cfcdf0fe80a58ff4033",
+        "appRoleId": "257613ea-bfde-4305-9016-c8d423e88566",
+        "principalDisplayName": "azpilot-crm-connector",
+        "principalId": "b070b8f6-490c-4493-9a1d-baf18c6da38f",
+        "principalType": "ServicePrincipal",
+        "resourceDisplayName": "Microsoft Graph",
+        "resourceId": "42371f1b-7fb7-45f2-9bcc-55eb2dee397d"
+      }
+    ],
+    "AppRoleAssignedTo": [],
+    "Oauth2PermissionGrants": [],
+    "DelegatedPermissionClassifications": [],
+    "Owners": [
+      {
+        "id": "69832856-f4e9-4073-8db0-f8aabd29a9a8",
+        "userPrincipalName": "mei.jensen@azpilot.onmicrosoft.com",
+        "displayName": "Mei Jensen"
+      }
+    ],
+    "ClaimsMappingPolicies": [],
+    "HomeRealmDiscoveryPolicies": [],
+    "TokenIssuancePolicies": [],
+    "TokenLifetimePolicies": [],
+    "AppManagementPolicies": []
+  },
+  {
+    "id": "82ac0097-1b0d-46d8-ab74-317ff991070c",
+    "deletedDateTime": null,
+    "accountEnabled": true,
+    "appId": "56c74989-ec5b-4374-8782-f7f2097b056e",
+    "appDisplayName": "azpilot-data-ingest",
+    "appDescription": null,
+    "appOwnerOrganizationId": "0b856d4f-eb2b-4721-9b7c-30788168d4f6",
+    "appRoleAssignmentRequired": false,
+    "displayName": "azpilot-data-ingest",
+    "servicePrincipalNames": [
+      "56c74989-ec5b-4374-8782-f7f2097b056e"
+    ],
+    "servicePrincipalType": "Application",
+    "signInAudience": "AzureADMultipleOrgs",
+    "tags": [
+      "WindowsAzureActiveDirectoryIntegratedApp"
+    ],
+    "replyUrls": [],
+    "loginUrl": null,
+    "logoutUrl": null,
+    "notificationEmailAddresses": [],
+    "preferredSingleSignOnMode": null,
+    "AppRoleAssignments": [
+      {
+        "id": "9cde495e1365de81bc4cba48",
+        "appRoleId": "8660c4be-c84b-464f-a180-2da5c72e729f",
+        "principalDisplayName": "azpilot-data-ingest",
+        "principalId": "82ac0097-1b0d-46d8-ab74-317ff991070c",
+        "principalType": "ServicePrincipal",
+        "resourceDisplayName": "Microsoft Graph",
+        "resourceId": "42371f1b-7fb7-45f2-9bcc-55eb2dee397d"
+      },
+      {
+        "id": "51bcff6a50e9019c7a3fe878",
+        "appRoleId": "103a8bec-0050-4c84-b84c-249212488b06",
+        "principalDisplayName": "azpilot-data-ingest",
+        "principalId": "82ac0097-1b0d-46d8-ab74-317ff991070c",
+        "principalType": "ServicePrincipal",
+        "resourceDisplayName": "Microsoft Graph",
+        "resourceId": "42371f1b-7fb7-45f2-9bcc-55eb2dee397d"
+      }
+    ],
+    "AppRoleAssignedTo": [],
+    "Oauth2PermissionGrants": [],
+    "DelegatedPermissionClassifications": [],
+    "Owners": [],
+    "ClaimsMappingPolicies": [],
+    "HomeRealmDiscoveryPolicies": [],
+    "TokenIssuancePolicies": [],
+    "TokenLifetimePolicies": [],
+    "AppManagementPolicies": []
+  },
+  {
+    "id": "6778bd3c-a734-490b-9e41-9535a2acefbd",
+    "deletedDateTime": null,
+    "accountEnabled": true,
+    "appId": "f79bb4dc-145d-4a7c-b5ad-5a6bd7a215b1",
+    "appDisplayName": "azpilot-hr-portal-sso",
+    "appDescription": null,
+    "appOwnerOrganizationId": "0b856d4f-eb2b-4721-9b7c-30788168d4f6",
+    "appRoleAssignmentRequired": false,
+    "displayName": "azpilot-hr-portal-sso",
+    "servicePrincipalNames": [
+      "f79bb4dc-145d-4a7c-b5ad-5a6bd7a215b1"
+    ],
+    "servicePrincipalType": "Application",
+    "signInAudience": "AzureADMultipleOrgs",
+    "tags": [
+      "WindowsAzureActiveDirectoryIntegratedApp"
+    ],
+    "replyUrls": [],
+    "loginUrl": null,
+    "logoutUrl": null,
+    "notificationEmailAddresses": [],
+    "preferredSingleSignOnMode": null,
+    "AppRoleAssignments": [],
+    "AppRoleAssignedTo": [],
+    "Oauth2PermissionGrants": [],
+    "DelegatedPermissionClassifications": [],
+    "Owners": [
+      {
+        "id": "cc832163-2fae-4a6b-82f4-35c1cb7b5bf9",
+        "userPrincipalName": "julia.jensen@azpilot.onmicrosoft.com",
+        "displayName": "Julia Jensen"
+      }
+    ],
+    "ClaimsMappingPolicies": [],
+    "HomeRealmDiscoveryPolicies": [],
+    "TokenIssuancePolicies": [],
+    "TokenLifetimePolicies": [],
+    "AppManagementPolicies": []
+  },
+  {
+    "id": "6f896b82-ee64-4c74-ba1e-c563a5937aaf",
+    "deletedDateTime": null,
+    "accountEnabled": true,
+    "appId": "8d081efb-4289-4553-816e-5fc6330b0c3d",
+    "appDisplayName": "azpilot-devops-pipeline",
+    "appDescription": null,
+    "appOwnerOrganizationId": "0b856d4f-eb2b-4721-9b7c-30788168d4f6",
+    "appRoleAssignmentRequired": false,
+    "displayName": "azpilot-devops-pipeline",
+    "servicePrincipalNames": [
+      "8d081efb-4289-4553-816e-5fc6330b0c3d"
+    ],
+    "servicePrincipalType": "Application",
+    "signInAudience": "AzureADMultipleOrgs",
+    "tags": [
+      "WindowsAzureActiveDirectoryIntegratedApp"
+    ],
+    "replyUrls": [],
+    "loginUrl": null,
+    "logoutUrl": null,
+    "notificationEmailAddresses": [],
+    "preferredSingleSignOnMode": null,
+    "AppRoleAssignments": [
+      {
+        "id": "aaa3b10a6d370e7627e21952",
+        "appRoleId": "257613ea-bfde-4305-9016-c8d423e88566",
+        "principalDisplayName": "azpilot-devops-pipeline",
+        "principalId": "6f896b82-ee64-4c74-ba1e-c563a5937aaf",
+        "principalType": "ServicePrincipal",
+        "resourceDisplayName": "Microsoft Graph",
+        "resourceId": "42371f1b-7fb7-45f2-9bcc-55eb2dee397d"
+      }
+    ],
+    "AppRoleAssignedTo": [],
+    "Oauth2PermissionGrants": [],
+    "DelegatedPermissionClassifications": [],
+    "Owners": [
+      {
+        "id": "c6a5c3ef-6cce-4e55-85a7-051224b01d3c",
+        "userPrincipalName": "camille.albrecht@azpilot.onmicrosoft.com",
+        "displayName": "Camille Albrecht"
+      },
+      {
+        "id": "cc832163-2fae-4a6b-82f4-35c1cb7b5bf9",
+        "userPrincipalName": "julia.jensen@azpilot.onmicrosoft.com",
+        "displayName": "Julia Jensen"
+      }
+    ],
+    "ClaimsMappingPolicies": [],
+    "HomeRealmDiscoveryPolicies": [],
+    "TokenIssuancePolicies": [],
+    "TokenLifetimePolicies": [],
+    "AppManagementPolicies": []
+  },
+  {
+    "id": "7c274e6e-4085-43a8-b82d-51afd2790a67",
+    "deletedDateTime": null,
+    "accountEnabled": true,
+    "appId": "b789cc77-8933-4dc5-8fd1-13f55d80abf4",
+    "appDisplayName": "azpilot-terraform-sp",
+    "appDescription": null,
+    "appOwnerOrganizationId": "0b856d4f-eb2b-4721-9b7c-30788168d4f6",
+    "appRoleAssignmentRequired": false,
+    "displayName": "azpilot-terraform-sp",
+    "servicePrincipalNames": [
+      "b789cc77-8933-4dc5-8fd1-13f55d80abf4"
+    ],
+    "servicePrincipalType": "Application",
+    "signInAudience": "AzureADMultipleOrgs",
+    "tags": [
+      "WindowsAzureActiveDirectoryIntegratedApp"
+    ],
+    "replyUrls": [],
+    "loginUrl": null,
+    "logoutUrl": null,
+    "notificationEmailAddresses": [],
+    "preferredSingleSignOnMode": null,
+    "AppRoleAssignments": [
+      {
+        "id": "5e60a6cc7e3885dd82906c8d",
+        "appRoleId": "c145c4fd-0497-46be-83bb-b98ff82641a4",
+        "principalDisplayName": "azpilot-terraform-sp",
+        "principalId": "7c274e6e-4085-43a8-b82d-51afd2790a67",
+        "principalType": "ServicePrincipal",
+        "resourceDisplayName": "Microsoft Graph",
+        "resourceId": "42371f1b-7fb7-45f2-9bcc-55eb2dee397d"
+      },
+      {
+        "id": "78716dd317baefecef00f3df",
+        "appRoleId": "857a8a25-25a1-4c19-a206-195c84ffd3cc",
+        "principalDisplayName": "azpilot-terraform-sp",
+        "principalId": "7c274e6e-4085-43a8-b82d-51afd2790a67",
+        "principalType": "ServicePrincipal",
+        "resourceDisplayName": "Microsoft Graph",
+        "resourceId": "42371f1b-7fb7-45f2-9bcc-55eb2dee397d"
+      }
+    ],
+    "AppRoleAssignedTo": [],
+    "Oauth2PermissionGrants": [],
+    "DelegatedPermissionClassifications": [],
+    "Owners": [],
+    "ClaimsMappingPolicies": [],
+    "HomeRealmDiscoveryPolicies": [],
+    "TokenIssuancePolicies": [],
+    "TokenLifetimePolicies": [],
+    "AppManagementPolicies": []
+  },
+  {
+    "id": "34aef1de-0bf3-4451-8147-7f1bd42c0cfb",
+    "deletedDateTime": null,
+    "accountEnabled": true,
+    "appId": "6d567431-2427-4915-bf1f-553a4eeb2b15",
+    "appDisplayName": "azpilot-backup-agent",
+    "appDescription": null,
+    "appOwnerOrganizationId": "0b856d4f-eb2b-4721-9b7c-30788168d4f6",
+    "appRoleAssignmentRequired": false,
+    "displayName": "azpilot-backup-agent",
+    "servicePrincipalNames": [
+      "6d567431-2427-4915-bf1f-553a4eeb2b15"
+    ],
+    "servicePrincipalType": "Application",
+    "signInAudience": "AzureADMultipleOrgs",
+    "tags": [
+      "WindowsAzureActiveDirectoryIntegratedApp"
+    ],
+    "replyUrls": [],
+    "loginUrl": null,
+    "logoutUrl": null,
+    "notificationEmailAddresses": [],
+    "preferredSingleSignOnMode": null,
+    "AppRoleAssignments": [
+      {
+        "id": "8818bdd5b57805967e01a3a4",
+        "appRoleId": "7924383d-9721-462e-9e47-af65384a554c",
+        "principalDisplayName": "azpilot-backup-agent",
+        "principalId": "34aef1de-0bf3-4451-8147-7f1bd42c0cfb",
+        "principalType": "ServicePrincipal",
+        "resourceDisplayName": "Microsoft Graph",
+        "resourceId": "42371f1b-7fb7-45f2-9bcc-55eb2dee397d"
+      }
+    ],
+    "AppRoleAssignedTo": [],
+    "Oauth2PermissionGrants": [],
+    "DelegatedPermissionClassifications": [],
+    "Owners": [
+      {
+        "id": "69832856-f4e9-4073-8db0-f8aabd29a9a8",
+        "userPrincipalName": "mei.jensen@azpilot.onmicrosoft.com",
+        "displayName": "Mei Jensen"
+      },
+      {
+        "id": "b2b3677d-5f0d-456c-8e92-fd24d8ac5e3e",
+        "userPrincipalName": "gabriel.cieslak@azpilot.onmicrosoft.com",
+        "displayName": "Gabriel Cieslak"
+      }
+    ],
+    "ClaimsMappingPolicies": [],
+    "HomeRealmDiscoveryPolicies": [],
+    "TokenIssuancePolicies": [],
+    "TokenLifetimePolicies": [],
+    "AppManagementPolicies": []
+  },
+  {
+    "id": "ce1479ff-4d13-4c9f-819b-72c51066f467",
+    "deletedDateTime": null,
+    "accountEnabled": true,
+    "appId": "e73a851a-a8f2-4e25-8f95-3ee46200bb4d",
+    "appDisplayName": "azpilot-monitoring-exporter",
+    "appDescription": null,
+    "appOwnerOrganizationId": "0b856d4f-eb2b-4721-9b7c-30788168d4f6",
+    "appRoleAssignmentRequired": false,
+    "displayName": "azpilot-monitoring-exporter",
+    "servicePrincipalNames": [
+      "e73a851a-a8f2-4e25-8f95-3ee46200bb4d"
+    ],
+    "servicePrincipalType": "Application",
+    "signInAudience": "AzureADMultipleOrgs",
+    "tags": [
+      "WindowsAzureActiveDirectoryIntegratedApp"
+    ],
+    "replyUrls": [],
+    "loginUrl": null,
+    "logoutUrl": null,
+    "notificationEmailAddresses": [],
+    "preferredSingleSignOnMode": null,
+    "AppRoleAssignments": [
+      {
+        "id": "d4079e180f8bb8652a138926",
+        "appRoleId": "c145c4fd-0497-46be-83bb-b98ff82641a4",
+        "principalDisplayName": "azpilot-monitoring-exporter",
+        "principalId": "ce1479ff-4d13-4c9f-819b-72c51066f467",
+        "principalType": "ServicePrincipal",
+        "resourceDisplayName": "Microsoft Graph",
+        "resourceId": "42371f1b-7fb7-45f2-9bcc-55eb2dee397d"
+      },
+      {
+        "id": "76ed7a1b38a5a4ce3ef5603f",
+        "appRoleId": "8660c4be-c84b-464f-a180-2da5c72e729f",
+        "principalDisplayName": "azpilot-monitoring-exporter",
+        "principalId": "ce1479ff-4d13-4c9f-819b-72c51066f467",
+        "principalType": "ServicePrincipal",
+        "resourceDisplayName": "Microsoft Graph",
+        "resourceId": "42371f1b-7fb7-45f2-9bcc-55eb2dee397d"
+      }
+    ],
+    "AppRoleAssignedTo": [],
+    "Oauth2PermissionGrants": [],
+    "DelegatedPermissionClassifications": [],
+    "Owners": [],
+    "ClaimsMappingPolicies": [],
+    "HomeRealmDiscoveryPolicies": [],
+    "TokenIssuancePolicies": [],
+    "TokenLifetimePolicies": [],
+    "AppManagementPolicies": []
+  },
+  {
+    "id": "7317fc2d-4334-4253-8251-eede5b42d776",
+    "deletedDateTime": null,
+    "accountEnabled": true,
+    "appId": "8c77b916-2e15-40c7-afb8-826d83d346b1",
+    "appDisplayName": "azpilot-intranet",
+    "appDescription": null,
+    "appOwnerOrganizationId": "0b856d4f-eb2b-4721-9b7c-30788168d4f6",
+    "appRoleAssignmentRequired": false,
+    "displayName": "azpilot-intranet",
+    "servicePrincipalNames": [
+      "8c77b916-2e15-40c7-afb8-826d83d346b1"
+    ],
+    "servicePrincipalType": "Application",
+    "signInAudience": "AzureADMultipleOrgs",
+    "tags": [
+      "WindowsAzureActiveDirectoryIntegratedApp"
+    ],
+    "replyUrls": [],
+    "loginUrl": null,
+    "logoutUrl": null,
+    "notificationEmailAddresses": [],
+    "preferredSingleSignOnMode": null,
+    "AppRoleAssignments": [],
+    "AppRoleAssignedTo": [],
+    "Oauth2PermissionGrants": [],
+    "DelegatedPermissionClassifications": [],
+    "Owners": [
+      {
+        "id": "cc832163-2fae-4a6b-82f4-35c1cb7b5bf9",
+        "userPrincipalName": "julia.jensen@azpilot.onmicrosoft.com",
+        "displayName": "Julia Jensen"
+      },
+      {
+        "id": "149ae964-818b-4f35-a0a5-473a937a6821",
+        "userPrincipalName": "pavel.keller@azpilot.onmicrosoft.com",
+        "displayName": "Pavel Keller"
+      }
+    ],
+    "ClaimsMappingPolicies": [],
+    "HomeRealmDiscoveryPolicies": [],
+    "TokenIssuancePolicies": [],
+    "TokenLifetimePolicies": [],
+    "AppManagementPolicies": []
+  },
+  {
+    "id": "9654ae7b-c157-492d-a455-75a3a73b2c5e",
+    "deletedDateTime": null,
+    "accountEnabled": true,
+    "appId": "c0836f5c-7f71-4369-94c5-7a8f6cb65d65",
+    "appDisplayName": "azpilot-powerbi-gateway",
+    "appDescription": null,
+    "appOwnerOrganizationId": "0b856d4f-eb2b-4721-9b7c-30788168d4f6",
+    "appRoleAssignmentRequired": false,
+    "displayName": "azpilot-powerbi-gateway",
+    "servicePrincipalNames": [
+      "c0836f5c-7f71-4369-94c5-7a8f6cb65d65"
+    ],
+    "servicePrincipalType": "Application",
+    "signInAudience": "AzureADMultipleOrgs",
+    "tags": [
+      "WindowsAzureActiveDirectoryIntegratedApp"
+    ],
+    "replyUrls": [],
+    "loginUrl": null,
+    "logoutUrl": null,
+    "notificationEmailAddresses": [],
+    "preferredSingleSignOnMode": null,
+    "AppRoleAssignments": [
+      {
+        "id": "0c0101f9dd274ab7c0c5632f",
+        "appRoleId": "257613ea-bfde-4305-9016-c8d423e88566",
+        "principalDisplayName": "azpilot-powerbi-gateway",
+        "principalId": "9654ae7b-c157-492d-a455-75a3a73b2c5e",
+        "principalType": "ServicePrincipal",
+        "resourceDisplayName": "Microsoft Graph",
+        "resourceId": "42371f1b-7fb7-45f2-9bcc-55eb2dee397d"
+      }
+    ],
+    "AppRoleAssignedTo": [],
+    "Oauth2PermissionGrants": [],
+    "DelegatedPermissionClassifications": [],
+    "Owners": [],
+    "ClaimsMappingPolicies": [],
+    "HomeRealmDiscoveryPolicies": [],
+    "TokenIssuancePolicies": [],
+    "TokenLifetimePolicies": [],
+    "AppManagementPolicies": []
+  },
+  {
+    "id": "886eb540-4405-456d-b770-1cabedf5a216",
+    "deletedDateTime": null,
+    "accountEnabled": true,
+    "appId": "09011e74-2be9-482e-9fae-8dc7521c6793",
+    "appDisplayName": "azpilot-iot-poc",
+    "appDescription": null,
+    "appOwnerOrganizationId": "0b856d4f-eb2b-4721-9b7c-30788168d4f6",
+    "appRoleAssignmentRequired": false,
+    "displayName": "azpilot-iot-poc",
+    "servicePrincipalNames": [
+      "09011e74-2be9-482e-9fae-8dc7521c6793"
+    ],
+    "servicePrincipalType": "Application",
+    "signInAudience": "AzureADMultipleOrgs",
+    "tags": [
+      "WindowsAzureActiveDirectoryIntegratedApp"
+    ],
+    "replyUrls": [],
+    "loginUrl": null,
+    "logoutUrl": null,
+    "notificationEmailAddresses": [],
+    "preferredSingleSignOnMode": null,
+    "AppRoleAssignments": [],
+    "AppRoleAssignedTo": [],
+    "Oauth2PermissionGrants": [],
+    "DelegatedPermissionClassifications": [],
+    "Owners": [
+      {
+        "id": "149ae964-818b-4f35-a0a5-473a937a6821",
+        "userPrincipalName": "pavel.keller@azpilot.onmicrosoft.com",
+        "displayName": "Pavel Keller"
+      },
+      {
+        "id": "c6a5c3ef-6cce-4e55-85a7-051224b01d3c",
+        "userPrincipalName": "camille.albrecht@azpilot.onmicrosoft.com",
+        "displayName": "Camille Albrecht"
+      }
+    ],
+    "ClaimsMappingPolicies": [],
+    "HomeRealmDiscoveryPolicies": [],
+    "TokenIssuancePolicies": [],
+    "TokenLifetimePolicies": [],
+    "AppManagementPolicies": []
+  },
+  {
+    "id": "0ce91a54-b79c-4484-afda-ccc89d8b0b15",
+    "deletedDateTime": null,
+    "accountEnabled": true,
+    "appId": "e89ab174-6fdc-44cd-8320-d4976c0dd997",
+    "appDisplayName": "azpilot-mobile-app",
+    "appDescription": null,
+    "appOwnerOrganizationId": "0b856d4f-eb2b-4721-9b7c-30788168d4f6",
+    "appRoleAssignmentRequired": false,
+    "displayName": "azpilot-mobile-app",
+    "servicePrincipalNames": [
+      "e89ab174-6fdc-44cd-8320-d4976c0dd997"
+    ],
+    "servicePrincipalType": "Application",
+    "signInAudience": "AzureADMultipleOrgs",
+    "tags": [
+      "WindowsAzureActiveDirectoryIntegratedApp"
+    ],
+    "replyUrls": [],
+    "loginUrl": null,
+    "logoutUrl": null,
+    "notificationEmailAddresses": [],
+    "preferredSingleSignOnMode": null,
+    "AppRoleAssignments": [],
+    "AppRoleAssignedTo": [],
+    "Oauth2PermissionGrants": [],
+    "DelegatedPermissionClassifications": [],
+    "Owners": [
+      {
+        "id": "149ae964-818b-4f35-a0a5-473a937a6821",
+        "userPrincipalName": "pavel.keller@azpilot.onmicrosoft.com",
+        "displayName": "Pavel Keller"
+      }
+    ],
+    "ClaimsMappingPolicies": [],
+    "HomeRealmDiscoveryPolicies": [],
+    "TokenIssuancePolicies": [],
+    "TokenLifetimePolicies": [],
+    "AppManagementPolicies": []
+  },
+  {
+    "id": "4a8575e9-93b1-4cc2-b922-f2c452defc8e",
+    "deletedDateTime": null,
+    "accountEnabled": true,
+    "appId": "3ab7c265-ccc2-481c-8c0f-9fbfc1ab5348",
+    "appDisplayName": "azpilot-partner-portal",
+    "appDescription": null,
+    "appOwnerOrganizationId": "0b856d4f-eb2b-4721-9b7c-30788168d4f6",
+    "appRoleAssignmentRequired": false,
+    "displayName": "azpilot-partner-portal",
+    "servicePrincipalNames": [
+      "3ab7c265-ccc2-481c-8c0f-9fbfc1ab5348"
+    ],
+    "servicePrincipalType": "Application",
+    "signInAudience": "AzureADMultipleOrgs",
+    "tags": [
+      "WindowsAzureActiveDirectoryIntegratedApp"
+    ],
+    "replyUrls": [],
+    "loginUrl": null,
+    "logoutUrl": null,
+    "notificationEmailAddresses": [],
+    "preferredSingleSignOnMode": null,
+    "AppRoleAssignments": [],
+    "AppRoleAssignedTo": [],
+    "Oauth2PermissionGrants": [],
+    "DelegatedPermissionClassifications": [],
+    "Owners": [
+      {
+        "id": "69832856-f4e9-4073-8db0-f8aabd29a9a8",
+        "userPrincipalName": "mei.jensen@azpilot.onmicrosoft.com",
+        "displayName": "Mei Jensen"
+      },
+      {
+        "id": "cb1d4c71-1cd9-45b3-9e69-83e19391b259",
+        "userPrincipalName": "farah.svensson@azpilot.onmicrosoft.com",
+        "displayName": "Farah Svensson"
+      }
+    ],
+    "ClaimsMappingPolicies": [],
+    "HomeRealmDiscoveryPolicies": [],
+    "TokenIssuancePolicies": [],
+    "TokenLifetimePolicies": [],
+    "AppManagementPolicies": []
+  },
+  {
+    "id": "c4cbf646-d220-4695-b369-c85627719895",
+    "deletedDateTime": null,
+    "accountEnabled": true,
+    "appId": "6282a447-2d1c-4f02-af0f-5753e7522d00",
+    "appDisplayName": "azpilot-graph-automation",
+    "appDescription": null,
+    "appOwnerOrganizationId": "0b856d4f-eb2b-4721-9b7c-30788168d4f6",
+    "appRoleAssignmentRequired": false,
+    "displayName": "azpilot-graph-automation",
+    "servicePrincipalNames": [
+      "6282a447-2d1c-4f02-af0f-5753e7522d00"
+    ],
+    "servicePrincipalType": "Application",
+    "signInAudience": "AzureADMultipleOrgs",
+    "tags": [
+      "WindowsAzureActiveDirectoryIntegratedApp"
+    ],
+    "replyUrls": [],
+    "loginUrl": null,
+    "logoutUrl": null,
+    "notificationEmailAddresses": [],
+    "preferredSingleSignOnMode": null,
+    "AppRoleAssignments": [
+      {
+        "id": "893d9c9704dc80ff3d2f027a",
+        "appRoleId": "0ae10993-c6ba-4864-b3a3-dd9401fba47f",
+        "principalDisplayName": "azpilot-graph-automation",
+        "principalId": "c4cbf646-d220-4695-b369-c85627719895",
+        "principalType": "ServicePrincipal",
+        "resourceDisplayName": "Microsoft Graph",
+        "resourceId": "42371f1b-7fb7-45f2-9bcc-55eb2dee397d"
+      },
+      {
+        "id": "5c581471b52ef70f11ec38a6",
+        "appRoleId": "103a8bec-0050-4c84-b84c-249212488b06",
+        "principalDisplayName": "azpilot-graph-automation",
+        "principalId": "c4cbf646-d220-4695-b369-c85627719895",
+        "principalType": "ServicePrincipal",
+        "resourceDisplayName": "Microsoft Graph",
+        "resourceId": "42371f1b-7fb7-45f2-9bcc-55eb2dee397d"
+      },
+      {
+        "id": "2f945e15a656f5dbbb4ca9b9",
+        "appRoleId": "56c842ce-35d0-4fe2-8494-6272ef7e5fab",
+        "principalDisplayName": "azpilot-graph-automation",
+        "principalId": "c4cbf646-d220-4695-b369-c85627719895",
+        "principalType": "ServicePrincipal",
+        "resourceDisplayName": "Microsoft Graph",
+        "resourceId": "42371f1b-7fb7-45f2-9bcc-55eb2dee397d"
+      },
+      {
+        "id": "f3b3f6d2e63b29f6f97da57b",
+        "appRoleId": "857a8a25-25a1-4c19-a206-195c84ffd3cc",
+        "principalDisplayName": "azpilot-graph-automation",
+        "principalId": "c4cbf646-d220-4695-b369-c85627719895",
+        "principalType": "ServicePrincipal",
+        "resourceDisplayName": "Microsoft Graph",
+        "resourceId": "42371f1b-7fb7-45f2-9bcc-55eb2dee397d"
+      },
+      {
+        "id": "67ca373e36eef7f296f0ea74",
+        "appRoleId": "c145c4fd-0497-46be-83bb-b98ff82641a4",
+        "principalDisplayName": "azpilot-graph-automation",
+        "principalId": "c4cbf646-d220-4695-b369-c85627719895",
+        "principalType": "ServicePrincipal",
+        "resourceDisplayName": "Microsoft Graph",
+        "resourceId": "42371f1b-7fb7-45f2-9bcc-55eb2dee397d"
+      },
+      {
+        "id": "c87bd8253e86feaaf2a31f95",
+        "appRoleId": "257613ea-bfde-4305-9016-c8d423e88566",
+        "principalDisplayName": "azpilot-graph-automation",
+        "principalId": "c4cbf646-d220-4695-b369-c85627719895",
+        "principalType": "ServicePrincipal",
+        "resourceDisplayName": "Microsoft Graph",
+        "resourceId": "42371f1b-7fb7-45f2-9bcc-55eb2dee397d"
+      }
+    ],
+    "AppRoleAssignedTo": [],
+    "Oauth2PermissionGrants": [],
+    "DelegatedPermissionClassifications": [],
+    "Owners": [],
+    "ClaimsMappingPolicies": [],
+    "HomeRealmDiscoveryPolicies": [],
+    "TokenIssuancePolicies": [],
+    "TokenLifetimePolicies": [],
+    "AppManagementPolicies": []
+  },
+  {
+    "id": "8b480a80-2865-4ebb-aac6-4b2bb72b2a18",
+    "deletedDateTime": null,
+    "accountEnabled": true,
+    "appId": "4efa7b36-fa5e-4e3a-adcb-8cb06cd831ac",
+    "appDisplayName": "azpilot-sftp-bridge",
+    "appDescription": null,
+    "appOwnerOrganizationId": "0b856d4f-eb2b-4721-9b7c-30788168d4f6",
+    "appRoleAssignmentRequired": false,
+    "displayName": "azpilot-sftp-bridge",
+    "servicePrincipalNames": [
+      "4efa7b36-fa5e-4e3a-adcb-8cb06cd831ac"
+    ],
+    "servicePrincipalType": "Application",
+    "signInAudience": "AzureADMultipleOrgs",
+    "tags": [
+      "WindowsAzureActiveDirectoryIntegratedApp"
+    ],
+    "replyUrls": [],
+    "loginUrl": null,
+    "logoutUrl": null,
+    "notificationEmailAddresses": [],
+    "preferredSingleSignOnMode": null,
+    "AppRoleAssignments": [],
+    "AppRoleAssignedTo": [],
+    "Oauth2PermissionGrants": [],
+    "DelegatedPermissionClassifications": [],
+    "Owners": [
+      {
+        "id": "b2b3677d-5f0d-456c-8e92-fd24d8ac5e3e",
+        "userPrincipalName": "gabriel.cieslak@azpilot.onmicrosoft.com",
+        "displayName": "Gabriel Cieslak"
+      },
+      {
+        "id": "cb1d4c71-1cd9-45b3-9e69-83e19391b259",
+        "userPrincipalName": "farah.svensson@azpilot.onmicrosoft.com",
+        "displayName": "Farah Svensson"
+      }
+    ],
+    "ClaimsMappingPolicies": [],
+    "HomeRealmDiscoveryPolicies": [],
+    "TokenIssuancePolicies": [],
+    "TokenLifetimePolicies": [],
+    "AppManagementPolicies": []
+  },
+  {
+    "id": "f41abf78-1150-4e33-95d1-9075557c6c7f",
+    "deletedDateTime": null,
+    "accountEnabled": true,
+    "appId": "44a6f096-403f-4dad-866c-70804182edc0",
+    "appDisplayName": "old-poc-app-2023",
+    "appDescription": null,
+    "appOwnerOrganizationId": "f8cdef31-a31e-4b4a-93e4-5f571e91255a",
+    "appRoleAssignmentRequired": false,
+    "displayName": "old-poc-app-2023",
+    "servicePrincipalNames": [
+      "44a6f096-403f-4dad-866c-70804182edc0"
+    ],
+    "servicePrincipalType": "Application",
+    "signInAudience": "AzureADMultipleOrgs",
+    "tags": [
+      "WindowsAzureActiveDirectoryIntegratedApp"
+    ],
+    "replyUrls": [],
+    "loginUrl": null,
+    "logoutUrl": null,
+    "notificationEmailAddresses": [],
+    "preferredSingleSignOnMode": null,
+    "AppRoleAssignments": [],
+    "AppRoleAssignedTo": [],
+    "Oauth2PermissionGrants": [],
+    "DelegatedPermissionClassifications": [],
+    "Owners": [],
+    "ClaimsMappingPolicies": [],
+    "HomeRealmDiscoveryPolicies": [],
+    "TokenIssuancePolicies": [],
+    "TokenLifetimePolicies": [],
+    "AppManagementPolicies": []
+  },
+  {
+    "id": "90380963-c352-4375-90d5-bcb2ca1d0cce",
+    "deletedDateTime": null,
+    "accountEnabled": true,
+    "appId": "c9ba52b0-b91d-41b2-bf31-d3a357a4a6e1",
+    "appDisplayName": "test-app-registration",
+    "appDescription": null,
+    "appOwnerOrganizationId": "f8cdef31-a31e-4b4a-93e4-5f571e91255a",
+    "appRoleAssignmentRequired": false,
+    "displayName": "test-app-registration",
+    "servicePrincipalNames": [
+      "c9ba52b0-b91d-41b2-bf31-d3a357a4a6e1"
+    ],
+    "servicePrincipalType": "Application",
+    "signInAudience": "AzureADMultipleOrgs",
+    "tags": [
+      "WindowsAzureActiveDirectoryIntegratedApp"
+    ],
+    "replyUrls": [],
+    "loginUrl": null,
+    "logoutUrl": null,
+    "notificationEmailAddresses": [],
+    "preferredSingleSignOnMode": null,
+    "AppRoleAssignments": [],
+    "AppRoleAssignedTo": [],
+    "Oauth2PermissionGrants": [],
+    "DelegatedPermissionClassifications": [],
+    "Owners": [
+      {
+        "id": "cb1d4c71-1cd9-45b3-9e69-83e19391b259",
+        "userPrincipalName": "farah.svensson@azpilot.onmicrosoft.com",
+        "displayName": "Farah Svensson"
+      },
+      {
+        "id": "149ae964-818b-4f35-a0a5-473a937a6821",
+        "userPrincipalName": "pavel.keller@azpilot.onmicrosoft.com",
+        "displayName": "Pavel Keller"
+      }
+    ],
+    "ClaimsMappingPolicies": [],
+    "HomeRealmDiscoveryPolicies": [],
+    "TokenIssuancePolicies": [],
+    "TokenLifetimePolicies": [],
+    "AppManagementPolicies": []
+  },
+  {
+    "id": "86ac1410-857e-4423-9e6f-4b126ac425fa",
+    "deletedDateTime": null,
+    "accountEnabled": true,
+    "appId": "0828be1a-3e10-4d04-a72f-738d258a23fa",
+    "appDisplayName": "azpilot-hackathon-demo",
+    "appDescription": null,
+    "appOwnerOrganizationId": "0b856d4f-eb2b-4721-9b7c-30788168d4f6",
+    "appRoleAssignmentRequired": false,
+    "displayName": "azpilot-hackathon-demo",
+    "servicePrincipalNames": [
+      "0828be1a-3e10-4d04-a72f-738d258a23fa"
+    ],
+    "servicePrincipalType": "Application",
+    "signInAudience": "AzureADMultipleOrgs",
+    "tags": [
+      "WindowsAzureActiveDirectoryIntegratedApp"
+    ],
+    "replyUrls": [],
+    "loginUrl": null,
+    "logoutUrl": null,
+    "notificationEmailAddresses": [],
+    "preferredSingleSignOnMode": null,
+    "AppRoleAssignments": [],
+    "AppRoleAssignedTo": [],
+    "Oauth2PermissionGrants": [],
+    "DelegatedPermissionClassifications": [],
+    "Owners": [],
+    "ClaimsMappingPolicies": [],
+    "HomeRealmDiscoveryPolicies": [],
+    "TokenIssuancePolicies": [],
+    "TokenLifetimePolicies": [],
+    "AppManagementPolicies": []
+  },
+  {
+    "id": "62f620a1-ef03-4425-94ef-6f11126c65ad",
+    "deletedDateTime": null,
+    "accountEnabled": true,
+    "appId": "45ef41db-596e-4d34-ab2d-c8a5c1700e94",
+    "appDisplayName": "azpilot-legacy-reporting",
+    "appDescription": null,
+    "appOwnerOrganizationId": "0b856d4f-eb2b-4721-9b7c-30788168d4f6",
+    "appRoleAssignmentRequired": false,
+    "displayName": "azpilot-legacy-reporting",
+    "servicePrincipalNames": [
+      "45ef41db-596e-4d34-ab2d-c8a5c1700e94"
+    ],
+    "servicePrincipalType": "Application",
+    "signInAudience": "AzureADMultipleOrgs",
+    "tags": [
+      "WindowsAzureActiveDirectoryIntegratedApp"
+    ],
+    "replyUrls": [],
+    "loginUrl": null,
+    "logoutUrl": null,
+    "notificationEmailAddresses": [],
+    "preferredSingleSignOnMode": null,
+    "AppRoleAssignments": [
+      {
+        "id": "43e3c205754a84cf9fdbef0f",
+        "appRoleId": "c145c4fd-0497-46be-83bb-b98ff82641a4",
+        "principalDisplayName": "azpilot-legacy-reporting",
+        "principalId": "62f620a1-ef03-4425-94ef-6f11126c65ad",
+        "principalType": "ServicePrincipal",
+        "resourceDisplayName": "Microsoft Graph",
+        "resourceId": "42371f1b-7fb7-45f2-9bcc-55eb2dee397d"
+      }
+    ],
+    "AppRoleAssignedTo": [],
+    "Oauth2PermissionGrants": [],
+    "DelegatedPermissionClassifications": [],
+    "Owners": [
+      {
+        "id": "69832856-f4e9-4073-8db0-f8aabd29a9a8",
+        "userPrincipalName": "mei.jensen@azpilot.onmicrosoft.com",
+        "displayName": "Mei Jensen"
+      }
+    ],
+    "ClaimsMappingPolicies": [],
+    "HomeRealmDiscoveryPolicies": [],
+    "TokenIssuancePolicies": [],
+    "TokenLifetimePolicies": [],
+    "AppManagementPolicies": []
+  },
+  {
+    "id": "5cf8e2c3-f632-4d7a-9c10-5b0791495e5d",
+    "deletedDateTime": null,
+    "accountEnabled": true,
+    "appId": "31ee190b-00a9-4a76-bfa4-42e7483b4b07",
+    "appDisplayName": "Salesforce",
+    "appDescription": null,
+    "appOwnerOrganizationId": "b301ad5f-ca68-460c-bb61-0cf6d8f37e48",
+    "appRoleAssignmentRequired": true,
+    "displayName": "Salesforce",
+    "servicePrincipalNames": [
+      "31ee190b-00a9-4a76-bfa4-42e7483b4b07"
+    ],
+    "servicePrincipalType": "Application",
+    "signInAudience": "AzureADMultipleOrgs",
+    "tags": [
+      "WindowsAzureActiveDirectoryIntegratedApp"
+    ],
+    "replyUrls": [],
+    "loginUrl": "https://salesforce.example/sso/azpilot",
+    "logoutUrl": null,
+    "notificationEmailAddresses": [
+      "it-alerts@azpilot.onmicrosoft.com"
+    ],
+    "preferredSingleSignOnMode": "saml",
+    "AppRoleAssignments": [],
+    "AppRoleAssignedTo": [],
+    "Oauth2PermissionGrants": [],
+    "DelegatedPermissionClassifications": [],
+    "Owners": [
+      {
+        "id": "cb1d4c71-1cd9-45b3-9e69-83e19391b259",
+        "userPrincipalName": "farah.svensson@azpilot.onmicrosoft.com",
+        "displayName": "Farah Svensson"
+      },
+      {
+        "id": "b2b3677d-5f0d-456c-8e92-fd24d8ac5e3e",
+        "userPrincipalName": "gabriel.cieslak@azpilot.onmicrosoft.com",
+        "displayName": "Gabriel Cieslak"
+      }
+    ],
+    "ClaimsMappingPolicies": [],
+    "HomeRealmDiscoveryPolicies": [],
+    "TokenIssuancePolicies": [],
+    "TokenLifetimePolicies": [],
+    "AppManagementPolicies": []
+  },
+  {
+    "id": "cadc435c-0635-4ec0-afa7-146de930712c",
+    "deletedDateTime": null,
+    "accountEnabled": true,
+    "appId": "3c9686ca-187a-482f-acca-d5b547c6666e",
+    "appDisplayName": "ServiceNow",
+    "appDescription": null,
+    "appOwnerOrganizationId": "335ec062-2a22-47ad-bdbd-685d5c736188",
+    "appRoleAssignmentRequired": true,
+    "displayName": "ServiceNow",
+    "servicePrincipalNames": [
+      "3c9686ca-187a-482f-acca-d5b547c6666e"
+    ],
+    "servicePrincipalType": "Application",
+    "signInAudience": "AzureADMultipleOrgs",
+    "tags": [
+      "WindowsAzureActiveDirectoryIntegratedApp"
+    ],
+    "replyUrls": [],
+    "loginUrl": "https://servicenow.example/sso/azpilot",
+    "logoutUrl": null,
+    "notificationEmailAddresses": [
+      "it-alerts@azpilot.onmicrosoft.com"
+    ],
+    "preferredSingleSignOnMode": "saml",
+    "AppRoleAssignments": [],
+    "AppRoleAssignedTo": [],
+    "Oauth2PermissionGrants": [],
+    "DelegatedPermissionClassifications": [],
+    "Owners": [
+      {
+        "id": "b2b3677d-5f0d-456c-8e92-fd24d8ac5e3e",
+        "userPrincipalName": "gabriel.cieslak@azpilot.onmicrosoft.com",
+        "displayName": "Gabriel Cieslak"
+      }
+    ],
+    "ClaimsMappingPolicies": [],
+    "HomeRealmDiscoveryPolicies": [],
+    "TokenIssuancePolicies": [],
+    "TokenLifetimePolicies": [],
+    "AppManagementPolicies": []
+  },
+  {
+    "id": "b15fcebd-857c-452d-b812-ba4dc33a08c9",
+    "deletedDateTime": null,
+    "accountEnabled": true,
+    "appId": "bdac0dd1-6e11-4aa1-ae38-0208bdd1cfe0",
+    "appDisplayName": "Slack",
+    "appDescription": null,
+    "appOwnerOrganizationId": "e0f4ecf4-1455-41e4-b8a6-acaaf65a9a25",
+    "appRoleAssignmentRequired": false,
+    "displayName": "Slack",
+    "servicePrincipalNames": [
+      "bdac0dd1-6e11-4aa1-ae38-0208bdd1cfe0"
+    ],
+    "servicePrincipalType": "Application",
+    "signInAudience": "AzureADMultipleOrgs",
+    "tags": [
+      "WindowsAzureActiveDirectoryIntegratedApp"
+    ],
+    "replyUrls": [],
+    "loginUrl": "https://slack.example/sso/azpilot",
+    "logoutUrl": null,
+    "notificationEmailAddresses": [
+      "it-alerts@azpilot.onmicrosoft.com"
+    ],
+    "preferredSingleSignOnMode": "oidc",
+    "AppRoleAssignments": [],
+    "AppRoleAssignedTo": [],
+    "Oauth2PermissionGrants": [],
+    "DelegatedPermissionClassifications": [],
+    "Owners": [
+      {
+        "id": "cb1d4c71-1cd9-45b3-9e69-83e19391b259",
+        "userPrincipalName": "farah.svensson@azpilot.onmicrosoft.com",
+        "displayName": "Farah Svensson"
+      },
+      {
+        "id": "69832856-f4e9-4073-8db0-f8aabd29a9a8",
+        "userPrincipalName": "mei.jensen@azpilot.onmicrosoft.com",
+        "displayName": "Mei Jensen"
+      }
+    ],
+    "ClaimsMappingPolicies": [],
+    "HomeRealmDiscoveryPolicies": [],
+    "TokenIssuancePolicies": [],
+    "TokenLifetimePolicies": [],
+    "AppManagementPolicies": []
+  },
+  {
+    "id": "54380643-2a4f-425b-92dc-1faed6190cf9",
+    "deletedDateTime": null,
+    "accountEnabled": true,
+    "appId": "a8fef9a9-3b09-46b4-9cb2-6866de9d4fb4",
+    "appDisplayName": "Zoom",
+    "appDescription": null,
+    "appOwnerOrganizationId": "05b485c3-5220-4065-8ae3-8868df0711d4",
+    "appRoleAssignmentRequired": false,
+    "displayName": "Zoom",
+    "servicePrincipalNames": [
+      "a8fef9a9-3b09-46b4-9cb2-6866de9d4fb4"
+    ],
+    "servicePrincipalType": "Application",
+    "signInAudience": "AzureADMultipleOrgs",
+    "tags": [
+      "WindowsAzureActiveDirectoryIntegratedApp"
+    ],
+    "replyUrls": [],
+    "loginUrl": "https://zoom.example/sso/azpilot",
+    "logoutUrl": null,
+    "notificationEmailAddresses": [
+      "it-alerts@azpilot.onmicrosoft.com"
+    ],
+    "preferredSingleSignOnMode": "saml",
+    "AppRoleAssignments": [],
+    "AppRoleAssignedTo": [],
+    "Oauth2PermissionGrants": [],
+    "DelegatedPermissionClassifications": [],
+    "Owners": [
+      {
+        "id": "cb1d4c71-1cd9-45b3-9e69-83e19391b259",
+        "userPrincipalName": "farah.svensson@azpilot.onmicrosoft.com",
+        "displayName": "Farah Svensson"
+      },
+      {
+        "id": "69832856-f4e9-4073-8db0-f8aabd29a9a8",
+        "userPrincipalName": "mei.jensen@azpilot.onmicrosoft.com",
+        "displayName": "Mei Jensen"
+      }
+    ],
+    "ClaimsMappingPolicies": [],
+    "HomeRealmDiscoveryPolicies": [],
+    "TokenIssuancePolicies": [],
+    "TokenLifetimePolicies": [],
+    "AppManagementPolicies": []
+  },
+  {
+    "id": "3a643869-15c2-4271-8c59-9823878c4c90",
+    "deletedDateTime": null,
+    "accountEnabled": true,
+    "appId": "2d968014-c49c-44e8-9cf8-c1103ae36a9c",
+    "appDisplayName": "DocuSign",
+    "appDescription": null,
+    "appOwnerOrganizationId": "292af5ee-92cb-4738-9495-f094bf9bc44d",
+    "appRoleAssignmentRequired": false,
+    "displayName": "DocuSign",
+    "servicePrincipalNames": [
+      "2d968014-c49c-44e8-9cf8-c1103ae36a9c"
+    ],
+    "servicePrincipalType": "Application",
+    "signInAudience": "AzureADMultipleOrgs",
+    "tags": [
+      "WindowsAzureActiveDirectoryIntegratedApp"
+    ],
+    "replyUrls": [],
+    "loginUrl": "https://docusign.example/sso/azpilot",
+    "logoutUrl": null,
+    "notificationEmailAddresses": [
+      "it-alerts@azpilot.onmicrosoft.com"
+    ],
+    "preferredSingleSignOnMode": "saml",
+    "AppRoleAssignments": [],
+    "AppRoleAssignedTo": [],
+    "Oauth2PermissionGrants": [],
+    "DelegatedPermissionClassifications": [],
+    "Owners": [
+      {
+        "id": "69832856-f4e9-4073-8db0-f8aabd29a9a8",
+        "userPrincipalName": "mei.jensen@azpilot.onmicrosoft.com",
+        "displayName": "Mei Jensen"
+      },
+      {
+        "id": "b2b3677d-5f0d-456c-8e92-fd24d8ac5e3e",
+        "userPrincipalName": "gabriel.cieslak@azpilot.onmicrosoft.com",
+        "displayName": "Gabriel Cieslak"
+      }
+    ],
+    "ClaimsMappingPolicies": [],
+    "HomeRealmDiscoveryPolicies": [],
+    "TokenIssuancePolicies": [],
+    "TokenLifetimePolicies": [],
+    "AppManagementPolicies": []
+  },
+  {
+    "id": "4821790a-78e7-4e51-9a7d-698f9953623a",
+    "deletedDateTime": null,
+    "accountEnabled": true,
+    "appId": "cb6aa72c-308a-4796-8655-226bdac5ccbc",
+    "appDisplayName": "Atlassian Cloud",
+    "appDescription": null,
+    "appOwnerOrganizationId": "a06060fe-822e-4e13-a2a8-7da3db4e0420",
+    "appRoleAssignmentRequired": true,
+    "displayName": "Atlassian Cloud",
+    "servicePrincipalNames": [
+      "cb6aa72c-308a-4796-8655-226bdac5ccbc"
+    ],
+    "servicePrincipalType": "Application",
+    "signInAudience": "AzureADMultipleOrgs",
+    "tags": [
+      "WindowsAzureActiveDirectoryIntegratedApp"
+    ],
+    "replyUrls": [],
+    "loginUrl": "https://atlassiancloud.example/sso/azpilot",
+    "logoutUrl": null,
+    "notificationEmailAddresses": [
+      "it-alerts@azpilot.onmicrosoft.com"
+    ],
+    "preferredSingleSignOnMode": "saml",
+    "AppRoleAssignments": [],
+    "AppRoleAssignedTo": [],
+    "Oauth2PermissionGrants": [],
+    "DelegatedPermissionClassifications": [],
+    "Owners": [
+      {
+        "id": "cb1d4c71-1cd9-45b3-9e69-83e19391b259",
+        "userPrincipalName": "farah.svensson@azpilot.onmicrosoft.com",
+        "displayName": "Farah Svensson"
+      }
+    ],
+    "ClaimsMappingPolicies": [],
+    "HomeRealmDiscoveryPolicies": [],
+    "TokenIssuancePolicies": [],
+    "TokenLifetimePolicies": [],
+    "AppManagementPolicies": []
+  },
+  {
+    "id": "483708ff-d528-40a4-aa87-d1b05f0367f9",
+    "deletedDateTime": null,
+    "accountEnabled": true,
+    "appId": "38476518-0b3a-49ca-88d4-68ede0ef2bf5",
+    "appDisplayName": "Adobe Acrobat Sign",
+    "appDescription": null,
+    "appOwnerOrganizationId": "7a3350c0-3feb-430f-b818-2a3753a4d5f1",
+    "appRoleAssignmentRequired": true,
+    "displayName": "Adobe Acrobat Sign",
+    "servicePrincipalNames": [
+      "38476518-0b3a-49ca-88d4-68ede0ef2bf5"
+    ],
+    "servicePrincipalType": "Application",
+    "signInAudience": "AzureADMultipleOrgs",
+    "tags": [
+      "WindowsAzureActiveDirectoryIntegratedApp"
+    ],
+    "replyUrls": [],
+    "loginUrl": "https://adobeacrobatsign.example/sso/azpilot",
+    "logoutUrl": null,
+    "notificationEmailAddresses": [
+      "it-alerts@azpilot.onmicrosoft.com"
+    ],
+    "preferredSingleSignOnMode": "oidc",
+    "AppRoleAssignments": [],
+    "AppRoleAssignedTo": [],
+    "Oauth2PermissionGrants": [],
+    "DelegatedPermissionClassifications": [],
+    "Owners": [],
+    "ClaimsMappingPolicies": [],
+    "HomeRealmDiscoveryPolicies": [],
+    "TokenIssuancePolicies": [],
+    "TokenLifetimePolicies": [],
+    "AppManagementPolicies": []
+  },
+  {
+    "id": "500d3537-102a-4d23-9ee9-85ce8463bc28",
+    "deletedDateTime": null,
+    "accountEnabled": true,
+    "appId": "4e22df62-539a-4308-ab33-12c6c1bbe8ca",
+    "appDisplayName": "Miro",
+    "appDescription": null,
+    "appOwnerOrganizationId": "2d1494d7-6bdc-4f10-ac9c-86b96fc52647",
+    "appRoleAssignmentRequired": true,
+    "displayName": "Miro",
+    "servicePrincipalNames": [
+      "4e22df62-539a-4308-ab33-12c6c1bbe8ca"
+    ],
+    "servicePrincipalType": "Application",
+    "signInAudience": "AzureADMultipleOrgs",
+    "tags": [
+      "WindowsAzureActiveDirectoryIntegratedApp"
+    ],
+    "replyUrls": [],
+    "loginUrl": "https://miro.example/sso/azpilot",
+    "logoutUrl": null,
+    "notificationEmailAddresses": [
+      "it-alerts@azpilot.onmicrosoft.com"
+    ],
+    "preferredSingleSignOnMode": "saml",
+    "AppRoleAssignments": [],
+    "AppRoleAssignedTo": [],
+    "Oauth2PermissionGrants": [],
+    "DelegatedPermissionClassifications": [],
+    "Owners": [
+      {
+        "id": "69832856-f4e9-4073-8db0-f8aabd29a9a8",
+        "userPrincipalName": "mei.jensen@azpilot.onmicrosoft.com",
+        "displayName": "Mei Jensen"
+      }
+    ],
+    "ClaimsMappingPolicies": [],
+    "HomeRealmDiscoveryPolicies": [],
+    "TokenIssuancePolicies": [],
+    "TokenLifetimePolicies": [],
+    "AppManagementPolicies": []
+  },
+  {
+    "id": "b1afe01d-9fa3-4721-b708-81685185fc30",
+    "deletedDateTime": null,
+    "accountEnabled": true,
+    "appId": "e09fb849-c833-458f-9504-9a5be455ce79",
+    "appDisplayName": "Notion",
+    "appDescription": null,
+    "appOwnerOrganizationId": "142dfa7c-760f-4d52-8599-68e251119410",
+    "appRoleAssignmentRequired": true,
+    "displayName": "Notion",
+    "servicePrincipalNames": [
+      "e09fb849-c833-458f-9504-9a5be455ce79"
+    ],
+    "servicePrincipalType": "Application",
+    "signInAudience": "AzureADMultipleOrgs",
+    "tags": [
+      "WindowsAzureActiveDirectoryIntegratedApp"
+    ],
+    "replyUrls": [],
+    "loginUrl": "https://notion.example/sso/azpilot",
+    "logoutUrl": null,
+    "notificationEmailAddresses": [
+      "it-alerts@azpilot.onmicrosoft.com"
+    ],
+    "preferredSingleSignOnMode": "oidc",
+    "AppRoleAssignments": [],
+    "AppRoleAssignedTo": [],
+    "Oauth2PermissionGrants": [],
+    "DelegatedPermissionClassifications": [],
+    "Owners": [
+      {
+        "id": "cc832163-2fae-4a6b-82f4-35c1cb7b5bf9",
+        "userPrincipalName": "julia.jensen@azpilot.onmicrosoft.com",
+        "displayName": "Julia Jensen"
+      },
+      {
+        "id": "149ae964-818b-4f35-a0a5-473a937a6821",
+        "userPrincipalName": "pavel.keller@azpilot.onmicrosoft.com",
+        "displayName": "Pavel Keller"
+      }
+    ],
+    "ClaimsMappingPolicies": [],
+    "HomeRealmDiscoveryPolicies": [],
+    "TokenIssuancePolicies": [],
+    "TokenLifetimePolicies": [],
+    "AppManagementPolicies": []
+  },
+  {
+    "id": "71375e41-8466-4b83-b4d7-38c1e8268a33",
+    "deletedDateTime": null,
+    "accountEnabled": true,
+    "appId": "696fcccd-8791-4033-8da3-c441cbe101cd",
+    "appDisplayName": "Figma",
+    "appDescription": null,
+    "appOwnerOrganizationId": "7a0de8ff-076c-4d31-b1b9-20234cf5332a",
+    "appRoleAssignmentRequired": true,
+    "displayName": "Figma",
+    "servicePrincipalNames": [
+      "696fcccd-8791-4033-8da3-c441cbe101cd"
+    ],
+    "servicePrincipalType": "Application",
+    "signInAudience": "AzureADMultipleOrgs",
+    "tags": [
+      "WindowsAzureActiveDirectoryIntegratedApp"
+    ],
+    "replyUrls": [],
+    "loginUrl": "https://figma.example/sso/azpilot",
+    "logoutUrl": null,
+    "notificationEmailAddresses": [
+      "it-alerts@azpilot.onmicrosoft.com"
+    ],
+    "preferredSingleSignOnMode": "saml",
+    "AppRoleAssignments": [],
+    "AppRoleAssignedTo": [],
+    "Oauth2PermissionGrants": [],
+    "DelegatedPermissionClassifications": [],
+    "Owners": [
+      {
+        "id": "b2b3677d-5f0d-456c-8e92-fd24d8ac5e3e",
+        "userPrincipalName": "gabriel.cieslak@azpilot.onmicrosoft.com",
+        "displayName": "Gabriel Cieslak"
+      }
+    ],
+    "ClaimsMappingPolicies": [],
+    "HomeRealmDiscoveryPolicies": [],
+    "TokenIssuancePolicies": [],
+    "TokenLifetimePolicies": [],
+    "AppManagementPolicies": []
+  },
+  {
+    "id": "5d6f5b08-87b6-41e5-8c31-d52a6764583e",
+    "deletedDateTime": null,
+    "accountEnabled": true,
+    "appId": "acfca251-2f1e-4e93-a7b5-a59dcb62123e",
+    "appDisplayName": "Asana",
+    "appDescription": null,
+    "appOwnerOrganizationId": "89931e4f-d2fc-468a-947c-b9b012a186dc",
+    "appRoleAssignmentRequired": true,
+    "displayName": "Asana",
+    "servicePrincipalNames": [
+      "acfca251-2f1e-4e93-a7b5-a59dcb62123e"
+    ],
+    "servicePrincipalType": "Application",
+    "signInAudience": "AzureADMultipleOrgs",
+    "tags": [
+      "WindowsAzureActiveDirectoryIntegratedApp"
+    ],
+    "replyUrls": [],
+    "loginUrl": "https://asana.example/sso/azpilot",
+    "logoutUrl": null,
+    "notificationEmailAddresses": [
+      "it-alerts@azpilot.onmicrosoft.com"
+    ],
+    "preferredSingleSignOnMode": "oidc",
+    "AppRoleAssignments": [],
+    "AppRoleAssignedTo": [],
+    "Oauth2PermissionGrants": [],
+    "DelegatedPermissionClassifications": [],
+    "Owners": [
+      {
+        "id": "cc832163-2fae-4a6b-82f4-35c1cb7b5bf9",
+        "userPrincipalName": "julia.jensen@azpilot.onmicrosoft.com",
+        "displayName": "Julia Jensen"
+      },
+      {
+        "id": "cb1d4c71-1cd9-45b3-9e69-83e19391b259",
+        "userPrincipalName": "farah.svensson@azpilot.onmicrosoft.com",
+        "displayName": "Farah Svensson"
+      }
+    ],
+    "ClaimsMappingPolicies": [],
+    "HomeRealmDiscoveryPolicies": [],
+    "TokenIssuancePolicies": [],
+    "TokenLifetimePolicies": [],
+    "AppManagementPolicies": []
+  },
+  {
+    "id": "800405b2-d1ff-41f6-866d-fd41401bb39f",
+    "deletedDateTime": null,
+    "accountEnabled": true,
+    "appId": "70ec9f18-3168-4b36-b623-afa92eae7a85",
+    "appDisplayName": "HubSpot",
+    "appDescription": null,
+    "appOwnerOrganizationId": "60104db7-a7e8-40b7-b567-b557277d2925",
+    "appRoleAssignmentRequired": false,
+    "displayName": "HubSpot",
+    "servicePrincipalNames": [
+      "70ec9f18-3168-4b36-b623-afa92eae7a85"
+    ],
+    "servicePrincipalType": "Application",
+    "signInAudience": "AzureADMultipleOrgs",
+    "tags": [
+      "WindowsAzureActiveDirectoryIntegratedApp"
+    ],
+    "replyUrls": [],
+    "loginUrl": "https://hubspot.example/sso/azpilot",
+    "logoutUrl": null,
+    "notificationEmailAddresses": [
+      "it-alerts@azpilot.onmicrosoft.com"
+    ],
+    "preferredSingleSignOnMode": "oidc",
+    "AppRoleAssignments": [],
+    "AppRoleAssignedTo": [],
+    "Oauth2PermissionGrants": [],
+    "DelegatedPermissionClassifications": [],
+    "Owners": [],
+    "ClaimsMappingPolicies": [],
+    "HomeRealmDiscoveryPolicies": [],
+    "TokenIssuancePolicies": [],
+    "TokenLifetimePolicies": [],
+    "AppManagementPolicies": []
+  },
+  {
+    "id": "73510e94-cf75-421b-b0f8-e39c1fde220b",
+    "deletedDateTime": null,
+    "accountEnabled": true,
+    "appId": "ccbae18d-ca77-4837-a75e-197a397ec333",
+    "appDisplayName": "Workday",
+    "appDescription": null,
+    "appOwnerOrganizationId": "e11cc202-da70-48b6-be3e-170d03936466",
+    "appRoleAssignmentRequired": true,
+    "displayName": "Workday",
+    "servicePrincipalNames": [
+      "ccbae18d-ca77-4837-a75e-197a397ec333"
+    ],
+    "servicePrincipalType": "Application",
+    "signInAudience": "AzureADMultipleOrgs",
+    "tags": [
+      "WindowsAzureActiveDirectoryIntegratedApp"
+    ],
+    "replyUrls": [],
+    "loginUrl": "https://workday.example/sso/azpilot",
+    "logoutUrl": null,
+    "notificationEmailAddresses": [
+      "it-alerts@azpilot.onmicrosoft.com"
+    ],
+    "preferredSingleSignOnMode": "saml",
+    "AppRoleAssignments": [],
+    "AppRoleAssignedTo": [],
+    "Oauth2PermissionGrants": [],
+    "DelegatedPermissionClassifications": [],
+    "Owners": [
+      {
+        "id": "cb1d4c71-1cd9-45b3-9e69-83e19391b259",
+        "userPrincipalName": "farah.svensson@azpilot.onmicrosoft.com",
+        "displayName": "Farah Svensson"
+      }
+    ],
+    "ClaimsMappingPolicies": [],
+    "HomeRealmDiscoveryPolicies": [],
+    "TokenIssuancePolicies": [],
+    "TokenLifetimePolicies": [],
+    "AppManagementPolicies": []
+  },
+  {
+    "id": "53f759f8-f583-431d-9182-055e203d536f",
+    "deletedDateTime": null,
+    "accountEnabled": true,
+    "appId": "3c98e8a6-8f9b-4647-8e2c-dfd35df4b8d4",
+    "appDisplayName": "GitHub Enterprise Cloud - azpilot",
+    "appDescription": null,
+    "appOwnerOrganizationId": "78be8684-3d80-4946-a39f-6f6c165b40ed",
+    "appRoleAssignmentRequired": true,
+    "displayName": "GitHub Enterprise Cloud - azpilot",
+    "servicePrincipalNames": [
+      "3c98e8a6-8f9b-4647-8e2c-dfd35df4b8d4"
+    ],
+    "servicePrincipalType": "Application",
+    "signInAudience": "AzureADMultipleOrgs",
+    "tags": [
+      "WindowsAzureActiveDirectoryIntegratedApp"
+    ],
+    "replyUrls": [],
+    "loginUrl": "https://githubenterprisecloudazpilot.example/sso/azpilot",
+    "logoutUrl": null,
+    "notificationEmailAddresses": [
+      "it-alerts@azpilot.onmicrosoft.com"
+    ],
+    "preferredSingleSignOnMode": "saml",
+    "AppRoleAssignments": [],
+    "AppRoleAssignedTo": [],
+    "Oauth2PermissionGrants": [],
+    "DelegatedPermissionClassifications": [],
+    "Owners": [
+      {
+        "id": "b2b3677d-5f0d-456c-8e92-fd24d8ac5e3e",
+        "userPrincipalName": "gabriel.cieslak@azpilot.onmicrosoft.com",
+        "displayName": "Gabriel Cieslak"
+      }
+    ],
+    "ClaimsMappingPolicies": [],
+    "HomeRealmDiscoveryPolicies": [],
+    "TokenIssuancePolicies": [],
+    "TokenLifetimePolicies": [],
+    "AppManagementPolicies": []
+  },
+  {
+    "id": "6dbb3dd2-49a4-40c3-91a9-fe5a3cbf7b39",
+    "deletedDateTime": null,
+    "accountEnabled": true,
+    "appId": "3c77a860-c1bd-4f77-869c-56a26a8087fb",
+    "appDisplayName": "Datadog",
+    "appDescription": null,
+    "appOwnerOrganizationId": "99a38516-d3c8-408b-a330-520175bfe182",
+    "appRoleAssignmentRequired": false,
+    "displayName": "Datadog",
+    "servicePrincipalNames": [
+      "3c77a860-c1bd-4f77-869c-56a26a8087fb"
+    ],
+    "servicePrincipalType": "Application",
+    "signInAudience": "AzureADMultipleOrgs",
+    "tags": [
+      "WindowsAzureActiveDirectoryIntegratedApp"
+    ],
+    "replyUrls": [],
+    "loginUrl": "https://datadog.example/sso/azpilot",
+    "logoutUrl": null,
+    "notificationEmailAddresses": [
+      "it-alerts@azpilot.onmicrosoft.com"
+    ],
+    "preferredSingleSignOnMode": "saml",
+    "AppRoleAssignments": [],
+    "AppRoleAssignedTo": [],
+    "Oauth2PermissionGrants": [],
+    "DelegatedPermissionClassifications": [],
+    "Owners": [],
+    "ClaimsMappingPolicies": [],
+    "HomeRealmDiscoveryPolicies": [],
+    "TokenIssuancePolicies": [],
+    "TokenLifetimePolicies": [],
+    "AppManagementPolicies": []
+  },
+  {
+    "id": "752ac81b-13cc-4d00-904b-d3593d2efb85",
+    "deletedDateTime": null,
+    "accountEnabled": true,
+    "appId": "76918055-509d-4ceb-979b-453e24e2e100",
+    "appDisplayName": "PagerDuty",
+    "appDescription": null,
+    "appOwnerOrganizationId": "eabe381a-93a9-4c67-858a-d17d0d671e8a",
+    "appRoleAssignmentRequired": true,
+    "displayName": "PagerDuty",
+    "servicePrincipalNames": [
+      "76918055-509d-4ceb-979b-453e24e2e100"
+    ],
+    "servicePrincipalType": "Application",
+    "signInAudience": "AzureADMultipleOrgs",
+    "tags": [
+      "WindowsAzureActiveDirectoryIntegratedApp"
+    ],
+    "replyUrls": [],
+    "loginUrl": "https://pagerduty.example/sso/azpilot",
+    "logoutUrl": null,
+    "notificationEmailAddresses": [
+      "it-alerts@azpilot.onmicrosoft.com"
+    ],
+    "preferredSingleSignOnMode": "saml",
+    "AppRoleAssignments": [],
+    "AppRoleAssignedTo": [],
+    "Oauth2PermissionGrants": [],
+    "DelegatedPermissionClassifications": [],
+    "Owners": [
+      {
+        "id": "149ae964-818b-4f35-a0a5-473a937a6821",
+        "userPrincipalName": "pavel.keller@azpilot.onmicrosoft.com",
+        "displayName": "Pavel Keller"
+      },
+      {
+        "id": "cb1d4c71-1cd9-45b3-9e69-83e19391b259",
+        "userPrincipalName": "farah.svensson@azpilot.onmicrosoft.com",
+        "displayName": "Farah Svensson"
+      }
+    ],
+    "ClaimsMappingPolicies": [],
+    "HomeRealmDiscoveryPolicies": [],
+    "TokenIssuancePolicies": [],
+    "TokenLifetimePolicies": [],
+    "AppManagementPolicies": []
+  },
+  {
+    "id": "3ca791a9-3bdc-4038-954d-6d11db210710",
+    "deletedDateTime": null,
+    "accountEnabled": true,
+    "appId": "e35587d3-d28f-4b31-bcd1-1f24059e8dbc",
+    "appDisplayName": "Dropbox Business",
+    "appDescription": null,
+    "appOwnerOrganizationId": "310f3c72-e6da-4699-a13f-dc7179d1fcf7",
+    "appRoleAssignmentRequired": true,
+    "displayName": "Dropbox Business",
+    "servicePrincipalNames": [
+      "e35587d3-d28f-4b31-bcd1-1f24059e8dbc"
+    ],
+    "servicePrincipalType": "Application",
+    "signInAudience": "AzureADMultipleOrgs",
+    "tags": [
+      "WindowsAzureActiveDirectoryIntegratedApp"
+    ],
+    "replyUrls": [],
+    "loginUrl": "https://dropboxbusiness.example/sso/azpilot",
+    "logoutUrl": null,
+    "notificationEmailAddresses": [
+      "it-alerts@azpilot.onmicrosoft.com"
+    ],
+    "preferredSingleSignOnMode": "oidc",
+    "AppRoleAssignments": [],
+    "AppRoleAssignedTo": [],
+    "Oauth2PermissionGrants": [],
+    "DelegatedPermissionClassifications": [],
+    "Owners": [
+      {
+        "id": "cb1d4c71-1cd9-45b3-9e69-83e19391b259",
+        "userPrincipalName": "farah.svensson@azpilot.onmicrosoft.com",
+        "displayName": "Farah Svensson"
+      }
+    ],
+    "ClaimsMappingPolicies": [],
+    "HomeRealmDiscoveryPolicies": [],
+    "TokenIssuancePolicies": [],
+    "TokenLifetimePolicies": [],
+    "AppManagementPolicies": []
+  },
+  {
+    "id": "57f1c99a-da61-40d6-93a2-8bca11d1b203",
+    "deletedDateTime": null,
+    "accountEnabled": true,
+    "appId": "bce70844-45f2-4490-acc9-671b957ecfa2",
+    "appDisplayName": "Lucidchart",
+    "appDescription": null,
+    "appOwnerOrganizationId": "77fa1771-6c01-4da0-84a4-cbfb736a9342",
+    "appRoleAssignmentRequired": true,
+    "displayName": "Lucidchart",
+    "servicePrincipalNames": [
+      "bce70844-45f2-4490-acc9-671b957ecfa2"
+    ],
+    "servicePrincipalType": "Application",
+    "signInAudience": "AzureADMultipleOrgs",
+    "tags": [
+      "WindowsAzureActiveDirectoryIntegratedApp"
+    ],
+    "replyUrls": [],
+    "loginUrl": "https://lucidchart.example/sso/azpilot",
+    "logoutUrl": null,
+    "notificationEmailAddresses": [
+      "it-alerts@azpilot.onmicrosoft.com"
+    ],
+    "preferredSingleSignOnMode": "saml",
+    "AppRoleAssignments": [],
+    "AppRoleAssignedTo": [],
+    "Oauth2PermissionGrants": [],
+    "DelegatedPermissionClassifications": [],
+    "Owners": [
+      {
+        "id": "c6a5c3ef-6cce-4e55-85a7-051224b01d3c",
+        "userPrincipalName": "camille.albrecht@azpilot.onmicrosoft.com",
+        "displayName": "Camille Albrecht"
+      }
+    ],
+    "ClaimsMappingPolicies": [],
+    "HomeRealmDiscoveryPolicies": [],
+    "TokenIssuancePolicies": [],
+    "TokenLifetimePolicies": [],
+    "AppManagementPolicies": []
+  },
+  {
+    "id": "8f980a90-b90b-4106-912d-337ee2934894",
+    "deletedDateTime": null,
+    "accountEnabled": true,
+    "appId": "c5d5dd0b-c144-43c1-98df-ef0f1466621e",
+    "appDisplayName": "Smartsheet",
+    "appDescription": null,
+    "appOwnerOrganizationId": "a580f997-be8b-45dd-945b-4f0b6b170c76",
+    "appRoleAssignmentRequired": true,
+    "displayName": "Smartsheet",
+    "servicePrincipalNames": [
+      "c5d5dd0b-c144-43c1-98df-ef0f1466621e"
+    ],
+    "servicePrincipalType": "Application",
+    "signInAudience": "AzureADMultipleOrgs",
+    "tags": [
+      "WindowsAzureActiveDirectoryIntegratedApp"
+    ],
+    "replyUrls": [],
+    "loginUrl": "https://smartsheet.example/sso/azpilot",
+    "logoutUrl": null,
+    "notificationEmailAddresses": [
+      "it-alerts@azpilot.onmicrosoft.com"
+    ],
+    "preferredSingleSignOnMode": "saml",
+    "AppRoleAssignments": [],
+    "AppRoleAssignedTo": [],
+    "Oauth2PermissionGrants": [],
+    "DelegatedPermissionClassifications": [],
+    "Owners": [],
+    "ClaimsMappingPolicies": [],
+    "HomeRealmDiscoveryPolicies": [],
+    "TokenIssuancePolicies": [],
+    "TokenLifetimePolicies": [],
+    "AppManagementPolicies": []
+  },
+  {
+    "id": "b8a9c2bc-df19-4b46-86e1-0c56efdacd5e",
+    "deletedDateTime": null,
+    "accountEnabled": true,
+    "appId": "4fa1adc6-9e8a-4adc-8ee0-b558160640f3",
+    "appDisplayName": "SurveyMonkey",
+    "appDescription": null,
+    "appOwnerOrganizationId": "5bfa0fe7-d01d-42ca-b248-b6d9b993bef2",
+    "appRoleAssignmentRequired": true,
+    "displayName": "SurveyMonkey",
+    "servicePrincipalNames": [
+      "4fa1adc6-9e8a-4adc-8ee0-b558160640f3"
+    ],
+    "servicePrincipalType": "Application",
+    "signInAudience": "AzureADMultipleOrgs",
+    "tags": [
+      "WindowsAzureActiveDirectoryIntegratedApp"
+    ],
+    "replyUrls": [],
+    "loginUrl": null,
+    "logoutUrl": null,
+    "notificationEmailAddresses": [
+      "it-alerts@azpilot.onmicrosoft.com"
+    ],
+    "preferredSingleSignOnMode": "password",
+    "AppRoleAssignments": [],
+    "AppRoleAssignedTo": [],
+    "Oauth2PermissionGrants": [],
+    "DelegatedPermissionClassifications": [],
+    "Owners": [
+      {
+        "id": "149ae964-818b-4f35-a0a5-473a937a6821",
+        "userPrincipalName": "pavel.keller@azpilot.onmicrosoft.com",
+        "displayName": "Pavel Keller"
+      },
+      {
+        "id": "cb1d4c71-1cd9-45b3-9e69-83e19391b259",
+        "userPrincipalName": "farah.svensson@azpilot.onmicrosoft.com",
+        "displayName": "Farah Svensson"
+      }
+    ],
+    "ClaimsMappingPolicies": [],
+    "HomeRealmDiscoveryPolicies": [],
+    "TokenIssuancePolicies": [],
+    "TokenLifetimePolicies": [],
+    "AppManagementPolicies": []
+  },
+  {
+    "id": "dae3f3b8-d4d3-4e43-9102-84e73da2e983",
+    "deletedDateTime": null,
+    "accountEnabled": true,
+    "appId": "d0baa700-17a6-42d6-92aa-2264569fe96e",
+    "appDisplayName": "Canva",
+    "appDescription": null,
+    "appOwnerOrganizationId": "15994531-caf2-4bec-a3af-fce042235792",
+    "appRoleAssignmentRequired": true,
+    "displayName": "Canva",
+    "servicePrincipalNames": [
+      "d0baa700-17a6-42d6-92aa-2264569fe96e"
+    ],
+    "servicePrincipalType": "Application",
+    "signInAudience": "AzureADMultipleOrgs",
+    "tags": [
+      "WindowsAzureActiveDirectoryIntegratedApp"
+    ],
+    "replyUrls": [],
+    "loginUrl": "https://canva.example/sso/azpilot",
+    "logoutUrl": null,
+    "notificationEmailAddresses": [
+      "it-alerts@azpilot.onmicrosoft.com"
+    ],
+    "preferredSingleSignOnMode": "oidc",
+    "AppRoleAssignments": [],
+    "AppRoleAssignedTo": [],
+    "Oauth2PermissionGrants": [],
+    "DelegatedPermissionClassifications": [],
+    "Owners": [],
+    "ClaimsMappingPolicies": [],
+    "HomeRealmDiscoveryPolicies": [],
+    "TokenIssuancePolicies": [],
+    "TokenLifetimePolicies": [],
+    "AppManagementPolicies": []
+  },
+  {
+    "id": "01059017-0d40-449a-89ea-496ef4aac49b",
+    "deletedDateTime": null,
+    "accountEnabled": true,
+    "appId": "a28e1257-518e-4fa1-9ad8-700752be3df9",
+    "appDisplayName": "Trello",
+    "appDescription": null,
+    "appOwnerOrganizationId": "bdf8a158-c732-4d61-8ec3-94eb693e6dd7",
+    "appRoleAssignmentRequired": true,
+    "displayName": "Trello",
+    "servicePrincipalNames": [
+      "a28e1257-518e-4fa1-9ad8-700752be3df9"
+    ],
+    "servicePrincipalType": "Application",
+    "signInAudience": "AzureADMultipleOrgs",
+    "tags": [
+      "WindowsAzureActiveDirectoryIntegratedApp"
+    ],
+    "replyUrls": [],
+    "loginUrl": "https://trello.example/sso/azpilot",
+    "logoutUrl": null,
+    "notificationEmailAddresses": [
+      "it-alerts@azpilot.onmicrosoft.com"
+    ],
+    "preferredSingleSignOnMode": "oidc",
+    "AppRoleAssignments": [],
+    "AppRoleAssignedTo": [],
+    "Oauth2PermissionGrants": [],
+    "DelegatedPermissionClassifications": [],
+    "Owners": [],
+    "ClaimsMappingPolicies": [],
+    "HomeRealmDiscoveryPolicies": [],
+    "TokenIssuancePolicies": [],
+    "TokenLifetimePolicies": [],
+    "AppManagementPolicies": []
+  },
+  {
+    "id": "3b2bfe9b-ca15-44f0-828e-627758ab15a3",
+    "deletedDateTime": null,
+    "accountEnabled": true,
+    "appId": "b3d64164-f6b0-4d2c-b8ac-774a6f9d350f",
+    "appDisplayName": "Box",
+    "appDescription": null,
+    "appOwnerOrganizationId": "3616fc19-4e6b-4ad3-89d6-3071712b64f0",
+    "appRoleAssignmentRequired": false,
+    "displayName": "Box",
+    "servicePrincipalNames": [
+      "b3d64164-f6b0-4d2c-b8ac-774a6f9d350f"
+    ],
+    "servicePrincipalType": "Application",
+    "signInAudience": "AzureADMultipleOrgs",
+    "tags": [
+      "WindowsAzureActiveDirectoryIntegratedApp"
+    ],
+    "replyUrls": [],
+    "loginUrl": "https://box.example/sso/azpilot",
+    "logoutUrl": null,
+    "notificationEmailAddresses": [
+      "it-alerts@azpilot.onmicrosoft.com"
+    ],
+    "preferredSingleSignOnMode": "saml",
+    "AppRoleAssignments": [],
+    "AppRoleAssignedTo": [],
+    "Oauth2PermissionGrants": [],
+    "DelegatedPermissionClassifications": [],
+    "Owners": [],
+    "ClaimsMappingPolicies": [],
+    "HomeRealmDiscoveryPolicies": [],
+    "TokenIssuancePolicies": [],
+    "TokenLifetimePolicies": [],
+    "AppManagementPolicies": []
+  },
+  {
+    "id": "2c34c464-6b6c-486a-8acf-c7ea5601a06e",
+    "deletedDateTime": null,
+    "accountEnabled": true,
+    "appId": "948d472d-0240-49ab-9de8-3ab2dc6dcd12",
+    "appDisplayName": "Cisco Webex",
+    "appDescription": null,
+    "appOwnerOrganizationId": "3351e7ec-6346-4c85-bbc1-1d08cf748cc6",
+    "appRoleAssignmentRequired": false,
+    "displayName": "Cisco Webex",
+    "servicePrincipalNames": [
+      "948d472d-0240-49ab-9de8-3ab2dc6dcd12"
+    ],
+    "servicePrincipalType": "Application",
+    "signInAudience": "AzureADMultipleOrgs",
+    "tags": [
+      "WindowsAzureActiveDirectoryIntegratedApp"
+    ],
+    "replyUrls": [],
+    "loginUrl": "https://ciscowebex.example/sso/azpilot",
+    "logoutUrl": null,
+    "notificationEmailAddresses": [
+      "it-alerts@azpilot.onmicrosoft.com"
+    ],
+    "preferredSingleSignOnMode": "saml",
+    "AppRoleAssignments": [],
+    "AppRoleAssignedTo": [],
+    "Oauth2PermissionGrants": [],
+    "DelegatedPermissionClassifications": [],
+    "Owners": [],
+    "ClaimsMappingPolicies": [],
+    "HomeRealmDiscoveryPolicies": [],
+    "TokenIssuancePolicies": [],
+    "TokenLifetimePolicies": [],
+    "AppManagementPolicies": []
+  },
+  {
+    "id": "b362b38b-fa75-4b7e-b5b9-e2c22a793e29",
+    "deletedDateTime": null,
+    "accountEnabled": true,
+    "appId": "fdbd2576-5996-4443-aa8d-54ff164de5c1",
+    "appDisplayName": "1Password Business",
+    "appDescription": null,
+    "appOwnerOrganizationId": "2d565039-acd3-466b-afb0-953777b69295",
+    "appRoleAssignmentRequired": false,
+    "displayName": "1Password Business",
+    "servicePrincipalNames": [
+      "fdbd2576-5996-4443-aa8d-54ff164de5c1"
+    ],
+    "servicePrincipalType": "Application",
+    "signInAudience": "AzureADMultipleOrgs",
+    "tags": [
+      "WindowsAzureActiveDirectoryIntegratedApp"
+    ],
+    "replyUrls": [],
+    "loginUrl": "https://1passwordbusiness.example/sso/azpilot",
+    "logoutUrl": null,
+    "notificationEmailAddresses": [
+      "it-alerts@azpilot.onmicrosoft.com"
+    ],
+    "preferredSingleSignOnMode": "saml",
+    "AppRoleAssignments": [],
+    "AppRoleAssignedTo": [],
+    "Oauth2PermissionGrants": [],
+    "DelegatedPermissionClassifications": [],
+    "Owners": [],
+    "ClaimsMappingPolicies": [],
+    "HomeRealmDiscoveryPolicies": [],
+    "TokenIssuancePolicies": [],
+    "TokenLifetimePolicies": [],
+    "AppManagementPolicies": []
+  },
+  {
+    "id": "8c392bdd-d235-4e95-8dc2-bb7c7e7701f4",
+    "deletedDateTime": null,
+    "accountEnabled": true,
+    "appId": "aa5f139e-7fc3-412c-9a1a-a3c26b233d42",
+    "appDisplayName": "Concur",
+    "appDescription": null,
+    "appOwnerOrganizationId": "c87dc5ad-c3a4-4c28-b865-6dfa0d3a7015",
+    "appRoleAssignmentRequired": false,
+    "displayName": "Concur",
+    "servicePrincipalNames": [
+      "aa5f139e-7fc3-412c-9a1a-a3c26b233d42"
+    ],
+    "servicePrincipalType": "Application",
+    "signInAudience": "AzureADMultipleOrgs",
+    "tags": [
+      "WindowsAzureActiveDirectoryIntegratedApp"
+    ],
+    "replyUrls": [],
+    "loginUrl": "https://concur.example/sso/azpilot",
+    "logoutUrl": null,
+    "notificationEmailAddresses": [
+      "it-alerts@azpilot.onmicrosoft.com"
+    ],
+    "preferredSingleSignOnMode": "saml",
+    "AppRoleAssignments": [],
+    "AppRoleAssignedTo": [],
+    "Oauth2PermissionGrants": [],
+    "DelegatedPermissionClassifications": [],
+    "Owners": [
+      {
+        "id": "c6a5c3ef-6cce-4e55-85a7-051224b01d3c",
+        "userPrincipalName": "camille.albrecht@azpilot.onmicrosoft.com",
+        "displayName": "Camille Albrecht"
+      }
+    ],
+    "ClaimsMappingPolicies": [],
+    "HomeRealmDiscoveryPolicies": [],
+    "TokenIssuancePolicies": [],
+    "TokenLifetimePolicies": [],
+    "AppManagementPolicies": []
+  },
+  {
+    "id": "0b6dc0d7-e008-4b36-8b2b-f644e390480a",
+    "deletedDateTime": null,
+    "accountEnabled": true,
+    "appId": "e5620e1d-0299-4b70-a17a-aa08883a2ddf",
+    "appDisplayName": "Personio",
+    "appDescription": null,
+    "appOwnerOrganizationId": "b63c88e7-335b-4727-8fba-1b16314fbb74",
+    "appRoleAssignmentRequired": true,
+    "displayName": "Personio",
+    "servicePrincipalNames": [
+      "e5620e1d-0299-4b70-a17a-aa08883a2ddf"
+    ],
+    "servicePrincipalType": "Application",
+    "signInAudience": "AzureADMultipleOrgs",
+    "tags": [
+      "WindowsAzureActiveDirectoryIntegratedApp"
+    ],
+    "replyUrls": [],
+    "loginUrl": "https://personio.example/sso/azpilot",
+    "logoutUrl": null,
+    "notificationEmailAddresses": [
+      "it-alerts@azpilot.onmicrosoft.com"
+    ],
+    "preferredSingleSignOnMode": "saml",
+    "AppRoleAssignments": [],
+    "AppRoleAssignedTo": [],
+    "Oauth2PermissionGrants": [],
+    "DelegatedPermissionClassifications": [],
+    "Owners": [],
+    "ClaimsMappingPolicies": [],
+    "HomeRealmDiscoveryPolicies": [],
+    "TokenIssuancePolicies": [],
+    "TokenLifetimePolicies": [],
+    "AppManagementPolicies": []
+  },
+  {
+    "id": "f619c077-75db-4f1d-89e8-e1337517b459",
+    "deletedDateTime": null,
+    "accountEnabled": true,
+    "appId": "5241f55c-a5df-4187-947c-bd0b67228bda",
+    "appDisplayName": "Greenhouse",
+    "appDescription": null,
+    "appOwnerOrganizationId": "3d44ffcc-893d-4935-a81f-c59ade68a507",
+    "appRoleAssignmentRequired": false,
+    "displayName": "Greenhouse",
+    "servicePrincipalNames": [
+      "5241f55c-a5df-4187-947c-bd0b67228bda"
+    ],
+    "servicePrincipalType": "Application",
+    "signInAudience": "AzureADMultipleOrgs",
+    "tags": [
+      "WindowsAzureActiveDirectoryIntegratedApp"
+    ],
+    "replyUrls": [],
+    "loginUrl": "https://greenhouse.example/sso/azpilot",
+    "logoutUrl": null,
+    "notificationEmailAddresses": [
+      "it-alerts@azpilot.onmicrosoft.com"
+    ],
+    "preferredSingleSignOnMode": "saml",
+    "AppRoleAssignments": [],
+    "AppRoleAssignedTo": [],
+    "Oauth2PermissionGrants": [],
+    "DelegatedPermissionClassifications": [],
+    "Owners": [
+      {
+        "id": "c6a5c3ef-6cce-4e55-85a7-051224b01d3c",
+        "userPrincipalName": "camille.albrecht@azpilot.onmicrosoft.com",
+        "displayName": "Camille Albrecht"
+      }
+    ],
+    "ClaimsMappingPolicies": [],
+    "HomeRealmDiscoveryPolicies": [],
+    "TokenIssuancePolicies": [],
+    "TokenLifetimePolicies": [],
+    "AppManagementPolicies": []
+  },
+  {
+    "id": "92db8bda-6361-493a-82e9-f448f4d1fbc5",
+    "deletedDateTime": null,
+    "accountEnabled": true,
+    "appId": "1bce04db-8764-41f7-9dd7-55e1205bab61",
+    "appDisplayName": "Lattice",
+    "appDescription": null,
+    "appOwnerOrganizationId": "ee8f88ce-6369-4c65-9b2a-bd7ddab4ae17",
+    "appRoleAssignmentRequired": true,
+    "displayName": "Lattice",
+    "servicePrincipalNames": [
+      "1bce04db-8764-41f7-9dd7-55e1205bab61"
+    ],
+    "servicePrincipalType": "Application",
+    "signInAudience": "AzureADMultipleOrgs",
+    "tags": [
+      "WindowsAzureActiveDirectoryIntegratedApp"
+    ],
+    "replyUrls": [],
+    "loginUrl": "https://lattice.example/sso/azpilot",
+    "logoutUrl": null,
+    "notificationEmailAddresses": [
+      "it-alerts@azpilot.onmicrosoft.com"
+    ],
+    "preferredSingleSignOnMode": "oidc",
+    "AppRoleAssignments": [],
+    "AppRoleAssignedTo": [],
+    "Oauth2PermissionGrants": [],
+    "DelegatedPermissionClassifications": [],
+    "Owners": [
+      {
+        "id": "c6a5c3ef-6cce-4e55-85a7-051224b01d3c",
+        "userPrincipalName": "camille.albrecht@azpilot.onmicrosoft.com",
+        "displayName": "Camille Albrecht"
+      },
+      {
+        "id": "149ae964-818b-4f35-a0a5-473a937a6821",
+        "userPrincipalName": "pavel.keller@azpilot.onmicrosoft.com",
+        "displayName": "Pavel Keller"
+      }
+    ],
+    "ClaimsMappingPolicies": [],
+    "HomeRealmDiscoveryPolicies": [],
+    "TokenIssuancePolicies": [],
+    "TokenLifetimePolicies": [],
+    "AppManagementPolicies": []
+  },
+  {
+    "id": "4398c093-d19b-4dd4-8756-c0be98f01018",
+    "deletedDateTime": null,
+    "accountEnabled": true,
+    "appId": "cd6f5cf8-8ebc-475c-a17f-4fc09155a4f7",
+    "appDisplayName": "Postman",
+    "appDescription": null,
+    "appOwnerOrganizationId": "2d7f3c03-6631-4843-a0bc-0cd970ab8eb6",
+    "appRoleAssignmentRequired": true,
+    "displayName": "Postman",
+    "servicePrincipalNames": [
+      "cd6f5cf8-8ebc-475c-a17f-4fc09155a4f7"
+    ],
+    "servicePrincipalType": "Application",
+    "signInAudience": "AzureADMultipleOrgs",
+    "tags": [
+      "WindowsAzureActiveDirectoryIntegratedApp"
+    ],
+    "replyUrls": [],
+    "loginUrl": "https://postman.example/sso/azpilot",
+    "logoutUrl": null,
+    "notificationEmailAddresses": [
+      "it-alerts@azpilot.onmicrosoft.com"
+    ],
+    "preferredSingleSignOnMode": "oidc",
+    "AppRoleAssignments": [],
+    "AppRoleAssignedTo": [],
+    "Oauth2PermissionGrants": [],
+    "DelegatedPermissionClassifications": [],
+    "Owners": [
+      {
+        "id": "69832856-f4e9-4073-8db0-f8aabd29a9a8",
+        "userPrincipalName": "mei.jensen@azpilot.onmicrosoft.com",
+        "displayName": "Mei Jensen"
+      }
+    ],
+    "ClaimsMappingPolicies": [],
+    "HomeRealmDiscoveryPolicies": [],
+    "TokenIssuancePolicies": [],
+    "TokenLifetimePolicies": [],
+    "AppManagementPolicies": []
+  },
+  {
+    "id": "f82a5b2f-5fdf-41f1-aa85-361d7da1ec36",
+    "deletedDateTime": null,
+    "accountEnabled": true,
+    "appId": "1f9e1546-aa62-4773-8d43-d0cf13eda5e1",
+    "appDisplayName": "vm-erp-app-01",
+    "appDescription": null,
+    "appOwnerOrganizationId": "f8cdef31-a31e-4b4a-93e4-5f571e91255a",
+    "appRoleAssignmentRequired": false,
+    "displayName": "vm-erp-app-01",
+    "servicePrincipalNames": [
+      "1f9e1546-aa62-4773-8d43-d0cf13eda5e1"
+    ],
+    "servicePrincipalType": "ManagedIdentity",
+    "signInAudience": "AzureADMultipleOrgs",
+    "tags": [
+      "WindowsAzureActiveDirectoryIntegratedApp"
+    ],
+    "replyUrls": [],
+    "loginUrl": null,
+    "logoutUrl": null,
+    "notificationEmailAddresses": [],
+    "preferredSingleSignOnMode": null,
+    "AppRoleAssignments": [],
+    "AppRoleAssignedTo": [],
+    "Oauth2PermissionGrants": [],
+    "DelegatedPermissionClassifications": [],
+    "Owners": [],
+    "ClaimsMappingPolicies": [],
+    "HomeRealmDiscoveryPolicies": [],
+    "TokenIssuancePolicies": [],
+    "TokenLifetimePolicies": [],
+    "AppManagementPolicies": []
+  },
+  {
+    "id": "086962e8-77bc-41fe-aff8-5e428853fa49",
+    "deletedDateTime": null,
+    "accountEnabled": true,
+    "appId": "eeb41bd4-e72d-492f-804e-ab47a211e2d7",
+    "appDisplayName": "vm-crm-web-01",
+    "appDescription": null,
+    "appOwnerOrganizationId": "f8cdef31-a31e-4b4a-93e4-5f571e91255a",
+    "appRoleAssignmentRequired": false,
+    "displayName": "vm-crm-web-01",
+    "servicePrincipalNames": [
+      "eeb41bd4-e72d-492f-804e-ab47a211e2d7"
+    ],
+    "servicePrincipalType": "ManagedIdentity",
+    "signInAudience": "AzureADMultipleOrgs",
+    "tags": [
+      "WindowsAzureActiveDirectoryIntegratedApp"
+    ],
+    "replyUrls": [],
+    "loginUrl": null,
+    "logoutUrl": null,
+    "notificationEmailAddresses": [],
+    "preferredSingleSignOnMode": null,
+    "AppRoleAssignments": [],
+    "AppRoleAssignedTo": [],
+    "Oauth2PermissionGrants": [],
+    "DelegatedPermissionClassifications": [],
+    "Owners": [],
+    "ClaimsMappingPolicies": [],
+    "HomeRealmDiscoveryPolicies": [],
+    "TokenIssuancePolicies": [],
+    "TokenLifetimePolicies": [],
+    "AppManagementPolicies": []
+  },
+  {
+    "id": "8194a4a9-bf29-4491-a47b-83fa44ab207e",
+    "deletedDateTime": null,
+    "accountEnabled": true,
+    "appId": "80771107-ab32-4045-b3bd-219f3442ce09",
+    "appDisplayName": "func-int-orders-prod-weu-01",
+    "appDescription": null,
+    "appOwnerOrganizationId": "f8cdef31-a31e-4b4a-93e4-5f571e91255a",
+    "appRoleAssignmentRequired": false,
+    "displayName": "func-int-orders-prod-weu-01",
+    "servicePrincipalNames": [
+      "80771107-ab32-4045-b3bd-219f3442ce09"
+    ],
+    "servicePrincipalType": "ManagedIdentity",
+    "signInAudience": "AzureADMultipleOrgs",
+    "tags": [
+      "WindowsAzureActiveDirectoryIntegratedApp"
+    ],
+    "replyUrls": [],
+    "loginUrl": null,
+    "logoutUrl": null,
+    "notificationEmailAddresses": [],
+    "preferredSingleSignOnMode": null,
+    "AppRoleAssignments": [],
+    "AppRoleAssignedTo": [],
+    "Oauth2PermissionGrants": [],
+    "DelegatedPermissionClassifications": [],
+    "Owners": [],
+    "ClaimsMappingPolicies": [],
+    "HomeRealmDiscoveryPolicies": [],
+    "TokenIssuancePolicies": [],
+    "TokenLifetimePolicies": [],
+    "AppManagementPolicies": []
+  },
+  {
+    "id": "42d7d8ac-e56c-405e-be0e-d3a5c4b667fe",
+    "deletedDateTime": null,
+    "accountEnabled": true,
+    "appId": "60c4f41c-5d0c-43f2-9ede-f7a5625196ba",
+    "appDisplayName": "app-webshop-api-prod-weu-01",
+    "appDescription": null,
+    "appOwnerOrganizationId": "f8cdef31-a31e-4b4a-93e4-5f571e91255a",
+    "appRoleAssignmentRequired": false,
+    "displayName": "app-webshop-api-prod-weu-01",
+    "servicePrincipalNames": [
+      "60c4f41c-5d0c-43f2-9ede-f7a5625196ba"
+    ],
+    "servicePrincipalType": "ManagedIdentity",
+    "signInAudience": "AzureADMultipleOrgs",
+    "tags": [
+      "WindowsAzureActiveDirectoryIntegratedApp"
+    ],
+    "replyUrls": [],
+    "loginUrl": null,
+    "logoutUrl": null,
+    "notificationEmailAddresses": [],
+    "preferredSingleSignOnMode": null,
+    "AppRoleAssignments": [],
+    "AppRoleAssignedTo": [],
+    "Oauth2PermissionGrants": [],
+    "DelegatedPermissionClassifications": [],
+    "Owners": [],
+    "ClaimsMappingPolicies": [],
+    "HomeRealmDiscoveryPolicies": [],
+    "TokenIssuancePolicies": [],
+    "TokenLifetimePolicies": [],
+    "AppManagementPolicies": []
+  },
+  {
+    "id": "780b2df6-d371-4b0b-b5dd-24f8ef6e08d1",
+    "deletedDateTime": null,
+    "accountEnabled": true,
+    "appId": "6a791341-b4f0-472e-8e1f-14c31da0e06d",
+    "appDisplayName": "logic-orders-to-erp-prod",
+    "appDescription": null,
+    "appOwnerOrganizationId": "f8cdef31-a31e-4b4a-93e4-5f571e91255a",
+    "appRoleAssignmentRequired": false,
+    "displayName": "logic-orders-to-erp-prod",
+    "servicePrincipalNames": [
+      "6a791341-b4f0-472e-8e1f-14c31da0e06d"
+    ],
+    "servicePrincipalType": "ManagedIdentity",
+    "signInAudience": "AzureADMultipleOrgs",
+    "tags": [
+      "WindowsAzureActiveDirectoryIntegratedApp"
+    ],
+    "replyUrls": [],
+    "loginUrl": null,
+    "logoutUrl": null,
+    "notificationEmailAddresses": [],
+    "preferredSingleSignOnMode": null,
+    "AppRoleAssignments": [],
+    "AppRoleAssignedTo": [],
+    "Oauth2PermissionGrants": [],
+    "DelegatedPermissionClassifications": [],
+    "Owners": [],
+    "ClaimsMappingPolicies": [],
+    "HomeRealmDiscoveryPolicies": [],
+    "TokenIssuancePolicies": [],
+    "TokenLifetimePolicies": [],
+    "AppManagementPolicies": []
+  },
+  {
+    "id": "0608684b-0ad7-4488-87f9-be0a8ea161d2",
+    "deletedDateTime": null,
+    "accountEnabled": true,
+    "appId": "70de0ae0-df3a-4983-8975-0c235b5cabd3",
+    "appDisplayName": "aa-azpilot-ops-weu-01",
+    "appDescription": null,
+    "appOwnerOrganizationId": "f8cdef31-a31e-4b4a-93e4-5f571e91255a",
+    "appRoleAssignmentRequired": false,
+    "displayName": "aa-azpilot-ops-weu-01",
+    "servicePrincipalNames": [
+      "70de0ae0-df3a-4983-8975-0c235b5cabd3"
+    ],
+    "servicePrincipalType": "ManagedIdentity",
+    "signInAudience": "AzureADMultipleOrgs",
+    "tags": [
+      "WindowsAzureActiveDirectoryIntegratedApp"
+    ],
+    "replyUrls": [],
+    "loginUrl": null,
+    "logoutUrl": null,
+    "notificationEmailAddresses": [],
+    "preferredSingleSignOnMode": null,
+    "AppRoleAssignments": [],
+    "AppRoleAssignedTo": [],
+    "Oauth2PermissionGrants": [],
+    "DelegatedPermissionClassifications": [],
+    "Owners": [],
+    "ClaimsMappingPolicies": [],
+    "HomeRealmDiscoveryPolicies": [],
+    "TokenIssuancePolicies": [],
+    "TokenLifetimePolicies": [],
+    "AppManagementPolicies": []
+  }
+]

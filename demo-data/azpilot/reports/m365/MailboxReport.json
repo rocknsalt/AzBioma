@@ -1,0 +1,1154 @@
+[
+  {
+    "DisplayName": "Julia Jensen",
+    "PrimarySmtpAddress": "julia.jensen@azpilot.onmicrosoft.com",
+    "RecipientType": "UserMailbox",
+    "ItemCount": 36393,
+    "TotalSize": "13.707 GB (14,717,264,561 bytes)",
+    "LastLogonTime": "2026-11-01T00:00:00Z",
+    "WhenCreated": "2026-04-01T00:00:00Z"
+  },
+  {
+    "DisplayName": "Camille Albrecht",
+    "PrimarySmtpAddress": "camille.albrecht@azpilot.onmicrosoft.com",
+    "RecipientType": "UserMailbox",
+    "ItemCount": 34178,
+    "TotalSize": "17.615 GB (18,914,368,759 bytes)",
+    "LastLogonTime": "2026-10-31T00:00:00Z",
+    "WhenCreated": "2025-04-14T00:00:00Z"
+  },
+  {
+    "DisplayName": "Gabriel Cieslak",
+    "PrimarySmtpAddress": "gabriel.cieslak@azpilot.onmicrosoft.com",
+    "RecipientType": "UserMailbox",
+    "ItemCount": 41522,
+    "TotalSize": "6.740 GB (7,237,023,485 bytes)",
+    "LastLogonTime": "2026-11-02T00:00:00Z",
+    "WhenCreated": "2022-12-06T00:00:00Z"
+  },
+  {
+    "DisplayName": "Farah Svensson",
+    "PrimarySmtpAddress": "farah.svensson@azpilot.onmicrosoft.com",
+    "RecipientType": "UserMailbox",
+    "ItemCount": 53628,
+    "TotalSize": "9.631 GB (10,341,658,072 bytes)",
+    "LastLogonTime": "2026-10-31T00:00:00Z",
+    "WhenCreated": "2024-02-08T00:00:00Z"
+  },
+  {
+    "DisplayName": "Mei Jensen",
+    "PrimarySmtpAddress": "mei.jensen@azpilot.onmicrosoft.com",
+    "RecipientType": "UserMailbox",
+    "ItemCount": 5244,
+    "TotalSize": "22.966 GB (24,659,451,139 bytes)",
+    "LastLogonTime": "2026-11-01T00:00:00Z",
+    "WhenCreated": "2023-05-01T00:00:00Z"
+  },
+  {
+    "DisplayName": "Pavel Keller",
+    "PrimarySmtpAddress": "pavel.keller@azpilot.onmicrosoft.com",
+    "RecipientType": "UserMailbox",
+    "ItemCount": 33692,
+    "TotalSize": "21.342 GB (22,915,562,801 bytes)",
+    "LastLogonTime": "2026-11-01T00:00:00Z",
+    "WhenCreated": "2023-04-12T00:00:00Z"
+  },
+  {
+    "DisplayName": "Amara Vogel",
+    "PrimarySmtpAddress": "amara.vogel@azpilot.onmicrosoft.com",
+    "RecipientType": "UserMailbox",
+    "ItemCount": 6122,
+    "TotalSize": "7.777 GB (8,350,604,435 bytes)",
+    "LastLogonTime": "2025-09-23T00:00:00Z",
+    "WhenCreated": "2026-08-20T00:00:00Z"
+  },
+  {
+    "DisplayName": "Lucia Thorsen",
+    "PrimarySmtpAddress": "lucia.thorsen@azpilot.onmicrosoft.com",
+    "RecipientType": "UserMailbox",
+    "ItemCount": 46231,
+    "TotalSize": "0.950 GB (1,020,138,567 bytes)",
+    "LastLogonTime": "2026-10-24T00:00:00Z",
+    "WhenCreated": "2025-07-15T00:00:00Z"
+  },
+  {
+    "DisplayName": "Maja Pereira",
+    "PrimarySmtpAddress": "maja.pereira@azpilot.onmicrosoft.com",
+    "RecipientType": "UserMailbox",
+    "ItemCount": 43935,
+    "TotalSize": "3.806 GB (4,086,414,383 bytes)",
+    "LastLogonTime": "2026-11-01T00:00:00Z",
+    "WhenCreated": "2023-01-19T00:00:00Z"
+  },
+  {
+    "DisplayName": "Freya Lopez",
+    "PrimarySmtpAddress": "freya.lopez@azpilot.onmicrosoft.com",
+    "RecipientType": "UserMailbox",
+    "ItemCount": 49408,
+    "TotalSize": "3.892 GB (4,179,181,722 bytes)",
+    "LastLogonTime": "2026-10-28T00:00:00Z",
+    "WhenCreated": "2025-02-18T00:00:00Z"
+  },
+  {
+    "DisplayName": "Viktor Vogel",
+    "PrimarySmtpAddress": "viktor.vogel@azpilot.onmicrosoft.com",
+    "RecipientType": "UserMailbox",
+    "ItemCount": 56787,
+    "TotalSize": "10.110 GB (10,855,789,128 bytes)",
+    "LastLogonTime": "2026-11-02T00:00:00Z",
+    "WhenCreated": "2026-08-30T00:00:00Z"
+  },
+  {
+    "DisplayName": "Paula Jensen",
+    "PrimarySmtpAddress": "paula.jensen@azpilot.onmicrosoft.com",
+    "RecipientType": "UserMailbox",
+    "ItemCount": 59388,
+    "TotalSize": "6.128 GB (6,579,626,515 bytes)",
+    "LastLogonTime": "2026-11-02T00:00:00Z",
+    "WhenCreated": "2026-08-30T00:00:00Z"
+  },
+  {
+    "DisplayName": "Laila Bianchi",
+    "PrimarySmtpAddress": "laila.bianchi@azpilot.onmicrosoft.com",
+    "RecipientType": "UserMailbox",
+    "ItemCount": 60332,
+    "TotalSize": "21.287 GB (22,856,298,415 bytes)",
+    "LastLogonTime": "2026-11-02T00:00:00Z",
+    "WhenCreated": "2025-01-19T00:00:00Z"
+  },
+  {
+    "DisplayName": "Mateusz Demir",
+    "PrimarySmtpAddress": "mateusz.demir@azpilot.onmicrosoft.com",
+    "RecipientType": "UserMailbox",
+    "ItemCount": 12333,
+    "TotalSize": "18.623 GB (19,996,101,451 bytes)",
+    "LastLogonTime": "2026-10-26T00:00:00Z",
+    "WhenCreated": "2025-09-28T00:00:00Z"
+  },
+  {
+    "DisplayName": "Elena Yilmaz",
+    "PrimarySmtpAddress": "elena.yilmaz@azpilot.onmicrosoft.com",
+    "RecipientType": "UserMailbox",
+    "ItemCount": 29689,
+    "TotalSize": "8.770 GB (9,416,609,564 bytes)",
+    "LastLogonTime": "2026-11-02T00:00:00Z",
+    "WhenCreated": "2024-05-23T00:00:00Z"
+  },
+  {
+    "DisplayName": "Carlos Pereira",
+    "PrimarySmtpAddress": "carlos.pereira@azpilot.onmicrosoft.com",
+    "RecipientType": "UserMailbox",
+    "ItemCount": 57181,
+    "TotalSize": "11.479 GB (12,325,970,502 bytes)",
+    "LastLogonTime": "2026-11-01T00:00:00Z",
+    "WhenCreated": "2023-06-17T00:00:00Z"
+  },
+  {
+    "DisplayName": "Mila Albrecht",
+    "PrimarySmtpAddress": "mila.albrecht@azpilot.onmicrosoft.com",
+    "RecipientType": "UserMailbox",
+    "ItemCount": 20814,
+    "TotalSize": "15.995 GB (17,174,530,479 bytes)",
+    "LastLogonTime": "2026-10-31T00:00:00Z",
+    "WhenCreated": "2025-12-26T00:00:00Z"
+  },
+  {
+    "DisplayName": "Dmitri Petrov",
+    "PrimarySmtpAddress": "dmitri.petrov@azpilot.onmicrosoft.com",
+    "RecipientType": "UserMailbox",
+    "ItemCount": 1614,
+    "TotalSize": "3.372 GB (3,621,103,708 bytes)",
+    "LastLogonTime": "2026-11-02T00:00:00Z",
+    "WhenCreated": "2025-12-22T00:00:00Z"
+  },
+  {
+    "DisplayName": "Viktor Brandt",
+    "PrimarySmtpAddress": "viktor.brandt@azpilot.onmicrosoft.com",
+    "RecipientType": "UserMailbox",
+    "ItemCount": 21811,
+    "TotalSize": "12.157 GB (13,053,033,859 bytes)",
+    "LastLogonTime": "2026-11-01T00:00:00Z",
+    "WhenCreated": "2025-07-02T00:00:00Z"
+  },
+  {
+    "DisplayName": "Nadia Stein",
+    "PrimarySmtpAddress": "nadia.stein@azpilot.onmicrosoft.com",
+    "RecipientType": "UserMailbox",
+    "ItemCount": 21728,
+    "TotalSize": "0.292 GB (313,642,705 bytes)",
+    "LastLogonTime": "2026-11-01T00:00:00Z",
+    "WhenCreated": "2023-05-17T00:00:00Z"
+  },
+  {
+    "DisplayName": "Beatrix Schaefer",
+    "PrimarySmtpAddress": "beatrix.schaefer@azpilot.onmicrosoft.com",
+    "RecipientType": "UserMailbox",
+    "ItemCount": 29979,
+    "TotalSize": "20.419 GB (21,924,972,121 bytes)",
+    "LastLogonTime": "2026-11-02T00:00:00Z",
+    "WhenCreated": "2022-09-24T00:00:00Z"
+  },
+  {
+    "DisplayName": "Gabriel Okafor",
+    "PrimarySmtpAddress": "gabriel.okafor@azpilot.onmicrosoft.com",
+    "RecipientType": "UserMailbox",
+    "ItemCount": 10338,
+    "TotalSize": "4.202 GB (4,511,677,642 bytes)",
+    "LastLogonTime": "2026-10-31T00:00:00Z",
+    "WhenCreated": "2026-06-02T00:00:00Z"
+  },
+  {
+    "DisplayName": "Yusuf Marek",
+    "PrimarySmtpAddress": "yusuf.marek@azpilot.onmicrosoft.com",
+    "RecipientType": "UserMailbox",
+    "ItemCount": 14022,
+    "TotalSize": "15.015 GB (16,122,145,044 bytes)",
+    "LastLogonTime": "2026-10-31T00:00:00Z",
+    "WhenCreated": "2026-08-10T00:00:00Z"
+  },
+  {
+    "DisplayName": "Karolina Bianchi",
+    "PrimarySmtpAddress": "karolina.bianchi@azpilot.onmicrosoft.com",
+    "RecipientType": "UserMailbox",
+    "ItemCount": 50524,
+    "TotalSize": "18.590 GB (19,960,773,093 bytes)",
+    "LastLogonTime": "2026-11-01T00:00:00Z",
+    "WhenCreated": "2024-05-09T00:00:00Z"
+  },
+  {
+    "DisplayName": "Nils Andersson",
+    "PrimarySmtpAddress": "nils.andersson@azpilot.onmicrosoft.com",
+    "RecipientType": "UserMailbox",
+    "ItemCount": 29693,
+    "TotalSize": "0.137 GB (146,881,925 bytes)",
+    "LastLogonTime": null,
+    "WhenCreated": "2023-09-05T00:00:00Z"
+  },
+  {
+    "DisplayName": "Lars Vogel",
+    "PrimarySmtpAddress": "lars.vogel@azpilot.onmicrosoft.com",
+    "RecipientType": "UserMailbox",
+    "ItemCount": 54348,
+    "TotalSize": "25.804 GB (27,706,605,848 bytes)",
+    "LastLogonTime": "2026-11-01T00:00:00Z",
+    "WhenCreated": "2023-02-18T00:00:00Z"
+  },
+  {
+    "DisplayName": "Rhys Silva",
+    "PrimarySmtpAddress": "rhys.silva@azpilot.onmicrosoft.com",
+    "RecipientType": "UserMailbox",
+    "ItemCount": 49384,
+    "TotalSize": "18.123 GB (19,459,663,154 bytes)",
+    "LastLogonTime": "2026-11-02T00:00:00Z",
+    "WhenCreated": "2025-11-23T00:00:00Z"
+  },
+  {
+    "DisplayName": "Kai Brandt",
+    "PrimarySmtpAddress": "kai.brandt@azpilot.onmicrosoft.com",
+    "RecipientType": "UserMailbox",
+    "ItemCount": 11600,
+    "TotalSize": "8.281 GB (8,891,527,297 bytes)",
+    "LastLogonTime": "2026-11-01T00:00:00Z",
+    "WhenCreated": "2024-06-27T00:00:00Z"
+  },
+  {
+    "DisplayName": "Sofia Zielinski",
+    "PrimarySmtpAddress": "sofia.zielinski@azpilot.onmicrosoft.com",
+    "RecipientType": "UserMailbox",
+    "ItemCount": 39928,
+    "TotalSize": "21.217 GB (22,781,924,525 bytes)",
+    "LastLogonTime": "2026-11-02T00:00:00Z",
+    "WhenCreated": "2023-07-15T00:00:00Z"
+  },
+  {
+    "DisplayName": "Anya Fontaine",
+    "PrimarySmtpAddress": "anya.fontaine@azpilot.onmicrosoft.com",
+    "RecipientType": "UserMailbox",
+    "ItemCount": 40127,
+    "TotalSize": "13.686 GB (14,694,871,271 bytes)",
+    "LastLogonTime": "2026-10-31T00:00:00Z",
+    "WhenCreated": "2024-06-16T00:00:00Z"
+  },
+  {
+    "DisplayName": "Tomasz Demir",
+    "PrimarySmtpAddress": "tomasz.demir@azpilot.onmicrosoft.com",
+    "RecipientType": "UserMailbox",
+    "ItemCount": 19919,
+    "TotalSize": "2.375 GB (2,550,336,235 bytes)",
+    "LastLogonTime": "2026-11-02T00:00:00Z",
+    "WhenCreated": "2023-04-19T00:00:00Z"
+  },
+  {
+    "DisplayName": "Isla Quinn",
+    "PrimarySmtpAddress": "isla.quinn@azpilot.onmicrosoft.com",
+    "RecipientType": "UserMailbox",
+    "ItemCount": 35959,
+    "TotalSize": "12.832 GB (13,777,779,536 bytes)",
+    "LastLogonTime": "2026-10-31T00:00:00Z",
+    "WhenCreated": "2023-05-02T00:00:00Z"
+  },
+  {
+    "DisplayName": "Lucia Brandt",
+    "PrimarySmtpAddress": "lucia.brandt@azpilot.onmicrosoft.com",
+    "RecipientType": "UserMailbox",
+    "ItemCount": 6824,
+    "TotalSize": "23.530 GB (25,265,459,997 bytes)",
+    "LastLogonTime": "2026-11-02T00:00:00Z",
+    "WhenCreated": "2026-08-03T00:00:00Z"
+  },
+  {
+    "DisplayName": "Wanda Kowalczyk",
+    "PrimarySmtpAddress": "wanda.kowalczyk@azpilot.onmicrosoft.com",
+    "RecipientType": "UserMailbox",
+    "ItemCount": 32372,
+    "TotalSize": "3.915 GB (4,203,508,827 bytes)",
+    "LastLogonTime": "2026-10-26T00:00:00Z",
+    "WhenCreated": "2024-04-11T00:00:00Z"
+  },
+  {
+    "DisplayName": "Arjun Grabowski",
+    "PrimarySmtpAddress": "arjun.grabowski@azpilot.onmicrosoft.com",
+    "RecipientType": "UserMailbox",
+    "ItemCount": 55663,
+    "TotalSize": "20.139 GB (21,624,559,068 bytes)",
+    "LastLogonTime": "2026-11-02T00:00:00Z",
+    "WhenCreated": "2025-03-28T00:00:00Z"
+  },
+  {
+    "DisplayName": "Karolina Demir",
+    "PrimarySmtpAddress": "karolina.demir@azpilot.onmicrosoft.com",
+    "RecipientType": "UserMailbox",
+    "ItemCount": 41715,
+    "TotalSize": "3.275 GB (3,516,104,498 bytes)",
+    "LastLogonTime": "2026-10-31T00:00:00Z",
+    "WhenCreated": "2025-10-30T00:00:00Z"
+  },
+  {
+    "DisplayName": "Hana Sokolov",
+    "PrimarySmtpAddress": "hana.sokolov@azpilot.onmicrosoft.com",
+    "RecipientType": "UserMailbox",
+    "ItemCount": 17479,
+    "TotalSize": "4.846 GB (5,203,183,264 bytes)",
+    "LastLogonTime": "2026-06-26T00:00:00Z",
+    "WhenCreated": "2024-11-19T00:00:00Z"
+  },
+  {
+    "DisplayName": "Petra Dahl",
+    "PrimarySmtpAddress": "petra.dahl@azpilot.onmicrosoft.com",
+    "RecipientType": "UserMailbox",
+    "ItemCount": 1322,
+    "TotalSize": "9.097 GB (9,767,928,476 bytes)",
+    "LastLogonTime": "2026-10-28T00:00:00Z",
+    "WhenCreated": "2024-04-23T00:00:00Z"
+  },
+  {
+    "DisplayName": "Magnus Jankowski",
+    "PrimarySmtpAddress": "magnus.jankowski@azpilot.onmicrosoft.com",
+    "RecipientType": "UserMailbox",
+    "ItemCount": 12598,
+    "TotalSize": "21.538 GB (23,125,945,780 bytes)",
+    "LastLogonTime": "2026-11-02T00:00:00Z",
+    "WhenCreated": "2024-01-01T00:00:00Z"
+  },
+  {
+    "DisplayName": "Isla Vogel",
+    "PrimarySmtpAddress": "isla.vogel@azpilot.onmicrosoft.com",
+    "RecipientType": "UserMailbox",
+    "ItemCount": 42820,
+    "TotalSize": "24.853 GB (26,685,906,310 bytes)",
+    "LastLogonTime": "2026-11-01T00:00:00Z",
+    "WhenCreated": "2022-12-18T00:00:00Z"
+  },
+  {
+    "DisplayName": "Lars Lopez",
+    "PrimarySmtpAddress": "lars.lopez@azpilot.onmicrosoft.com",
+    "RecipientType": "UserMailbox",
+    "ItemCount": 35359,
+    "TotalSize": "5.537 GB (5,944,890,049 bytes)",
+    "LastLogonTime": "2026-11-02T00:00:00Z",
+    "WhenCreated": "2023-05-16T00:00:00Z"
+  },
+  {
+    "DisplayName": "Freya Albrecht",
+    "PrimarySmtpAddress": "freya.albrecht@azpilot.onmicrosoft.com",
+    "RecipientType": "UserMailbox",
+    "ItemCount": 40413,
+    "TotalSize": "2.488 GB (2,671,538,341 bytes)",
+    "LastLogonTime": "2026-10-31T00:00:00Z",
+    "WhenCreated": "2024-05-02T00:00:00Z"
+  },
+  {
+    "DisplayName": "Chiara Svensson",
+    "PrimarySmtpAddress": "chiara.svensson@azpilot.onmicrosoft.com",
+    "RecipientType": "UserMailbox",
+    "ItemCount": 53214,
+    "TotalSize": "11.227 GB (12,054,889,919 bytes)",
+    "LastLogonTime": "2026-11-01T00:00:00Z",
+    "WhenCreated": "2026-07-14T00:00:00Z"
+  },
+  {
+    "DisplayName": "Nils Walker",
+    "PrimarySmtpAddress": "nils.walker@azpilot.onmicrosoft.com",
+    "RecipientType": "UserMailbox",
+    "ItemCount": 4905,
+    "TotalSize": "11.832 GB (12,703,995,645 bytes)",
+    "LastLogonTime": "2025-10-07T00:00:00Z",
+    "WhenCreated": "2023-12-22T00:00:00Z"
+  },
+  {
+    "DisplayName": "Nadia Lindqvist",
+    "PrimarySmtpAddress": "nadia.lindqvist@azpilot.onmicrosoft.com",
+    "RecipientType": "UserMailbox",
+    "ItemCount": 58692,
+    "TotalSize": "21.633 GB (23,228,671,847 bytes)",
+    "LastLogonTime": "2026-10-31T00:00:00Z",
+    "WhenCreated": "2024-09-12T00:00:00Z"
+  },
+  {
+    "DisplayName": "Arjun Nakamura",
+    "PrimarySmtpAddress": "arjun.nakamura@azpilot.onmicrosoft.com",
+    "RecipientType": "UserMailbox",
+    "ItemCount": 13843,
+    "TotalSize": "24.764 GB (26,590,290,386 bytes)",
+    "LastLogonTime": "2026-11-02T00:00:00Z",
+    "WhenCreated": "2024-10-01T00:00:00Z"
+  },
+  {
+    "DisplayName": "Bruno Hoffmann",
+    "PrimarySmtpAddress": "bruno.hoffmann@azpilot.onmicrosoft.com",
+    "RecipientType": "UserMailbox",
+    "ItemCount": 52268,
+    "TotalSize": "23.937 GB (25,702,566,283 bytes)",
+    "LastLogonTime": "2026-04-07T00:00:00Z",
+    "WhenCreated": "2023-01-24T00:00:00Z"
+  },
+  {
+    "DisplayName": "Viktor Albrecht",
+    "PrimarySmtpAddress": "viktor.albrecht@azpilot.onmicrosoft.com",
+    "RecipientType": "UserMailbox",
+    "ItemCount": 56555,
+    "TotalSize": "2.235 GB (2,399,971,486 bytes)",
+    "LastLogonTime": "2025-11-05T00:00:00Z",
+    "WhenCreated": "2023-08-27T00:00:00Z"
+  },
+  {
+    "DisplayName": "Thea Sokolov",
+    "PrimarySmtpAddress": "thea.sokolov@azpilot.onmicrosoft.com",
+    "RecipientType": "UserMailbox",
+    "ItemCount": 17426,
+    "TotalSize": "18.257 GB (19,603,168,904 bytes)",
+    "LastLogonTime": "2026-10-31T00:00:00Z",
+    "WhenCreated": "2025-02-23T00:00:00Z"
+  },
+  {
+    "DisplayName": "Maja Haas",
+    "PrimarySmtpAddress": "maja.haas@azpilot.onmicrosoft.com",
+    "RecipientType": "UserMailbox",
+    "ItemCount": 17063,
+    "TotalSize": "0.925 GB (993,048,945 bytes)",
+    "LastLogonTime": "2026-10-31T00:00:00Z",
+    "WhenCreated": "2025-12-23T00:00:00Z"
+  },
+  {
+    "DisplayName": "Bruno Santos",
+    "PrimarySmtpAddress": "bruno.santos@azpilot.onmicrosoft.com",
+    "RecipientType": "UserMailbox",
+    "ItemCount": 51144,
+    "TotalSize": "6.816 GB (7,318,269,728 bytes)",
+    "LastLogonTime": "2026-03-16T00:00:00Z",
+    "WhenCreated": "2025-05-31T00:00:00Z"
+  },
+  {
+    "DisplayName": "Selin Haas",
+    "PrimarySmtpAddress": "selin.haas@azpilot.onmicrosoft.com",
+    "RecipientType": "UserMailbox",
+    "ItemCount": 18474,
+    "TotalSize": "23.090 GB (24,792,697,983 bytes)",
+    "LastLogonTime": "2026-11-01T00:00:00Z",
+    "WhenCreated": "2024-06-01T00:00:00Z"
+  },
+  {
+    "DisplayName": "Alicja Grabowski",
+    "PrimarySmtpAddress": "alicja.grabowski@azpilot.onmicrosoft.com",
+    "RecipientType": "UserMailbox",
+    "ItemCount": 18620,
+    "TotalSize": "23.503 GB (25,235,645,534 bytes)",
+    "LastLogonTime": "2026-06-10T00:00:00Z",
+    "WhenCreated": "2022-12-08T00:00:00Z"
+  },
+  {
+    "DisplayName": "Anya Jensen",
+    "PrimarySmtpAddress": "anya.jensen@azpilot.onmicrosoft.com",
+    "RecipientType": "UserMailbox",
+    "ItemCount": 43161,
+    "TotalSize": "7.224 GB (7,756,802,949 bytes)",
+    "LastLogonTime": "2026-10-30T00:00:00Z",
+    "WhenCreated": "2025-08-17T00:00:00Z"
+  },
+  {
+    "DisplayName": "Beatrix Dahl",
+    "PrimarySmtpAddress": "beatrix.dahl@azpilot.onmicrosoft.com",
+    "RecipientType": "UserMailbox",
+    "ItemCount": 13402,
+    "TotalSize": "0.351 GB (377,317,683 bytes)",
+    "LastLogonTime": "2026-11-02T00:00:00Z",
+    "WhenCreated": "2025-04-03T00:00:00Z"
+  },
+  {
+    "DisplayName": "Rania Lopez",
+    "PrimarySmtpAddress": "rania.lopez@azpilot.onmicrosoft.com",
+    "RecipientType": "UserMailbox",
+    "ItemCount": 60677,
+    "TotalSize": "1.705 GB (1,830,896,821 bytes)",
+    "LastLogonTime": "2026-05-14T00:00:00Z",
+    "WhenCreated": "2025-11-27T00:00:00Z"
+  },
+  {
+    "DisplayName": "Chiara Kowalczyk",
+    "PrimarySmtpAddress": "chiara.kowalczyk@azpilot.onmicrosoft.com",
+    "RecipientType": "UserMailbox",
+    "ItemCount": 3794,
+    "TotalSize": "17.769 GB (19,079,148,512 bytes)",
+    "LastLogonTime": "2026-05-17T00:00:00Z",
+    "WhenCreated": "2025-03-29T00:00:00Z"
+  },
+  {
+    "DisplayName": "Amara Hoffmann",
+    "PrimarySmtpAddress": "amara.hoffmann@azpilot.onmicrosoft.com",
+    "RecipientType": "UserMailbox",
+    "ItemCount": 10201,
+    "TotalSize": "9.394 GB (10,087,190,448 bytes)",
+    "LastLogonTime": "2026-10-31T00:00:00Z",
+    "WhenCreated": "2023-06-05T00:00:00Z"
+  },
+  {
+    "DisplayName": "Amara Santos",
+    "PrimarySmtpAddress": "amara.santos@azpilot.onmicrosoft.com",
+    "RecipientType": "UserMailbox",
+    "ItemCount": 1989,
+    "TotalSize": "21.018 GB (22,567,373,737 bytes)",
+    "LastLogonTime": "2026-11-02T00:00:00Z",
+    "WhenCreated": "2023-01-24T00:00:00Z"
+  },
+  {
+    "DisplayName": "Hana Olsen",
+    "PrimarySmtpAddress": "hana.olsen@azpilot.onmicrosoft.com",
+    "RecipientType": "UserMailbox",
+    "ItemCount": 58731,
+    "TotalSize": "9.153 GB (9,827,530,801 bytes)",
+    "LastLogonTime": "2026-07-11T00:00:00Z",
+    "WhenCreated": "2025-08-25T00:00:00Z"
+  },
+  {
+    "DisplayName": "Arjun Jensen",
+    "PrimarySmtpAddress": "arjun.jensen@azpilot.onmicrosoft.com",
+    "RecipientType": "UserMailbox",
+    "ItemCount": 42392,
+    "TotalSize": "13.231 GB (14,206,170,799 bytes)",
+    "LastLogonTime": "2026-10-31T00:00:00Z",
+    "WhenCreated": "2023-01-19T00:00:00Z"
+  },
+  {
+    "DisplayName": "Amara Sokolov",
+    "PrimarySmtpAddress": "amara.sokolov@azpilot.onmicrosoft.com",
+    "RecipientType": "UserMailbox",
+    "ItemCount": 16631,
+    "TotalSize": "14.638 GB (15,717,058,464 bytes)",
+    "LastLogonTime": "2026-11-02T00:00:00Z",
+    "WhenCreated": "2024-11-24T00:00:00Z"
+  },
+  {
+    "DisplayName": "Dmitri Bergstrom",
+    "PrimarySmtpAddress": "dmitri.bergstrom@azpilot.onmicrosoft.com",
+    "RecipientType": "UserMailbox",
+    "ItemCount": 59381,
+    "TotalSize": "10.180 GB (10,930,459,153 bytes)",
+    "LastLogonTime": "2026-01-20T00:00:00Z",
+    "WhenCreated": "2025-11-22T00:00:00Z"
+  },
+  {
+    "DisplayName": "Rania Walker",
+    "PrimarySmtpAddress": "rania.walker@azpilot.onmicrosoft.com",
+    "RecipientType": "UserMailbox",
+    "ItemCount": 16585,
+    "TotalSize": "11.830 GB (12,701,915,717 bytes)",
+    "LastLogonTime": "2026-10-29T00:00:00Z",
+    "WhenCreated": "2026-05-23T00:00:00Z"
+  },
+  {
+    "DisplayName": "Henrik Svensson",
+    "PrimarySmtpAddress": "henrik.svensson@azpilot.onmicrosoft.com",
+    "RecipientType": "UserMailbox",
+    "ItemCount": 19601,
+    "TotalSize": "18.949 GB (20,346,211,407 bytes)",
+    "LastLogonTime": "2026-11-01T00:00:00Z",
+    "WhenCreated": "2023-05-30T00:00:00Z"
+  },
+  {
+    "DisplayName": "Laila Albrecht",
+    "PrimarySmtpAddress": "laila.albrecht@azpilot.onmicrosoft.com",
+    "RecipientType": "UserMailbox",
+    "ItemCount": 40848,
+    "TotalSize": "3.315 GB (3,559,833,192 bytes)",
+    "LastLogonTime": "2026-10-24T00:00:00Z",
+    "WhenCreated": "2024-11-15T00:00:00Z"
+  },
+  {
+    "DisplayName": "Karolina Dubois",
+    "PrimarySmtpAddress": "karolina.dubois@azpilot.onmicrosoft.com",
+    "RecipientType": "UserMailbox",
+    "ItemCount": 36331,
+    "TotalSize": "26.040 GB (27,960,335,449 bytes)",
+    "LastLogonTime": "2026-10-22T00:00:00Z",
+    "WhenCreated": "2025-11-26T00:00:00Z"
+  },
+  {
+    "DisplayName": "Beatrix Silva",
+    "PrimarySmtpAddress": "beatrix.silva@azpilot.onmicrosoft.com",
+    "RecipientType": "UserMailbox",
+    "ItemCount": 14829,
+    "TotalSize": "0.199 GB (213,377,653 bytes)",
+    "LastLogonTime": "2026-10-31T00:00:00Z",
+    "WhenCreated": "2024-07-13T00:00:00Z"
+  },
+  {
+    "DisplayName": "Petra Gallagher",
+    "PrimarySmtpAddress": "petra.gallagher@azpilot.onmicrosoft.com",
+    "RecipientType": "UserMailbox",
+    "ItemCount": 37693,
+    "TotalSize": "16.578 GB (17,800,832,535 bytes)",
+    "LastLogonTime": "2026-10-31T00:00:00Z",
+    "WhenCreated": "2025-03-30T00:00:00Z"
+  },
+  {
+    "DisplayName": "Callum Eriksen",
+    "PrimarySmtpAddress": "callum.eriksen@azpilot.onmicrosoft.com",
+    "RecipientType": "UserMailbox",
+    "ItemCount": 40442,
+    "TotalSize": "3.824 GB (4,105,563,824 bytes)",
+    "LastLogonTime": "2026-10-31T00:00:00Z",
+    "WhenCreated": "2023-04-28T00:00:00Z"
+  },
+  {
+    "DisplayName": "Uma Yilmaz",
+    "PrimarySmtpAddress": "uma.yilmaz@azpilot.onmicrosoft.com",
+    "RecipientType": "UserMailbox",
+    "ItemCount": 21585,
+    "TotalSize": "7.278 GB (7,815,220,452 bytes)",
+    "LastLogonTime": "2026-10-29T00:00:00Z",
+    "WhenCreated": "2023-03-12T00:00:00Z"
+  },
+  {
+    "DisplayName": "Kai Walker",
+    "PrimarySmtpAddress": "kai.walker@azpilot.onmicrosoft.com",
+    "RecipientType": "UserMailbox",
+    "ItemCount": 25216,
+    "TotalSize": "18.964 GB (20,362,317,042 bytes)",
+    "LastLogonTime": "2026-10-31T00:00:00Z",
+    "WhenCreated": "2026-01-14T00:00:00Z"
+  },
+  {
+    "DisplayName": "Marco Albrecht",
+    "PrimarySmtpAddress": "marco.albrecht@azpilot.onmicrosoft.com",
+    "RecipientType": "UserMailbox",
+    "ItemCount": 60090,
+    "TotalSize": "20.681 GB (22,205,838,223 bytes)",
+    "LastLogonTime": "2026-10-31T00:00:00Z",
+    "WhenCreated": "2023-06-07T00:00:00Z"
+  },
+  {
+    "DisplayName": "Viktor Tanaka",
+    "PrimarySmtpAddress": "viktor.tanaka@azpilot.onmicrosoft.com",
+    "RecipientType": "UserMailbox",
+    "ItemCount": 38826,
+    "TotalSize": "22.602 GB (24,268,662,869 bytes)",
+    "LastLogonTime": "2026-11-01T00:00:00Z",
+    "WhenCreated": "2025-05-12T00:00:00Z"
+  },
+  {
+    "DisplayName": "Camille Nowicki",
+    "PrimarySmtpAddress": "camille.nowicki@azpilot.onmicrosoft.com",
+    "RecipientType": "UserMailbox",
+    "ItemCount": 33071,
+    "TotalSize": "12.760 GB (13,700,810,299 bytes)",
+    "LastLogonTime": null,
+    "WhenCreated": "2024-08-18T00:00:00Z"
+  },
+  {
+    "DisplayName": "Uma Zielinski",
+    "PrimarySmtpAddress": "uma.zielinski@azpilot.onmicrosoft.com",
+    "RecipientType": "UserMailbox",
+    "ItemCount": 40128,
+    "TotalSize": "2.457 GB (2,638,484,431 bytes)",
+    "LastLogonTime": "2026-11-01T00:00:00Z",
+    "WhenCreated": "2026-01-27T00:00:00Z"
+  },
+  {
+    "DisplayName": "Lucia Haas",
+    "PrimarySmtpAddress": "lucia.haas@azpilot.onmicrosoft.com",
+    "RecipientType": "UserMailbox",
+    "ItemCount": 9448,
+    "TotalSize": "21.891 GB (23,505,237,983 bytes)",
+    "LastLogonTime": "2026-10-31T00:00:00Z",
+    "WhenCreated": "2023-09-18T00:00:00Z"
+  },
+  {
+    "DisplayName": "Aiden Quinn",
+    "PrimarySmtpAddress": "aiden.quinn@azpilot.onmicrosoft.com",
+    "RecipientType": "UserMailbox",
+    "ItemCount": 49713,
+    "TotalSize": "25.897 GB (27,806,589,119 bytes)",
+    "LastLogonTime": "2025-11-19T00:00:00Z",
+    "WhenCreated": "2024-12-19T00:00:00Z"
+  },
+  {
+    "DisplayName": "Greta Vogel",
+    "PrimarySmtpAddress": "greta.vogel@azpilot.onmicrosoft.com",
+    "RecipientType": "UserMailbox",
+    "ItemCount": 47292,
+    "TotalSize": "19.887 GB (21,353,292,899 bytes)",
+    "LastLogonTime": "2026-10-31T00:00:00Z",
+    "WhenCreated": "2026-02-05T00:00:00Z"
+  },
+  {
+    "DisplayName": "Greta Olsen",
+    "PrimarySmtpAddress": "greta.olsen@azpilot.onmicrosoft.com",
+    "RecipientType": "UserMailbox",
+    "ItemCount": 36538,
+    "TotalSize": "10.877 GB (11,679,229,037 bytes)",
+    "LastLogonTime": "2026-11-01T00:00:00Z",
+    "WhenCreated": "2024-05-10T00:00:00Z"
+  },
+  {
+    "DisplayName": "Laila Ibrahim",
+    "PrimarySmtpAddress": "laila.ibrahim@azpilot.onmicrosoft.com",
+    "RecipientType": "UserMailbox",
+    "ItemCount": 49715,
+    "TotalSize": "8.473 GB (9,098,195,171 bytes)",
+    "LastLogonTime": "2026-10-24T00:00:00Z",
+    "WhenCreated": "2024-06-01T00:00:00Z"
+  },
+  {
+    "DisplayName": "Rhys Marek",
+    "PrimarySmtpAddress": "rhys.marek@azpilot.onmicrosoft.com",
+    "RecipientType": "UserMailbox",
+    "ItemCount": 61439,
+    "TotalSize": "4.285 GB (4,600,578,441 bytes)",
+    "LastLogonTime": "2026-10-31T00:00:00Z",
+    "WhenCreated": "2024-11-28T00:00:00Z"
+  },
+  {
+    "DisplayName": "Bruno Walker",
+    "PrimarySmtpAddress": "bruno.walker@azpilot.onmicrosoft.com",
+    "RecipientType": "UserMailbox",
+    "ItemCount": 9522,
+    "TotalSize": "18.015 GB (19,342,929,614 bytes)",
+    "LastLogonTime": "2026-10-29T00:00:00Z",
+    "WhenCreated": "2026-09-16T00:00:00Z"
+  },
+  {
+    "DisplayName": "Sofia Novak",
+    "PrimarySmtpAddress": "sofia.novak@azpilot.onmicrosoft.com",
+    "RecipientType": "UserMailbox",
+    "ItemCount": 28398,
+    "TotalSize": "9.948 GB (10,682,053,783 bytes)",
+    "LastLogonTime": "2026-05-18T00:00:00Z",
+    "WhenCreated": "2024-09-27T00:00:00Z"
+  },
+  {
+    "DisplayName": "Dario Cieslak",
+    "PrimarySmtpAddress": "dario.cieslak@azpilot.onmicrosoft.com",
+    "RecipientType": "UserMailbox",
+    "ItemCount": 49944,
+    "TotalSize": "6.844 GB (7,348,681,418 bytes)",
+    "LastLogonTime": null,
+    "WhenCreated": "2024-12-30T00:00:00Z"
+  },
+  {
+    "DisplayName": "Yara Albrecht",
+    "PrimarySmtpAddress": "yara.albrecht@azpilot.onmicrosoft.com",
+    "RecipientType": "UserMailbox",
+    "ItemCount": 22806,
+    "TotalSize": "12.947 GB (13,901,309,746 bytes)",
+    "LastLogonTime": "2026-10-31T00:00:00Z",
+    "WhenCreated": "2026-08-12T00:00:00Z"
+  },
+  {
+    "DisplayName": "Arjun Novak",
+    "PrimarySmtpAddress": "arjun.novak@azpilot.onmicrosoft.com",
+    "RecipientType": "UserMailbox",
+    "ItemCount": 15191,
+    "TotalSize": "1.501 GB (1,611,728,837 bytes)",
+    "LastLogonTime": "2026-11-01T00:00:00Z",
+    "WhenCreated": "2026-08-16T00:00:00Z"
+  },
+  {
+    "DisplayName": "Anya Stein",
+    "PrimarySmtpAddress": "anya.stein@azpilot.onmicrosoft.com",
+    "RecipientType": "UserMailbox",
+    "ItemCount": 25495,
+    "TotalSize": "24.728 GB (26,551,722,510 bytes)",
+    "LastLogonTime": "2026-10-31T00:00:00Z",
+    "WhenCreated": "2023-09-19T00:00:00Z"
+  },
+  {
+    "DisplayName": "Rhys Nakamura",
+    "PrimarySmtpAddress": "rhys.nakamura@azpilot.onmicrosoft.com",
+    "RecipientType": "UserMailbox",
+    "ItemCount": 46559,
+    "TotalSize": "3.762 GB (4,039,066,090 bytes)",
+    "LastLogonTime": "2026-10-31T00:00:00Z",
+    "WhenCreated": "2023-06-16T00:00:00Z"
+  },
+  {
+    "DisplayName": "Laila Pereira",
+    "PrimarySmtpAddress": "laila.pereira@azpilot.onmicrosoft.com",
+    "RecipientType": "UserMailbox",
+    "ItemCount": 3459,
+    "TotalSize": "10.776 GB (11,570,264,858 bytes)",
+    "LastLogonTime": "2026-11-01T00:00:00Z",
+    "WhenCreated": "2025-07-28T00:00:00Z"
+  },
+  {
+    "DisplayName": "Mei Novak",
+    "PrimarySmtpAddress": "mei.novak@azpilot.onmicrosoft.com",
+    "RecipientType": "UserMailbox",
+    "ItemCount": 28527,
+    "TotalSize": "25.700 GB (27,594,996,847 bytes)",
+    "LastLogonTime": "2026-10-31T00:00:00Z",
+    "WhenCreated": "2026-07-01T00:00:00Z"
+  },
+  {
+    "DisplayName": "Beatrix Thorsen",
+    "PrimarySmtpAddress": "beatrix.thorsen@azpilot.onmicrosoft.com",
+    "RecipientType": "UserMailbox",
+    "ItemCount": 56548,
+    "TotalSize": "23.946 GB (25,712,334,672 bytes)",
+    "LastLogonTime": "2026-10-31T00:00:00Z",
+    "WhenCreated": "2026-03-21T00:00:00Z"
+  },
+  {
+    "DisplayName": "Mila Tanaka",
+    "PrimarySmtpAddress": "mila.tanaka@azpilot.onmicrosoft.com",
+    "RecipientType": "UserMailbox",
+    "ItemCount": 52025,
+    "TotalSize": "12.055 GB (12,943,631,821 bytes)",
+    "LastLogonTime": "2026-11-01T00:00:00Z",
+    "WhenCreated": "2025-05-10T00:00:00Z"
+  },
+  {
+    "DisplayName": "Pavel Dubois",
+    "PrimarySmtpAddress": "pavel.dubois@azpilot.onmicrosoft.com",
+    "RecipientType": "UserMailbox",
+    "ItemCount": 42289,
+    "TotalSize": "9.030 GB (9,696,315,376 bytes)",
+    "LastLogonTime": "2026-11-02T00:00:00Z",
+    "WhenCreated": "2025-04-03T00:00:00Z"
+  },
+  {
+    "DisplayName": "Maja Jensen",
+    "PrimarySmtpAddress": "maja.jensen@azpilot.onmicrosoft.com",
+    "RecipientType": "UserMailbox",
+    "ItemCount": 22064,
+    "TotalSize": "23.379 GB (25,103,374,841 bytes)",
+    "LastLogonTime": "2026-10-31T00:00:00Z",
+    "WhenCreated": "2023-12-17T00:00:00Z"
+  },
+  {
+    "DisplayName": "Julia Hoffmann",
+    "PrimarySmtpAddress": "julia.hoffmann@azpilot.onmicrosoft.com",
+    "RecipientType": "UserMailbox",
+    "ItemCount": 51868,
+    "TotalSize": "11.810 GB (12,680,584,569 bytes)",
+    "LastLogonTime": "2026-10-29T00:00:00Z",
+    "WhenCreated": "2026-09-19T00:00:00Z"
+  },
+  {
+    "DisplayName": "Ingrid Kruger",
+    "PrimarySmtpAddress": "ingrid.kruger@azpilot.onmicrosoft.com",
+    "RecipientType": "UserMailbox",
+    "ItemCount": 58227,
+    "TotalSize": "15.560 GB (16,707,860,632 bytes)",
+    "LastLogonTime": "2026-11-01T00:00:00Z",
+    "WhenCreated": "2024-09-06T00:00:00Z"
+  },
+  {
+    "DisplayName": "Beatrix Cieslak",
+    "PrimarySmtpAddress": "beatrix.cieslak@azpilot.onmicrosoft.com",
+    "RecipientType": "UserMailbox",
+    "ItemCount": 22884,
+    "TotalSize": "17.435 GB (18,720,966,102 bytes)",
+    "LastLogonTime": "2026-10-24T00:00:00Z",
+    "WhenCreated": "2025-10-28T00:00:00Z"
+  },
+  {
+    "DisplayName": "Nadia Sokolov",
+    "PrimarySmtpAddress": "nadia.sokolov@azpilot.onmicrosoft.com",
+    "RecipientType": "UserMailbox",
+    "ItemCount": 21882,
+    "TotalSize": "18.760 GB (20,142,940,310 bytes)",
+    "LastLogonTime": "2026-10-31T00:00:00Z",
+    "WhenCreated": "2026-03-05T00:00:00Z"
+  },
+  {
+    "DisplayName": "Felix Jensen",
+    "PrimarySmtpAddress": "felix.jensen@azpilot.onmicrosoft.com",
+    "RecipientType": "UserMailbox",
+    "ItemCount": 16076,
+    "TotalSize": "18.953 GB (20,351,024,803 bytes)",
+    "LastLogonTime": "2026-10-24T00:00:00Z",
+    "WhenCreated": "2022-09-29T00:00:00Z"
+  },
+  {
+    "DisplayName": "Oscar Okafor",
+    "PrimarySmtpAddress": "oscar.okafor@azpilot.onmicrosoft.com",
+    "RecipientType": "UserMailbox",
+    "ItemCount": 6035,
+    "TotalSize": "13.412 GB (14,401,354,946 bytes)",
+    "LastLogonTime": "2026-10-30T00:00:00Z",
+    "WhenCreated": "2023-09-01T00:00:00Z"
+  },
+  {
+    "DisplayName": "Camille Kowalczyk",
+    "PrimarySmtpAddress": "camille.kowalczyk@azpilot.onmicrosoft.com",
+    "RecipientType": "UserMailbox",
+    "ItemCount": 13055,
+    "TotalSize": "23.634 GB (25,376,834,908 bytes)",
+    "LastLogonTime": "2026-11-01T00:00:00Z",
+    "WhenCreated": "2024-11-29T00:00:00Z"
+  },
+  {
+    "DisplayName": "Sebastian Okafor",
+    "PrimarySmtpAddress": "sebastian.okafor@azpilot.onmicrosoft.com",
+    "RecipientType": "UserMailbox",
+    "ItemCount": 38109,
+    "TotalSize": "25.570 GB (27,455,413,334 bytes)",
+    "LastLogonTime": "2026-07-21T00:00:00Z",
+    "WhenCreated": "2023-09-20T00:00:00Z"
+  },
+  {
+    "DisplayName": "Felix Sokolov",
+    "PrimarySmtpAddress": "felix.sokolov@azpilot.onmicrosoft.com",
+    "RecipientType": "UserMailbox",
+    "ItemCount": 25640,
+    "TotalSize": "18.141 GB (19,478,612,332 bytes)",
+    "LastLogonTime": "2026-11-02T00:00:00Z",
+    "WhenCreated": "2026-07-01T00:00:00Z"
+  },
+  {
+    "DisplayName": "Uma Lindqvist",
+    "PrimarySmtpAddress": "uma.lindqvist@azpilot.onmicrosoft.com",
+    "RecipientType": "UserMailbox",
+    "ItemCount": 47453,
+    "TotalSize": "16.393 GB (17,601,919,183 bytes)",
+    "LastLogonTime": "2026-10-28T00:00:00Z",
+    "WhenCreated": "2022-09-28T00:00:00Z"
+  },
+  {
+    "DisplayName": "Rhys Castillo",
+    "PrimarySmtpAddress": "rhys.castillo@azpilot.onmicrosoft.com",
+    "RecipientType": "UserMailbox",
+    "ItemCount": 28679,
+    "TotalSize": "10.626 GB (11,409,657,582 bytes)",
+    "LastLogonTime": "2026-10-25T00:00:00Z",
+    "WhenCreated": "2026-08-17T00:00:00Z"
+  },
+  {
+    "DisplayName": "Hana Okafor",
+    "PrimarySmtpAddress": "hana.okafor@azpilot.onmicrosoft.com",
+    "RecipientType": "UserMailbox",
+    "ItemCount": 11082,
+    "TotalSize": "18.233 GB (19,577,318,377 bytes)",
+    "LastLogonTime": "2026-03-21T00:00:00Z",
+    "WhenCreated": "2023-09-24T00:00:00Z"
+  },
+  {
+    "DisplayName": "Magnus Nowicki",
+    "PrimarySmtpAddress": "magnus.nowicki@azpilot.onmicrosoft.com",
+    "RecipientType": "UserMailbox",
+    "ItemCount": 12849,
+    "TotalSize": "5.761 GB (6,185,533,599 bytes)",
+    "LastLogonTime": "2026-11-01T00:00:00Z",
+    "WhenCreated": "2024-10-21T00:00:00Z"
+  },
+  {
+    "DisplayName": "Gabriel Stein",
+    "PrimarySmtpAddress": "gabriel.stein@azpilot.onmicrosoft.com",
+    "RecipientType": "UserMailbox",
+    "ItemCount": 15405,
+    "TotalSize": "9.052 GB (9,719,323,744 bytes)",
+    "LastLogonTime": "2026-11-02T00:00:00Z",
+    "WhenCreated": "2022-10-29T00:00:00Z"
+  },
+  {
+    "DisplayName": "Selin Sokolov",
+    "PrimarySmtpAddress": "selin.sokolov@azpilot.onmicrosoft.com",
+    "RecipientType": "UserMailbox",
+    "ItemCount": 31601,
+    "TotalSize": "7.233 GB (7,766,792,036 bytes)",
+    "LastLogonTime": "2026-01-31T00:00:00Z",
+    "WhenCreated": "2024-12-01T00:00:00Z"
+  },
+  {
+    "DisplayName": "Sofia Kruger",
+    "PrimarySmtpAddress": "sofia.kruger@azpilot.onmicrosoft.com",
+    "RecipientType": "UserMailbox",
+    "ItemCount": 19539,
+    "TotalSize": "2.334 GB (2,505,756,607 bytes)",
+    "LastLogonTime": "2026-11-02T00:00:00Z",
+    "WhenCreated": "2024-10-19T00:00:00Z"
+  },
+  {
+    "DisplayName": "Camille Moreau",
+    "PrimarySmtpAddress": "camille.moreau@azpilot.onmicrosoft.com",
+    "RecipientType": "UserMailbox",
+    "ItemCount": 36265,
+    "TotalSize": "0.970 GB (1,041,634,425 bytes)",
+    "LastLogonTime": "2026-11-02T00:00:00Z",
+    "WhenCreated": "2024-12-17T00:00:00Z"
+  },
+  {
+    "DisplayName": "Elif Rosen",
+    "PrimarySmtpAddress": "elif.rosen@azpilot.onmicrosoft.com",
+    "RecipientType": "UserMailbox",
+    "ItemCount": 24712,
+    "TotalSize": "21.076 GB (22,630,184,999 bytes)",
+    "LastLogonTime": "2026-11-02T00:00:00Z",
+    "WhenCreated": "2023-04-10T00:00:00Z"
+  },
+  {
+    "DisplayName": "Arjun Hoffmann",
+    "PrimarySmtpAddress": "arjun.hoffmann@azpilot.onmicrosoft.com",
+    "RecipientType": "UserMailbox",
+    "ItemCount": 30791,
+    "TotalSize": "15.124 GB (16,238,772,165 bytes)",
+    "LastLogonTime": "2026-10-29T00:00:00Z",
+    "WhenCreated": "2025-12-12T00:00:00Z"
+  },
+  {
+    "DisplayName": "Info",
+    "PrimarySmtpAddress": "info@azpilot.onmicrosoft.com",
+    "RecipientType": "SharedMailbox",
+    "ItemCount": 689,
+    "TotalSize": "0.794 GB (852,598,882 bytes)",
+    "LastLogonTime": "2026-11-02T00:00:00Z",
+    "WhenCreated": "2024-03-28T00:00:00Z"
+  },
+  {
+    "DisplayName": "Support",
+    "PrimarySmtpAddress": "support@azpilot.onmicrosoft.com",
+    "RecipientType": "SharedMailbox",
+    "ItemCount": 47120,
+    "TotalSize": "0.263 GB (282,272,056 bytes)",
+    "LastLogonTime": "2026-11-02T00:00:00Z",
+    "WhenCreated": "2025-07-03T00:00:00Z"
+  },
+  {
+    "DisplayName": "Sales",
+    "PrimarySmtpAddress": "sales@azpilot.onmicrosoft.com",
+    "RecipientType": "SharedMailbox",
+    "ItemCount": 39455,
+    "TotalSize": "9.115 GB (9,787,032,393 bytes)",
+    "LastLogonTime": "2026-11-02T00:00:00Z",
+    "WhenCreated": "2022-12-01T00:00:00Z"
+  },
+  {
+    "DisplayName": "HR Team",
+    "PrimarySmtpAddress": "hr.team@azpilot.onmicrosoft.com",
+    "RecipientType": "SharedMailbox",
+    "ItemCount": 36670,
+    "TotalSize": "14.584 GB (15,659,139,343 bytes)",
+    "LastLogonTime": "2026-10-29T00:00:00Z",
+    "WhenCreated": "2024-09-03T00:00:00Z"
+  },
+  {
+    "DisplayName": "Finance",
+    "PrimarySmtpAddress": "finance@azpilot.onmicrosoft.com",
+    "RecipientType": "SharedMailbox",
+    "ItemCount": 21191,
+    "TotalSize": "14.424 GB (15,488,148,710 bytes)",
+    "LastLogonTime": "2026-11-01T00:00:00Z",
+    "WhenCreated": "2025-07-27T00:00:00Z"
+  },
+  {
+    "DisplayName": "Invoices",
+    "PrimarySmtpAddress": "invoices@azpilot.onmicrosoft.com",
+    "RecipientType": "SharedMailbox",
+    "ItemCount": 12815,
+    "TotalSize": "3.497 GB (3,754,714,546 bytes)",
+    "LastLogonTime": "2026-11-02T00:00:00Z",
+    "WhenCreated": "2026-03-30T00:00:00Z"
+  },
+  {
+    "DisplayName": "Careers",
+    "PrimarySmtpAddress": "careers@azpilot.onmicrosoft.com",
+    "RecipientType": "SharedMailbox",
+    "ItemCount": 22593,
+    "TotalSize": "15.265 GB (16,390,273,438 bytes)",
+    "LastLogonTime": "2026-09-02T00:00:00Z",
+    "WhenCreated": "2023-03-27T00:00:00Z"
+  },
+  {
+    "DisplayName": "Marketing",
+    "PrimarySmtpAddress": "marketing@azpilot.onmicrosoft.com",
+    "RecipientType": "SharedMailbox",
+    "ItemCount": 22437,
+    "TotalSize": "12.586 GB (13,514,547,301 bytes)",
+    "LastLogonTime": "2026-10-15T00:00:00Z",
+    "WhenCreated": "2023-02-27T00:00:00Z"
+  },
+  {
+    "DisplayName": "Facilities",
+    "PrimarySmtpAddress": "facilities@azpilot.onmicrosoft.com",
+    "RecipientType": "SharedMailbox",
+    "ItemCount": 9146,
+    "TotalSize": "4.500 GB (4,832,336,507 bytes)",
+    "LastLogonTime": "2026-04-02T00:00:00Z",
+    "WhenCreated": "2025-06-16T00:00:00Z"
+  },
+  {
+    "DisplayName": "Old Webshop Orders",
+    "PrimarySmtpAddress": "old.webshop.orders@azpilot.onmicrosoft.com",
+    "RecipientType": "SharedMailbox",
+    "ItemCount": 2252,
+    "TotalSize": "10.368 GB (11,132,787,560 bytes)",
+    "LastLogonTime": "2025-09-26T00:00:00Z",
+    "WhenCreated": "2026-04-07T00:00:00Z"
+  },
+  {
+    "DisplayName": "Press",
+    "PrimarySmtpAddress": "press@azpilot.onmicrosoft.com",
+    "RecipientType": "SharedMailbox",
+    "ItemCount": 0,
+    "TotalSize": "0.000 GB (0 bytes)",
+    "LastLogonTime": null,
+    "WhenCreated": "2023-09-14T00:00:00Z"
+  },
+  {
+    "DisplayName": "Room Amsterdam-1",
+    "PrimarySmtpAddress": "room.amsterdam-1@azpilot.onmicrosoft.com",
+    "RecipientType": "RoomMailbox",
+    "ItemCount": 400,
+    "TotalSize": "0.048 GB (52,000,000 bytes)",
+    "LastLogonTime": null,
+    "WhenCreated": "2024-05-16T00:00:00Z"
+  },
+  {
+    "DisplayName": "Room Warsaw-2",
+    "PrimarySmtpAddress": "room.warsaw-2@azpilot.onmicrosoft.com",
+    "RecipientType": "RoomMailbox",
+    "ItemCount": 490,
+    "TotalSize": "0.057 GB (61,000,000 bytes)",
+    "LastLogonTime": null,
+    "WhenCreated": "2024-04-06T00:00:00Z"
+  },
+  {
+    "DisplayName": "Room Berlin-1",
+    "PrimarySmtpAddress": "room.berlin-1@azpilot.onmicrosoft.com",
+    "RecipientType": "RoomMailbox",
+    "ItemCount": 580,
+    "TotalSize": "0.065 GB (70,000,000 bytes)",
+    "LastLogonTime": null,
+    "WhenCreated": "2024-02-26T00:00:00Z"
+  }
+]

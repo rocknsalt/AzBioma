@@ -1,0 +1,13 @@
+[
+  {
+    "tenantId": "cdd0d23e-3fb8-4593-bab4-682a1f0c360e",
+    "isServiceProvider": false,
+    "isInMultiTenantOrganization": false,
+    "inboundTrust": {
+      "isMfaAccepted": true,
+      "isCompliantDeviceAccepted": false,
+      "isHybridAzureADJoinedDeviceAccepted": false
+    },
+    "b2bCollaborationInbound": null
+  }
+]

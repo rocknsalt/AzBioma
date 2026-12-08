@@ -1,0 +1,110 @@
+[
+  {
+    "EnterpriseAppName": "Adobe Acrobat Sign",
+    "ObjID": "483708ff-d528-40a4-aa87-d1b05f0367f9",
+    "AppId": "38476518-0b3a-49ca-88d4-68ede0ef2bf5",
+    "SSOUrl": "https://adobeacrobatsign.example/sso/azpilot",
+    "LastSignIn": "13.07.2026",
+    "SCIMStatus": "Disabled",
+    "AssignmentRequired": true,
+    "MemberCount": 9,
+    "AppOwners": "",
+    "CreatedOn": "28.06.2024"
+  },
+  {
+    "EnterpriseAppName": "Asana",
+    "ObjID": "5d6f5b08-87b6-41e5-8c31-d52a6764583e",
+    "AppId": "acfca251-2f1e-4e93-a7b5-a59dcb62123e",
+    "SSOUrl": "https://asana.example/sso/azpilot",
+    "LastSignIn": "08.02.2026",
+    "SCIMStatus": "Disabled",
+    "AssignmentRequired": true,
+    "MemberCount": 6,
+    "AppOwners": "julia.jensen@azpilot.onmicrosoft.com,farah.svensson@azpilot.onmicrosoft.com",
+    "CreatedOn": "04.09.2024"
+  },
+  {
+    "EnterpriseAppName": "Dropbox Business",
+    "ObjID": "3ca791a9-3bdc-4038-954d-6d11db210710",
+    "AppId": "e35587d3-d28f-4b31-bcd1-1f24059e8dbc",
+    "SSOUrl": "https://dropboxbusiness.example/sso/azpilot",
+    "LastSignIn": "12.06.2026",
+    "SCIMStatus": "Disabled",
+    "AssignmentRequired": true,
+    "MemberCount": 5,
+    "AppOwners": "farah.svensson@azpilot.onmicrosoft.com",
+    "CreatedOn": "21.05.2023"
+  },
+  {
+    "EnterpriseAppName": "Lucidchart",
+    "ObjID": "57f1c99a-da61-40d6-93a2-8bca11d1b203",
+    "AppId": "bce70844-45f2-4490-acc9-671b957ecfa2",
+    "SSOUrl": "https://lucidchart.example/sso/azpilot",
+    "LastSignIn": "18.04.2026",
+    "SCIMStatus": "Disabled",
+    "AssignmentRequired": true,
+    "MemberCount": 4,
+    "AppOwners": "camille.albrecht@azpilot.onmicrosoft.com",
+    "CreatedOn": "25.04.2026"
+  },
+  {
+    "EnterpriseAppName": "SurveyMonkey",
+    "ObjID": "b8a9c2bc-df19-4b46-86e1-0c56efdacd5e",
+    "AppId": "4fa1adc6-9e8a-4adc-8ee0-b558160640f3",
+    "SSOUrl": null,
+    "LastSignIn": "16.12.2025",
+    "SCIMStatus": "Disabled",
+    "AssignmentRequired": true,
+    "MemberCount": 3,
+    "AppOwners": "pavel.keller@azpilot.onmicrosoft.com,farah.svensson@azpilot.onmicrosoft.com",
+    "CreatedOn": "15.07.2024"
+  },
+  {
+    "EnterpriseAppName": "Trello",
+    "ObjID": "01059017-0d40-449a-89ea-496ef4aac49b",
+    "AppId": "a28e1257-518e-4fa1-9ad8-700752be3df9",
+    "SSOUrl": "https://trello.example/sso/azpilot",
+    "LastSignIn": "11.04.2026",
+    "SCIMStatus": "Disabled",
+    "AssignmentRequired": true,
+    "MemberCount": 4,
+    "AppOwners": "",
+    "CreatedOn": "25.05.2023"
+  },
+  {
+    "EnterpriseAppName": "Box",
+    "ObjID": "3b2bfe9b-ca15-44f0-828e-627758ab15a3",
+    "AppId": "b3d64164-f6b0-4d2c-b8ac-774a6f9d350f",
+    "SSOUrl": "https://box.example/sso/azpilot",
+    "LastSignIn": "09.10.2025",
+    "SCIMStatus": "Disabled",
+    "AssignmentRequired": false,
+    "MemberCount": 2,
+    "AppOwners": "",
+    "CreatedOn": "16.08.2024"
+  },
+  {
+    "EnterpriseAppName": "Cisco Webex",
+    "ObjID": "2c34c464-6b6c-486a-8acf-c7ea5601a06e",
+    "AppId": "948d472d-0240-49ab-9de8-3ab2dc6dcd12",
+    "SSOUrl": "https://ciscowebex.example/sso/azpilot",
+    "LastSignIn": "07.07.2026",
+    "SCIMStatus": "Disabled",
+    "AssignmentRequired": false,
+    "MemberCount": 7,
+    "AppOwners": "",
+    "CreatedOn": "12.08.2025"
+  },
+  {
+    "EnterpriseAppName": "Postman",
+    "ObjID": "4398c093-d19b-4dd4-8756-c0be98f01018",
+    "AppId": "cd6f5cf8-8ebc-475c-a17f-4fc09155a4f7",
+    "SSOUrl": "https://postman.example/sso/azpilot",
+    "LastSignIn": "03.08.2026",
+    "SCIMStatus": "Disabled",
+    "AssignmentRequired": true,
+    "MemberCount": 8,
+    "AppOwners": "mei.jensen@azpilot.onmicrosoft.com",
+    "CreatedOn": "09.02.2025"
+  }
+]

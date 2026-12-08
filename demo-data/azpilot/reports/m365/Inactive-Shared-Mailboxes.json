@@ -1,0 +1,35 @@
+[
+  {
+    "DisplayName": "Facilities",
+    "UserPrincipalName": "facilities@azpilot.onmicrosoft.com",
+    "CreatedDate": "2025-06-16",
+    "LastActivityDate": "2026-04-02",
+    "ItemCount": 9146,
+    "StorageUsedMB": 4608,
+    "LastMailReceived": "2026-04-01T00:00:00Z",
+    "LastMailSent": null,
+    "MailboxType": "shared"
+  },
+  {
+    "DisplayName": "Old Webshop Orders",
+    "UserPrincipalName": "old.webshop.orders@azpilot.onmicrosoft.com",
+    "CreatedDate": "2026-04-07",
+    "LastActivityDate": "2025-09-26",
+    "ItemCount": 2252,
+    "StorageUsedMB": 10617,
+    "LastMailReceived": "2025-09-23T00:00:00Z",
+    "LastMailSent": null,
+    "MailboxType": "shared"
+  },
+  {
+    "DisplayName": "Press",
+    "UserPrincipalName": "press@azpilot.onmicrosoft.com",
+    "CreatedDate": "2023-09-14",
+    "LastActivityDate": null,
+    "ItemCount": 0,
+    "StorageUsedMB": 0,
+    "LastMailReceived": null,
+    "LastMailSent": null,
+    "MailboxType": "shared"
+  }
+]

@@ -1,0 +1,53 @@
+[
+  {
+    "id": "azpilot.onmicrosoft.com",
+    "authenticationType": "Managed",
+    "availabilityStatus": null,
+    "isAdminManaged": true,
+    "isDefault": false,
+    "isInitial": true,
+    "isRoot": true,
+    "isVerified": true,
+    "passwordNotificationWindowInDays": 14,
+    "passwordValidityPeriodInDays": 2147483647,
+    "supportedServices": [
+      "Email",
+      "OfficeCommunicationsOnline"
+    ],
+    "state": null
+  },
+  {
+    "id": "azpilot-demo.example",
+    "authenticationType": "Managed",
+    "availabilityStatus": null,
+    "isAdminManaged": true,
+    "isDefault": true,
+    "isInitial": false,
+    "isRoot": true,
+    "isVerified": true,
+    "passwordNotificationWindowInDays": 14,
+    "passwordValidityPeriodInDays": 2147483647,
+    "supportedServices": [
+      "Email",
+      "OfficeCommunicationsOnline"
+    ],
+    "state": null
+  },
+  {
+    "id": "shop.azpilot-demo.example",
+    "authenticationType": "Managed",
+    "availabilityStatus": null,
+    "isAdminManaged": true,
+    "isDefault": false,
+    "isInitial": false,
+    "isRoot": false,
+    "isVerified": true,
+    "passwordNotificationWindowInDays": 14,
+    "passwordValidityPeriodInDays": 2147483647,
+    "supportedServices": [
+      "Email",
+      "OfficeCommunicationsOnline"
+    ],
+    "state": null
+  }
+]

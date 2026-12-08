@@ -1,0 +1,33 @@
+{
+  "name": "AzPilot",
+  "tenantId": "0b856d4f-eb2b-4721-9b7c-30788168d4f6",
+  "domain": "azpilot.onmicrosoft.com",
+  "generated": "synthetic — no real tenant, person or credential",
+  "subscriptions": [
+    {
+      "id": "52076f5a-975e-4668-8a0a-3bc2cc822bd8",
+      "name": "AzPilot-Prod"
+    },
+    {
+      "id": "a60770d4-0ea5-487a-bf4d-9c9d9b3a7120",
+      "name": "AzPilot-NonProd"
+    },
+    {
+      "id": "d33771c9-5553-4270-b587-4c70fa888e64",
+      "name": "AzPilot-Sandbox"
+    }
+  ],
+  "resourceGroups": 33,
+  "members": 118,
+  "guests": 22,
+  "runDates": [
+    "2026-09-14",
+    "2026-09-21",
+    "2026-09-28",
+    "2026-10-05",
+    "2026-10-12",
+    "2026-10-19",
+    "2026-10-26",
+    "2026-11-02"
+  ]
+}

@@ -1,0 +1,23 @@
+[
+  {
+    "ReportRefreshDate": "2026-10-31",
+    "UserPrincipalName": "sales@azpilot.onmicrosoft.com",
+    "Storage": 9787032393,
+    "LastActivityDate": "2026-11-02",
+    "Enabled": true
+  },
+  {
+    "ReportRefreshDate": "2026-10-31",
+    "UserPrincipalName": "marketing@azpilot.onmicrosoft.com",
+    "Storage": 13514547301,
+    "LastActivityDate": "2026-10-15",
+    "Enabled": true
+  },
+  {
+    "ReportRefreshDate": "2026-10-31",
+    "UserPrincipalName": "old.webshop.orders@azpilot.onmicrosoft.com",
+    "Storage": 11132787560,
+    "LastActivityDate": "2025-09-26",
+    "Enabled": true
+  }
+]

@@ -1,0 +1,6 @@
+# Description: Public IPs that are not attached to any resource (VM, NAT Gateway, Load Balancer, Application Gateway, Public IP Prefix, etc.).
+Resources
+| where type == "microsoft.network/publicipaddresses"
+| where properties.ipConfiguration == "" and properties.natGateway == "" and properties.publicIPPrefix == ""
+| extend Details = pack_all()
+| project name, subscriptionId, Resource=id, resourceGroup, location, Type=tostring(sku.name), AllocationMethod=tostring(properties.publicIPAllocationMethod), tags, Details

@@ -1,0 +1,192 @@
+[
+  {
+    "SubscriptionName": "AzPilot-Prod",
+    "SubscriptionId": "52076f5a-975e-4668-8a0a-3bc2cc822bd8",
+    "Vault": "rsv-azpilot-prod-weu-01",
+    "ResourceGroup": "rg-backup-prod-weu-001",
+    "TotalJobs": 216,
+    "Completed": 211,
+    "Failed": 5,
+    "InProgress": 1,
+    "LastJobTime": "2026-11-02T00:00:00Z",
+    "Status": "ACTIVE"
+  },
+  {
+    "SubscriptionName": "AzPilot-Prod",
+    "SubscriptionId": "52076f5a-975e-4668-8a0a-3bc2cc822bd8",
+    "Vault": "rsv-azpilot-nonprod-weu-01",
+    "ResourceGroup": "rg-backup-prod-weu-001",
+    "TotalJobs": 30,
+    "Completed": 27,
+    "Failed": 3,
+    "InProgress": 0,
+    "LastJobTime": "2026-11-01T00:00:00Z",
+    "Status": "ACTIVE"
+  },
+  {
+    "SubscriptionName": "AzPilot-NonProd",
+    "SubscriptionId": "a60770d4-0ea5-487a-bf4d-9c9d9b3a7120",
+    "Vault": "rsv-legacy-neu-01",
+    "ResourceGroup": "rg-temp-migration-test",
+    "TotalJobs": 0,
+    "Completed": 0,
+    "Failed": 0,
+    "InProgress": 0,
+    "LastJobTime": null,
+    "Status": "INACTIVE"
+  },
+  {
+    "SubscriptionName": "AzPilot-Prod",
+    "SubscriptionId": "52076f5a-975e-4668-8a0a-3bc2cc822bd8",
+    "Vault": "rsv-azpilot-prod-weu-01",
+    "ItemName": "vm-erp-app-01",
+    "WorkloadType": "VM",
+    "ProtectionStatus": "Healthy",
+    "ProtectionState": "Protected",
+    "LastBackup": "2026-11-02T00:00:00Z",
+    "HealthStatus": "Passed"
+  },
+  {
+    "SubscriptionName": "AzPilot-Prod",
+    "SubscriptionId": "52076f5a-975e-4668-8a0a-3bc2cc822bd8",
+    "Vault": "rsv-azpilot-prod-weu-01",
+    "ItemName": "vm-erp-app-02",
+    "WorkloadType": "VM",
+    "ProtectionStatus": "Healthy",
+    "ProtectionState": "Protected",
+    "LastBackup": "2026-11-01T00:00:00Z",
+    "HealthStatus": "Passed"
+  },
+  {
+    "SubscriptionName": "AzPilot-Prod",
+    "SubscriptionId": "52076f5a-975e-4668-8a0a-3bc2cc822bd8",
+    "Vault": "rsv-azpilot-prod-weu-01",
+    "ItemName": "vm-erp-sql-01",
+    "WorkloadType": "VM",
+    "ProtectionStatus": "Healthy",
+    "ProtectionState": "Protected",
+    "LastBackup": "2026-11-01T00:00:00Z",
+    "HealthStatus": "Passed"
+  },
+  {
+    "SubscriptionName": "AzPilot-Prod",
+    "SubscriptionId": "52076f5a-975e-4668-8a0a-3bc2cc822bd8",
+    "Vault": "rsv-azpilot-prod-weu-01",
+    "ItemName": "vm-crm-web-01",
+    "WorkloadType": "VM",
+    "ProtectionStatus": "Healthy",
+    "ProtectionState": "Protected",
+    "LastBackup": "2026-11-02T00:00:00Z",
+    "HealthStatus": "Passed"
+  },
+  {
+    "SubscriptionName": "AzPilot-Prod",
+    "SubscriptionId": "52076f5a-975e-4668-8a0a-3bc2cc822bd8",
+    "Vault": "rsv-azpilot-prod-weu-01",
+    "ItemName": "vm-crm-web-02",
+    "WorkloadType": "VM",
+    "ProtectionStatus": "Healthy",
+    "ProtectionState": "Protected",
+    "LastBackup": "2026-11-01T00:00:00Z",
+    "HealthStatus": "Passed"
+  },
+  {
+    "SubscriptionName": "AzPilot-Prod",
+    "SubscriptionId": "52076f5a-975e-4668-8a0a-3bc2cc822bd8",
+    "Vault": "rsv-azpilot-prod-weu-01",
+    "ItemName": "vm-crm-db-01",
+    "WorkloadType": "VM",
+    "ProtectionStatus": "Healthy",
+    "ProtectionState": "Protected",
+    "LastBackup": "2026-11-01T00:00:00Z",
+    "HealthStatus": "Passed"
+  },
+  {
+    "SubscriptionName": "AzPilot-Prod",
+    "SubscriptionId": "52076f5a-975e-4668-8a0a-3bc2cc822bd8",
+    "Vault": "rsv-azpilot-prod-weu-01",
+    "ItemName": "vm-dp-etl-01",
+    "WorkloadType": "VM",
+    "ProtectionStatus": "Healthy",
+    "ProtectionState": "Protected",
+    "LastBackup": "2026-11-02T00:00:00Z",
+    "HealthStatus": "Passed"
+  },
+  {
+    "SubscriptionName": "AzPilot-Prod",
+    "SubscriptionId": "52076f5a-975e-4668-8a0a-3bc2cc822bd8",
+    "Vault": "rsv-azpilot-prod-weu-01",
+    "ItemName": "vm-hub-dc-01",
+    "WorkloadType": "VM",
+    "ProtectionStatus": "Healthy",
+    "ProtectionState": "Protected",
+    "LastBackup": "2026-11-02T00:00:00Z",
+    "HealthStatus": "Passed"
+  },
+  {
+    "SubscriptionName": "AzPilot-Prod",
+    "SubscriptionId": "52076f5a-975e-4668-8a0a-3bc2cc822bd8",
+    "Vault": "rsv-azpilot-prod-weu-01",
+    "ItemName": "vm-hub-dc-02",
+    "WorkloadType": "VM",
+    "ProtectionStatus": "Healthy",
+    "ProtectionState": "Protected",
+    "LastBackup": "2026-11-02T00:00:00Z",
+    "HealthStatus": "Passed"
+  },
+  {
+    "SubscriptionName": "AzPilot-Prod",
+    "SubscriptionId": "52076f5a-975e-4668-8a0a-3bc2cc822bd8",
+    "Vault": "rsv-azpilot-prod-weu-01",
+    "ItemName": "vm-int-bridge-01",
+    "WorkloadType": "VM",
+    "ProtectionStatus": "ProtectionStopped",
+    "ProtectionState": "ProtectionStopped",
+    "LastBackup": "2026-09-13T00:00:00Z",
+    "HealthStatus": "Unknown"
+  },
+  {
+    "SubscriptionName": "AzPilot-Prod",
+    "SubscriptionId": "52076f5a-975e-4668-8a0a-3bc2cc822bd8",
+    "Vault": "rsv-azpilot-prod-weu-01",
+    "ItemName": "stavdprofilesprodweu001;fslogix",
+    "WorkloadType": "AzureFileShare",
+    "ProtectionStatus": "Healthy",
+    "ProtectionState": "Protected",
+    "LastBackup": "2026-11-01T00:00:00Z",
+    "HealthStatus": "Passed"
+  },
+  {
+    "SubscriptionName": "AzPilot-Prod",
+    "SubscriptionId": "52076f5a-975e-4668-8a0a-3bc2cc822bd8",
+    "Vault": "rsv-azpilot-prod-weu-01",
+    "ItemName": "sqldb-erp-main",
+    "WorkloadType": "MSSQL",
+    "ProtectionStatus": "Healthy",
+    "ProtectionState": "Protected",
+    "LastBackup": "2026-11-02T00:00:00Z",
+    "HealthStatus": "Passed"
+  },
+  {
+    "SubscriptionName": "AzPilot-Prod",
+    "SubscriptionId": "52076f5a-975e-4668-8a0a-3bc2cc822bd8",
+    "Vault": "rsv-azpilot-nonprod-weu-01",
+    "ItemName": "vm-erp-app-t01",
+    "WorkloadType": "VM",
+    "ProtectionStatus": "Healthy",
+    "ProtectionState": "Protected",
+    "LastBackup": "2026-11-01T00:00:00Z",
+    "HealthStatus": "Passed"
+  },
+  {
+    "SubscriptionName": "AzPilot-Prod",
+    "SubscriptionId": "52076f5a-975e-4668-8a0a-3bc2cc822bd8",
+    "Vault": "rsv-azpilot-nonprod-weu-01",
+    "ItemName": "vm-devops-agent-01",
+    "WorkloadType": "VM",
+    "ProtectionStatus": "Healthy",
+    "ProtectionState": "Protected",
+    "LastBackup": "2026-11-02T00:00:00Z",
+    "HealthStatus": "Passed"
+  }
+]

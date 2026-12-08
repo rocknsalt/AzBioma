@@ -1,0 +1,62 @@
+[
+  {
+    "SubscriptionName": "AzPilot-Prod",
+    "SubscriptionId": "52076f5a-975e-4668-8a0a-3bc2cc822bd8",
+    "Name": "log-azpilot-prod-weu-01",
+    "ResourceGroup": "rg-monitoring-prod-weu-001",
+    "Sku": "PerGB2018",
+    "IngestedGB": 407.34,
+    "ActiveTables": 36,
+    "ConnectedHosts": 40,
+    "LastDataAt": "2026-11-02T00:00:00Z",
+    "Status": "ACTIVE"
+  },
+  {
+    "SubscriptionName": "AzPilot-Prod",
+    "SubscriptionId": "52076f5a-975e-4668-8a0a-3bc2cc822bd8",
+    "Name": "log-azpilot-nonprod-weu-01",
+    "ResourceGroup": "rg-monitoring-prod-weu-001",
+    "Sku": "PerGB2018",
+    "IngestedGB": 38.33,
+    "ActiveTables": 2,
+    "ConnectedHosts": 0,
+    "LastDataAt": "2026-11-01T00:00:00Z",
+    "Status": "ACTIVE"
+  },
+  {
+    "SubscriptionName": "AzPilot-Prod",
+    "SubscriptionId": "52076f5a-975e-4668-8a0a-3bc2cc822bd8",
+    "Name": "log-avd-prod-weu-01",
+    "ResourceGroup": "rg-avd-prod-weu-001",
+    "Sku": "PerGB2018",
+    "IngestedGB": 62.72,
+    "ActiveTables": 29,
+    "ConnectedHosts": 28,
+    "LastDataAt": "2026-11-02T00:00:00Z",
+    "Status": "ACTIVE"
+  },
+  {
+    "SubscriptionName": "AzPilot-Prod",
+    "SubscriptionId": "52076f5a-975e-4668-8a0a-3bc2cc822bd8",
+    "Name": "DefaultWorkspace-52076f5a-975e-4668-8a0a-3bc2cc822bd8-WEU",
+    "ResourceGroup": "DefaultResourceGroup-WEU",
+    "Sku": "PerGB2018",
+    "IngestedGB": 0.57,
+    "ActiveTables": 8,
+    "ConnectedHosts": 2,
+    "LastDataAt": "2026-11-01T00:00:00Z",
+    "Status": "LOW ACTIVITY"
+  },
+  {
+    "SubscriptionName": "AzPilot-NonProd",
+    "SubscriptionId": "a60770d4-0ea5-487a-bf4d-9c9d9b3a7120",
+    "Name": "log-poc-iot-neu-01",
+    "ResourceGroup": "rg-poc-iot-neu-001",
+    "Sku": "PerGB2018",
+    "IngestedGB": 0,
+    "ActiveTables": 0,
+    "ConnectedHosts": 0,
+    "LastDataAt": null,
+    "Status": "INACTIVE"
+  }
+]

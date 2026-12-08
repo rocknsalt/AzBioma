@@ -1,0 +1,149 @@
+[
+  {
+    "name": "vnet-spoke-erp-prod-weu",
+    "subscriptionId": "52076f5a-975e-4668-8a0a-3bc2cc822bd8",
+    "SubnetName": "snet-erp-legacy",
+    "vNetId": "/subscriptions/52076f5a-975e-4668-8a0a-3bc2cc822bd8/resourceGroups/rg-erp-prod-weu-001/providers/Microsoft.Network/virtualNetworks/vnet-spoke-erp-prod-weu",
+    "SubnetId": "/subscriptions/52076f5a-975e-4668-8a0a-3bc2cc822bd8/resourceGroups/rg-erp-prod-weu-001/providers/Microsoft.Network/virtualNetworks/vnet-spoke-erp-prod-weu/subnets/snet-erp-legacy",
+    "resourceGroup": "rg-erp-prod-weu-001",
+    "location": "westeurope",
+    "vNetName": "vnet-spoke-erp-prod-weu",
+    "Details": {
+      "id": "/subscriptions/52076f5a-975e-4668-8a0a-3bc2cc822bd8/resourceGroups/rg-erp-prod-weu-001/providers/microsoft.network/virtualnetworks/vnet-spoke-erp-prod-weu",
+      "name": "vnet-spoke-erp-prod-weu",
+      "type": "microsoft.network/virtualnetworks",
+      "tenantId": "0b856d4f-eb2b-4721-9b7c-30788168d4f6",
+      "kind": "",
+      "location": "westeurope",
+      "resourceGroup": "rg-erp-prod-weu-001",
+      "subscriptionId": "52076f5a-975e-4668-8a0a-3bc2cc822bd8",
+      "managedBy": "",
+      "sku": null,
+      "plan": null,
+      "properties": {
+        "addressSpace": {
+          "addressPrefixes": [
+            "10.20.0.0/16"
+          ]
+        },
+        "subnets": [
+          {
+            "name": "snet-erp-legacy",
+            "properties": {
+              "addressPrefix": "10.20.9.0/27",
+              "delegations": [],
+              "privateEndpointNetworkPolicies": "Disabled"
+            }
+          }
+        ]
+      },
+      "tags": {
+        "Environment": "Production",
+        "Application": "ERP",
+        "CostCenter": "CC-1770",
+        "Owner": "mei.jensen@azpilot.onmicrosoft.com"
+      },
+      "identity": null,
+      "zones": null,
+      "extendedLocation": null
+    }
+  },
+  {
+    "name": "vnet-spoke-dp-nonprod-weu",
+    "subscriptionId": "a60770d4-0ea5-487a-bf4d-9c9d9b3a7120",
+    "SubnetName": "snet-dp-scratch",
+    "vNetId": "/subscriptions/a60770d4-0ea5-487a-bf4d-9c9d9b3a7120/resourceGroups/rg-data-platform-dev-weu-001/providers/Microsoft.Network/virtualNetworks/vnet-spoke-dp-nonprod-weu",
+    "SubnetId": "/subscriptions/a60770d4-0ea5-487a-bf4d-9c9d9b3a7120/resourceGroups/rg-data-platform-dev-weu-001/providers/Microsoft.Network/virtualNetworks/vnet-spoke-dp-nonprod-weu/subnets/snet-dp-scratch",
+    "resourceGroup": "rg-data-platform-dev-weu-001",
+    "location": "westeurope",
+    "vNetName": "vnet-spoke-dp-nonprod-weu",
+    "Details": {
+      "id": "/subscriptions/a60770d4-0ea5-487a-bf4d-9c9d9b3a7120/resourceGroups/rg-data-platform-dev-weu-001/providers/microsoft.network/virtualnetworks/vnet-spoke-dp-nonprod-weu",
+      "name": "vnet-spoke-dp-nonprod-weu",
+      "type": "microsoft.network/virtualnetworks",
+      "tenantId": "0b856d4f-eb2b-4721-9b7c-30788168d4f6",
+      "kind": "",
+      "location": "westeurope",
+      "resourceGroup": "rg-data-platform-dev-weu-001",
+      "subscriptionId": "a60770d4-0ea5-487a-bf4d-9c9d9b3a7120",
+      "managedBy": "",
+      "sku": null,
+      "plan": null,
+      "properties": {
+        "addressSpace": {
+          "addressPrefixes": [
+            "10.20.0.0/16"
+          ]
+        },
+        "subnets": [
+          {
+            "name": "snet-dp-scratch",
+            "properties": {
+              "addressPrefix": "10.20.9.0/27",
+              "delegations": [],
+              "privateEndpointNetworkPolicies": "Disabled"
+            }
+          }
+        ]
+      },
+      "tags": {
+        "Environment": "Development",
+        "Application": "Data Platform",
+        "CostCenter": "CC-1478",
+        "Owner": "farah.svensson@azpilot.onmicrosoft.com"
+      },
+      "identity": null,
+      "zones": null,
+      "extendedLocation": null
+    }
+  },
+  {
+    "name": "vnet-poc-iot-neu",
+    "subscriptionId": "a60770d4-0ea5-487a-bf4d-9c9d9b3a7120",
+    "SubnetName": "default",
+    "vNetId": "/subscriptions/a60770d4-0ea5-487a-bf4d-9c9d9b3a7120/resourceGroups/rg-poc-iot-neu-001/providers/Microsoft.Network/virtualNetworks/vnet-poc-iot-neu",
+    "SubnetId": "/subscriptions/a60770d4-0ea5-487a-bf4d-9c9d9b3a7120/resourceGroups/rg-poc-iot-neu-001/providers/Microsoft.Network/virtualNetworks/vnet-poc-iot-neu/subnets/default",
+    "resourceGroup": "rg-poc-iot-neu-001",
+    "location": "northeurope",
+    "vNetName": "vnet-poc-iot-neu",
+    "Details": {
+      "id": "/subscriptions/a60770d4-0ea5-487a-bf4d-9c9d9b3a7120/resourceGroups/rg-poc-iot-neu-001/providers/microsoft.network/virtualnetworks/vnet-poc-iot-neu",
+      "name": "vnet-poc-iot-neu",
+      "type": "microsoft.network/virtualnetworks",
+      "tenantId": "0b856d4f-eb2b-4721-9b7c-30788168d4f6",
+      "kind": "",
+      "location": "northeurope",
+      "resourceGroup": "rg-poc-iot-neu-001",
+      "subscriptionId": "a60770d4-0ea5-487a-bf4d-9c9d9b3a7120",
+      "managedBy": "",
+      "sku": null,
+      "plan": null,
+      "properties": {
+        "addressSpace": {
+          "addressPrefixes": [
+            "10.20.0.0/16"
+          ]
+        },
+        "subnets": [
+          {
+            "name": "default",
+            "properties": {
+              "addressPrefix": "10.20.9.0/27",
+              "delegations": [],
+              "privateEndpointNetworkPolicies": "Disabled"
+            }
+          }
+        ]
+      },
+      "tags": {
+        "Environment": "Development",
+        "Application": "IoT Pilot",
+        "CostCenter": "CC-2944",
+        "Owner": "julia.jensen@azpilot.onmicrosoft.com"
+      },
+      "identity": null,
+      "zones": null,
+      "extendedLocation": null
+    }
+  }
+]
