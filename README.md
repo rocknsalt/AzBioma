@@ -22,16 +22,18 @@ Download the latest zip from [Releases](https://github.com/rocknsalt/AzBioma/rel
 
 **Run it right away**
 
-1. Install [PowerShell 7](https://aka.ms/powershell) (`winget install --id Microsoft.PowerShell`).
-2. Run `start.bat`.
-3. Open <http://localhost:3001> and add your tenant under **Settings → Tenants**.
+1. Run `install_modules.bat` (installs PowerShell 7 and Az modules).
+2. Run `start.bat` (opens <http://localhost:3001> may need refresh after the first start).
+3. Add your tenant under **Settings → Tenants**.
 
 It runs in a console window and stops when you close it or sign out.
 
 **Run it as a Windows service**
 
-1. Run `install_service.bat` as administrator.
-2. Open <http://localhost:3001>. It starts automatically at boot.
+1. Run `install_modules.bat` (installs PowerShell 7 and Az modules).
+2. Run `install_service.bat` as administrator (registers and runs AzBioma as a service).
+3. Open <http://localhost:3001>. It starts automatically at boot.
+4. Add your tenant under **Settings → Tenants**.
 
 The installer prints a `SETTINGS_KEY`. Save it, because it encrypts the stored credentials and is needed to restore a backup.
 
