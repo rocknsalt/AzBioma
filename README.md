@@ -16,6 +16,29 @@ AzBioma runs **85 ready-made reports** against your tenant — Azure Resource Gr
 
 The [live demo](https://azbioma.com/demo/) is a read-only copy filled with a fictional tenant (*AzPilot*), so you can click through every page before installing anything.
 
+## Quick start
+
+Download the latest zip from [Releases](https://github.com/rocknsalt/AzBioma/releases/latest), extract it (for example to `C:\AzBioma`) and choose one of the two ways to run it. **Windows 10/11 or Windows Server, x64.**
+
+**Run it right away**
+
+1. Install [PowerShell 7](https://aka.ms/powershell) (`winget install --id Microsoft.PowerShell`).
+2. Run `start.bat`.
+3. Open <http://localhost:3001> and add your tenant under **Settings → Tenants**.
+
+It runs in a console window and stops when you close it or sign out.
+
+**Run it as a Windows service**
+
+1. Run `install_service.bat` as administrator.
+2. Open <http://localhost:3001>. It starts automatically at boot.
+
+The installer prints a `SETTINGS_KEY`. Save it, because it encrypts the stored credentials and is needed to restore a backup.
+
+> The Az and Microsoft 365 reports also need the `Az` PowerShell module. `install.ps1` installs PowerShell 7 and `Az` for you. See [Installation](#installation) for the app registration, permissions and certificate steps.
+>
+> AzBioma has no sign-in page. Do not expose port 3001 to untrusted networks.
+
 ## What it finds
 
 ### FinOps first
